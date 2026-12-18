@@ -27,6 +27,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 /* CSS for citations */
 div.csl-bib-body { }
 div.csl-entry {
@@ -67,7 +102,7 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c03294a22ca32d369c42465dc17aab00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-64dd95085486ba474aa5073d996fd209.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -257,47 +292,47 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#recognizing-separate-questions-and-statistical-strands" id="toc-recognizing-separate-questions-and-statistical-strands">Recognizing Separate Questions and Statistical Strands</a>
+  <li><a href="#recognizing-separate-questions-and-statistical-strands" id="toc-recognizing-separate-questions-and-statistical-strands"><span class="header-section-number">1</span> Recognizing Separate Questions and Statistical Strands</a>
   <ul>
-  <li><a href="#begin-with-the-answer-owed" id="toc-begin-with-the-answer-owed">Begin with the answer owed</a></li>
-  <li><a href="#share-information-without-sharing-every-reason" id="toc-share-information-without-sharing-every-reason">Share information without sharing every reason</a></li>
+  <li><a href="#begin-with-the-answer-owed" id="toc-begin-with-the-answer-owed"><span class="header-section-number">1.1</span> Begin with the answer owed</a></li>
+  <li><a href="#share-information-without-sharing-every-reason" id="toc-share-information-without-sharing-every-reason"><span class="header-section-number">1.2</span> Share information without sharing every reason</a></li>
   </ul></li>
-  <li><a href="#reading-one-complex-argument-with-multiple-statistical-strands" id="toc-reading-one-complex-argument-with-multiple-statistical-strands">Reading One Complex Argument with Multiple Statistical Strands</a>
+  <li><a href="#reading-one-complex-argument-with-multiple-statistical-strands" id="toc-reading-one-complex-argument-with-multiple-statistical-strands"><span class="header-section-number">2</span> Reading One Complex Argument with Multiple Statistical Strands</a>
   <ul>
-  <li><a href="#a-declared-joint-question" id="toc-a-declared-joint-question">A declared joint question</a></li>
-  <li><a href="#read-the-supplied-results" id="toc-read-the-supplied-results">Read the supplied results</a></li>
-  <li><a href="#trace-how-the-strands-contribute" id="toc-trace-how-the-strands-contribute">Trace how the strands contribute</a></li>
-  <li><a href="#a-focused-missingness-sensitivity" id="toc-a-focused-missingness-sensitivity">A focused missingness sensitivity</a></li>
+  <li><a href="#a-declared-joint-question" id="toc-a-declared-joint-question"><span class="header-section-number">2.1</span> A declared joint question</a></li>
+  <li><a href="#read-the-supplied-results" id="toc-read-the-supplied-results"><span class="header-section-number">2.2</span> Read the supplied results</a></li>
+  <li><a href="#trace-how-the-strands-contribute" id="toc-trace-how-the-strands-contribute"><span class="header-section-number">2.3</span> Trace how the strands contribute</a></li>
+  <li><a href="#a-focused-missingness-sensitivity" id="toc-a-focused-missingness-sensitivity"><span class="header-section-number">2.4</span> A focused missingness sensitivity</a></li>
   </ul></li>
-  <li><a href="#reading-coordinated-questions-and-their-dependencies" id="toc-reading-coordinated-questions-and-their-dependencies">Reading Coordinated Questions and Their Dependencies</a>
+  <li><a href="#reading-coordinated-questions-and-their-dependencies" id="toc-reading-coordinated-questions-and-their-dependencies"><span class="header-section-number">3</span> Reading Coordinated Questions and Their Dependencies</a>
   <ul>
-  <li><a href="#a-measurement-answer-and-a-substantive-answer" id="toc-a-measurement-answer-and-a-substantive-answer">A measurement answer and a substantive answer</a></li>
-  <li><a href="#read-a-fit-result-without-turning-it-into-a-certificate" id="toc-read-a-fit-result-without-turning-it-into-a-certificate">Read a fit result without turning it into a certificate</a></li>
-  <li><a href="#follow-support-into-the-later-achievement-model" id="toc-follow-support-into-the-later-achievement-model">Follow support into the later-achievement model</a></li>
-  <li><a href="#a-qualification-can-have-a-selective-consequence" id="toc-a-qualification-can-have-a-selective-consequence">A qualification can have a selective consequence</a></li>
+  <li><a href="#a-measurement-answer-and-a-substantive-answer" id="toc-a-measurement-answer-and-a-substantive-answer"><span class="header-section-number">3.1</span> A measurement answer and a substantive answer</a></li>
+  <li><a href="#read-a-fit-result-without-turning-it-into-a-certificate" id="toc-read-a-fit-result-without-turning-it-into-a-certificate"><span class="header-section-number">3.2</span> Read a fit result without turning it into a certificate</a></li>
+  <li><a href="#follow-support-into-the-later-achievement-model" id="toc-follow-support-into-the-later-achievement-model"><span class="header-section-number">3.3</span> Follow support into the later-achievement model</a></li>
+  <li><a href="#a-qualification-can-have-a-selective-consequence" id="toc-a-qualification-can-have-a-selective-consequence"><span class="header-section-number">3.4</span> A qualification can have a selective consequence</a></li>
   </ul></li>
-  <li><a href="#evaluating-answers-and-their-cross-question-coherence" id="toc-evaluating-answers-and-their-cross-question-coherence">Evaluating Answers and Their Cross-Question Coherence</a>
+  <li><a href="#evaluating-answers-and-their-cross-question-coherence" id="toc-evaluating-answers-and-their-cross-question-coherence"><span class="header-section-number">4</span> Evaluating Answers and Their Cross-Question Coherence</a>
   <ul>
-  <li><a href="#judge-the-answer-actually-offered" id="toc-judge-the-answer-actually-offered">Judge the answer actually offered</a></li>
-  <li><a href="#three-answers-from-the-same-occupation-records" id="toc-three-answers-from-the-same-occupation-records">Three answers from the same occupation records</a></li>
-  <li><a href="#read-the-supplied-teaching-report" id="toc-read-the-supplied-teaching-report">Read the supplied teaching report</a></li>
-  <li><a href="#evaluate-each-answer-and-its-synthesis" id="toc-evaluate-each-answer-and-its-synthesis">Evaluate each answer and its synthesis</a></li>
-  <li><a href="#transfer-a-changed-model-claim" id="toc-transfer-a-changed-model-claim">Transfer a changed model claim</a></li>
+  <li><a href="#judge-the-answer-actually-offered" id="toc-judge-the-answer-actually-offered"><span class="header-section-number">4.1</span> Judge the answer actually offered</a></li>
+  <li><a href="#three-answers-from-the-same-occupation-records" id="toc-three-answers-from-the-same-occupation-records"><span class="header-section-number">4.2</span> Three answers from the same occupation records</a></li>
+  <li><a href="#read-the-supplied-teaching-report" id="toc-read-the-supplied-teaching-report"><span class="header-section-number">4.3</span> Read the supplied teaching report</a></li>
+  <li><a href="#evaluate-each-answer-and-its-synthesis" id="toc-evaluate-each-answer-and-its-synthesis"><span class="header-section-number">4.4</span> Evaluate each answer and its synthesis</a></li>
+  <li><a href="#transfer-a-changed-model-claim" id="toc-transfer-a-changed-model-claim"><span class="header-section-number">4.5</span> Transfer a changed model claim</a></li>
   </ul></li>
-  <li><a href="#coordinating-construction-and-revision-across-questions" id="toc-coordinating-construction-and-revision-across-questions">Coordinating Construction and Revision Across Questions</a>
+  <li><a href="#coordinating-construction-and-revision-across-questions" id="toc-coordinating-construction-and-revision-across-questions"><span class="header-section-number">5</span> Coordinating Construction and Revision Across Questions</a>
   <ul>
-  <li><a href="#plan-shared-commitments-while-preserving-each-question" id="toc-plan-shared-commitments-while-preserving-each-question">Plan shared commitments while preserving each question</a></li>
-  <li><a href="#a-complete-construction-history-for-the-occupation-study" id="toc-a-complete-construction-history-for-the-occupation-study">A complete construction history for the occupation study</a></li>
-  <li><a href="#follow-revisions-through-their-dependencies" id="toc-follow-revisions-through-their-dependencies">Follow revisions through their dependencies</a></li>
+  <li><a href="#plan-shared-commitments-while-preserving-each-question" id="toc-plan-shared-commitments-while-preserving-each-question"><span class="header-section-number">5.1</span> Plan shared commitments while preserving each question</a></li>
+  <li><a href="#a-complete-construction-history-for-the-occupation-study" id="toc-a-complete-construction-history-for-the-occupation-study"><span class="header-section-number">5.2</span> A complete construction history for the occupation study</a></li>
+  <li><a href="#follow-revisions-through-their-dependencies" id="toc-follow-revisions-through-their-dependencies"><span class="header-section-number">5.3</span> Follow revisions through their dependencies</a></li>
   </ul></li>
-  <li><a href="#transferring-the-reading-to-a-published-study" id="toc-transferring-the-reading-to-a-published-study">Transferring the Reading to a Published Study</a>
+  <li><a href="#transferring-the-reading-to-a-published-study" id="toc-transferring-the-reading-to-a-published-study"><span class="header-section-number">6</span> Transferring the Reading to a Published Study</a>
   <ul>
-  <li><a href="#read-the-record-before-borrowing-its-conclusion" id="toc-read-the-record-before-borrowing-its-conclusion">Read the record before borrowing its conclusion</a></li>
-  <li><a href="#preserve-the-analysis-denominator-and-uncertainty" id="toc-preserve-the-analysis-denominator-and-uncertainty">Preserve the analysis denominator and uncertainty</a></li>
-  <li><a href="#a-short-exploratory-moderation-extension" id="toc-a-short-exploratory-moderation-extension">A short exploratory moderation extension</a></li>
-  <li><a href="#evaluate-a-coherent-synthesis" id="toc-evaluate-a-coherent-synthesis">Evaluate a coherent synthesis</a></li>
+  <li><a href="#read-the-record-before-borrowing-its-conclusion" id="toc-read-the-record-before-borrowing-its-conclusion"><span class="header-section-number">6.1</span> Read the record before borrowing its conclusion</a></li>
+  <li><a href="#preserve-the-analysis-denominator-and-uncertainty" id="toc-preserve-the-analysis-denominator-and-uncertainty"><span class="header-section-number">6.2</span> Preserve the analysis denominator and uncertainty</a></li>
+  <li><a href="#a-short-exploratory-moderation-extension" id="toc-a-short-exploratory-moderation-extension"><span class="header-section-number">6.3</span> A short exploratory moderation extension</a></li>
+  <li><a href="#evaluate-a-coherent-synthesis" id="toc-evaluate-a-coherent-synthesis"><span class="header-section-number">6.4</span> Evaluate a coherent synthesis</a></li>
   </ul></li>
-  <li><a href="#summary-and-reading-bridge" id="toc-summary-and-reading-bridge">Summary and Reading Bridge</a>
+  <li><a href="#summary-and-reading-bridge" id="toc-summary-and-reading-bridge"><span class="header-section-number">7</span> Summary and Reading Bridge</a>
   <ul>
   <li><a href="#key-terms" id="toc-key-terms">Key terms</a></li>
   </ul></li>
@@ -327,11 +362,12 @@ window.Quarto = {
 </div>
 </div>
 <p>A report may contain a dozen models but answer only one question. Another may fit a single model while answering two questions that have different evidential obligations. Counting models, coefficients or significant tests therefore gives little guidance about the structure of the study. Start with what the report promises to answer, and ask which results that answer actually needs.</p>
-<p>The examples supply the study information and explain the selected output locally. Familiarity with regression and intervals helps, but the reading tasks do not require completing every earlier chapter or fitting a factor or mixed model. Full method instruction has a different purpose: here the task is to understand what a result contributes and what its conditions allow a researcher to say. Calculated values are rounded to four decimals, dropping unnecessary trailing zeros; software or intermediate rounding can produce small differences.</p>
-<section id="recognizing-separate-questions-and-statistical-strands" class="level2">
-<h2 class="anchored" data-anchor-id="recognizing-separate-questions-and-statistical-strands">Recognizing Separate Questions and Statistical Strands</h2>
-<section id="begin-with-the-answer-owed" class="level3">
-<h3 class="anchored" data-anchor-id="begin-with-the-answer-owed">Begin with the answer owed</h3>
+<p>As Chapter 1 explains, in both the statistical and substantive layers, evidence and justification support an inference, which supports a bounded claim. Reconstruct each argument before judging it. A script can reveal which rows and calculations produced an estimate. The design and study record must justify their use. A reason can be clearly stated and still be inadequate.</p>
+<p>You can read the feedback decision after Chapters 3 and 4. The occupation example draws on Chapters 7, 8 and 12. The measurement and structural models in Section 3 will be easier to assess with the preparation in Part Two. Each case supplies its own results. Calculated values are rounded to four decimals, dropping unnecessary trailing zeros; software or intermediate rounding can produce small differences.</p>
+<section id="recognizing-separate-questions-and-statistical-strands" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="recognizing-separate-questions-and-statistical-strands"><span class="header-section-number">1</span> Recognizing Separate Questions and Statistical Strands</h2>
+<section id="begin-with-the-answer-owed" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="begin-with-the-answer-owed"><span class="header-section-number">1.1</span> Begin with the answer owed</h3>
 <p>An <strong>argument</strong> connects a question to its bounded answer through evidence, justification and inference. Evidence is the information used; justification comprises the reasons and conditions offered for using it; inference is the analytical and interpretive work; the claim is the resulting answer with its limits. Each question-answer pair has one argument with linked statistical and substantive layers. The statistical layer concerns quantities, models and uncertainty. The substantive layer concerns what those quantities mean in the study’s setting.</p>
 <p>For example, a mean difference is a statistical result. Reading it as a worthwhile change in retained learning also needs information about the assessment, its timing and a defensible benchmark. Neither layer substitutes for the other. A calculation can be correct while the interpretation reaches beyond the measured outcome, and a compelling educational question can remain unanswered because its uncertainty is large.</p>
 <div id="tbl-b-arrangements" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,40,38]">
@@ -377,21 +413,22 @@ Table&nbsp;1: The promised answer, rather than the number of models, determines 
 <p>A <strong>statistical strand</strong> is an estimand-specific statistical chain inside one argument. Two strands arise when sibling estimands are jointly required for one integrated substantive answer; each has its own inference and conclusion. Several estimators or sensitivity checks for the same target can remain within one strand. Conversely, two outcomes become separate arguments when the report promises a separate substantive answer for each.</p>
 <p>Suppose a college asks, “Does this feedback format produce worthwhile sustained learning without an unacceptable increase in students’ study time?” The performance and time comparisons jointly serve that one answer. If the college instead commissions a learning-effect report and a separate workload report, two answers are owed. The data may be identical; the question-answer contract differs. A reader should identify when this organization is supplied by the report and when it is the reader’s proposed reconstruction of an unclear report.</p>
 </section>
-<section id="share-information-without-sharing-every-reason" class="level3">
-<h3 class="anchored" data-anchor-id="share-information-without-sharing-every-reason">Share information without sharing every reason</h3>
+<section id="share-information-without-sharing-every-reason" class="level3" data-number="1.2">
+<h3 data-number="1.2" class="anchored" data-anchor-id="share-information-without-sharing-every-reason"><span class="header-section-number">1.2</span> Share information without sharing every reason</h3>
 <p>A class-allocation record contributes evidence about assignment to both the performance and time comparisons. The validity of a score interpretation and the completeness of time logs are different matters. They need different measurement information even when the same students provide both outcomes. Shared data also make the two estimated effects statistically dependent; distinct strands do not imply independent samples.</p>
 <p>A recorded item can perform more than one function. The allocation procedure is evidence about what happened and can supply a reason for an assignment-effect interpretation. The fitted model and its estimates are analytical work in Inference; the reasons offered for its adjustment set and uncertainty calculation belong to Justification. A weak reason is still an identifiable reason. Reading records what the authors invoke before evaluation judges whether it is adequate.</p>
 <p>Within a layer, evidence together with justification supports inference, and inference supports the claim. The substantive-to-statistical links have four functions: substantive evidence <strong>situates</strong> statistical records; substantive reasons <strong>augment and contextualize</strong> statistical justification; substantive interpretation <strong>interprets</strong> statistical inference; and the substantive claim <strong>bounds</strong> its question-facing reach. A dependency between separately owed answers is a different relationship. Its arrow must name the support received rather than imply that one result causes another.</p>
 <p>Two auxiliary reading tasks help organize this work. First identify the argument’s organization: which questions receive their own answers, which estimands jointly support one answer, and which records are shared. Then follow reporting across the abstract, methods, results and discussion. Ask whether the final wording retains the same outcome, time, population, uncertainty and question. These are practical reading tasks, not additional argument components.</p>
 </section>
 </section>
-<section id="reading-one-complex-argument-with-multiple-statistical-strands" class="level2">
-<h2 class="anchored" data-anchor-id="reading-one-complex-argument-with-multiple-statistical-strands">Reading One Complex Argument with Multiple Statistical Strands</h2>
-<section id="a-declared-joint-question" class="level3">
-<h3 class="anchored" data-anchor-id="a-declared-joint-question">A declared joint question</h3>
-<p>The following extension is invented. Its setting has 480 eligible students in 24 classes, with 20 students per class. Twelve classes receive explanatory feedback and twelve receive the comparison format, allocated across the full class pool. This is class assignment, not individual assignment or paired assignment within schools. Classes are treated as independent; no additional school grouping is stipulated. The assignment-effect interpretation invokes consistent implementation and no relevant spillovers between classes; actual attendance would be a different exposure. Repeated scores from the same student and scores from students in the same class remain dependent.</p>
+<section id="reading-one-complex-argument-with-multiple-statistical-strands" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="reading-one-complex-argument-with-multiple-statistical-strands"><span class="header-section-number">2</span> Reading One Complex Argument with Multiple Statistical Strands</h2>
+<section id="a-declared-joint-question" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="a-declared-joint-question"><span class="header-section-number">2.1</span> A declared joint question</h3>
+<p>The following extension is invented. Its setting has 480 eligible students in 24 classes, with 20 students per class. A random draw from the full class pool assigns twelve classes to explanatory feedback and the other twelve to the comparison format. Whole classes are randomized, not individual students or pairs of classes within schools. Classes are treated as independent; no additional school grouping is stipulated. The assignment-effect interpretation invokes consistent implementation and no relevant spillovers between classes; actual attendance would be a different exposure. Repeated scores from the same student and scores from students in the same class remain dependent.</p>
 <p>The six-week program has an assessment two weeks after it ends and another twelve weeks after it ends. Students record time spent studying outside scheduled instruction during the program. The burden outcome is their average weekly minutes across those six weeks. It is neither teacher workload nor all time spent in education.</p>
-<p>The earlier supplied feedback report concerned its two-week assessment and stipulated an estimate of 2.5 with interval [1, 4]. The new generated records below are a separate teaching realization of the extended design. They do not reproduce that earlier fitted result. Its original answer remains attached to its original occasion and report.</p>
+<p>Chapter 1 and Argument A used a two-week estimate of 2.5 points with interval [1, 4]. This new study has its own generated records, separate from both versions of A’s packet and from Chapter 3’s school-paired example.</p>
+<p><strong>Would you recommend adoption?</strong> The team requires a twelve-week gain above 2 points and an increase in weekly study time below 30 minutes. The estimated differences are 3.7886 points and 20.2128 minutes. What else would you need to defend a recommendation? Decide before reading the protocol and results.</p>
 <div id="tbl-b-feedback-protocol" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,78]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-b-feedback-protocol-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -447,8 +484,8 @@ Y_{ijt}=\beta_0+\beta_B B_{ij}+\beta_G G_j+\beta_L L_t+
 <p>Here <span class="math inline">\(u_j\)</span> is a class deviation, <span class="math inline">\(v_{ij}\)</span> a student deviation shared across occasions, and <span class="math inline">\(\varepsilon_{ijt}\)</span> an occasion-specific deviation. The supplied fit uses independent, mean-zero Normal random intercepts and residuals, with common variances for each component, and restricted maximum likelihood for the variance components. These are working conditions, not facts proved by a diagram or by software convergence. Baseline adjustment is included for precision; it does not create the randomized assignment.</p>
 <p>The assignment contrast at twelve weeks is <span class="math inline">\(\theta_Y=\beta_G+\beta_{GL}\)</span>. With no assignment-by-baseline interaction and mean-zero random effects, that fixed contrast also gives the model’s marginal assignment contrast for the declared weighting. The interaction coefficient by itself asks how the assignment contrast changes between the two occasions. It is not the twelve-week effect. Two occasions also do not identify an unrestricted growth trajectory.</p>
 </section>
-<section id="read-the-supplied-results" class="level3">
-<h3 class="anchored" data-anchor-id="read-the-supplied-results">Read the supplied results</h3>
+<section id="read-the-supplied-results" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="read-the-supplied-results"><span class="header-section-number">2.2</span> Read the supplied results</h3>
 <p>The generated complete-data fit gives <span class="math inline">\(\widehat\beta_G=2.4793\)</span> and <span class="math inline">\(\widehat\beta_{GL}=1.3093\)</span>. Their sum, calculated before rounding, is a twelve-week contrast of 3.7886 points. Its SE uses their covariance; adding the two coefficient SEs would be incorrect. Burden is analyzed through the 24 class means, comparing twelve classes with twelve classes. This avoids treating 480 students as independent assignment units.</p>
 <div id="tbl-b-feedback-results" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[25,13,12,25,25]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -493,7 +530,7 @@ Table&nbsp;3: Supplied model-based comparisons for the invented extension.
 </div>
 </figure>
 </div>
-<p>The bounds use a <span class="math inline">\(t\)</span> reference with 22 class degrees of freedom. For the mixed-model contrast this is a declared approximate class-level calibration; for the equal-variance comparison of independent class means it is the usual reference. The lower gain bound and upper time bound answer different directional questions. Both must pass for the joint success claim. This is an intersection-union decision: when at least one benchmark condition is false, declaring success requires incorrectly passing that condition’s test. Subject to the calibrations, the overall false-success probability is therefore at most .05. The two marginal bounds are not being presented as a 95% simultaneous confidence region.</p>
+<p>The bounds use a <span class="math inline">\(t\)</span> reference with 22 class degrees of freedom. For the mixed-model contrast this is a declared approximate class-level calibration; for the equal-variance comparison of independent class means it is the usual reference. The lower gain bound and upper time bound answer different directional questions. Both must pass for the joint success claim. This is an intersection-union decision: when at least one benchmark condition is false, declaring success requires incorrectly passing that condition’s test. Subject to the calibrations, the overall false-success probability is therefore at most .05. In Chapter 4 a family of comparisons could yield a false finding if <em>any</em> true null was rejected. Here a single success claim requires <em>both</em> conditions to clear. The two marginal bounds do not form a 95% simultaneous confidence region.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-b-feedback-bounds" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two panels show the performance estimate with its lower directional bound and the time estimate with its upper directional bound. The performance lower bound is above the two-point benchmark; the time upper bound extends beyond thirty minutes." data-fig-pos="H">
@@ -511,8 +548,8 @@ Figure&nbsp;1: The joint answer needs support on both sides of the protocol: wor
 <p>The time estimate is below 30, but the uncertainty extends above it. A test against zero would ask whether there is any change in time. That is a different question from whether the increase stays below the acceptable margin. Equally, failing to establish acceptability does not establish that the program is too burdensome.</p>
 <p>A calibrated answer is: <strong>the model-based evidence supports a worthwhile twelve-week performance gain, while the acceptable-burden condition remains unresolved; the declared joint success criterion is not established</strong>. The findings are useful precisely because they identify the unresolved part. Calling the program successful merely because its learning p-value is small would discard one of the promised obligations.</p>
 </section>
-<section id="trace-how-the-strands-contribute" class="level3">
-<h3 class="anchored" data-anchor-id="trace-how-the-strands-contribute">Trace how the strands contribute</h3>
+<section id="trace-how-the-strands-contribute" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="trace-how-the-strands-contribute"><span class="header-section-number">2.3</span> Trace how the strands contribute</h3>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-supb-strands" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A later-performance comparison and a study-time comparison each have a statistical inference and bounded conclusion; both support the same question-facing answer. Shared evidence and justification may serve both." data-fig-pos="H">
@@ -554,7 +591,7 @@ Table&nbsp;4: One integrated answer retains both strands’ contributions.
 </tr>
 <tr class="even">
 <td style="text-align: left;">Statistical justification</td>
-<td style="text-align: left;">Assignment supports causal comparison; the working dependence and missingness conditions support the estimators and bounds</td>
+<td style="text-align: left;">Random assignment of classes supports the causal comparison; the working dependence and missingness conditions support the estimators and bounds</td>
 <td style="text-align: left;">Allocation procedure and model paragraph</td>
 </tr>
 <tr class="odd">
@@ -584,8 +621,8 @@ Table&nbsp;4: One integrated answer retains both strands’ contributions.
 </div>
 <p>The table locates the promised supporting documents; their adequacy still requires examination. A rubric would need evidence for its score interpretation, and a time log could miss unrecorded studying. A small model residual does not verify either measurement. The generated residuals illustrate a calculation, not empirical evidence that a real educational intervention satisfies these conditions.</p>
 </section>
-<section id="a-focused-missingness-sensitivity" class="level3">
-<h3 class="anchored" data-anchor-id="a-focused-missingness-sensitivity">A focused missingness sensitivity</h3>
+<section id="a-focused-missingness-sensitivity" class="level3" data-number="2.4">
+<h3 data-number="2.4" class="anchored" data-anchor-id="a-focused-missingness-sensitivity"><span class="header-section-number">2.4</span> A focused missingness sensitivity</h3>
 <p>Now change the record: suppose the last two listed students in each class lack the twelve-week assessment. This is an invented missingness scenario, with 48 missing outcomes and 432 observed outcomes. It does not alter the original target of all 480 eligible students. For a transparent sensitivity calculation, fill each missing value first with its observed class mean. Then lower the missing feedback students’ values by <span class="math inline">\(\delta\)</span> points while leaving the comparison reference values unchanged.</p>
 <p>The reference is a within-class completion scenario, not a claim that missing scores equal those means. Class weighting is preserved, and only the hypothesized unobserved feedback outcomes change. Because 10% of feedback outcomes are missing, the resulting unadjusted assignment difference changes by <span class="math inline">\(0.1\delta\)</span>:</p>
 <p><span class="math display">\[
@@ -639,10 +676,10 @@ Table&nbsp;5: A missingness assumption can change a benchmark comparison without
 <p><strong>Predict and explain.</strong> If the assumed shortfall doubled from 5 to 10 while the observed data remained fixed, the completed difference would fall by 0.5 points. The change comes from an assumption about the missing tenth of the feedback group. A correct answer names that source, rather than saying that the treatment suddenly became less effective in the observed records.</p>
 </section>
 </section>
-<section id="reading-coordinated-questions-and-their-dependencies" class="level2">
-<h2 class="anchored" data-anchor-id="reading-coordinated-questions-and-their-dependencies">Reading Coordinated Questions and Their Dependencies</h2>
-<section id="a-measurement-answer-and-a-substantive-answer" class="level3">
-<h3 class="anchored" data-anchor-id="a-measurement-answer-and-a-substantive-answer">A measurement answer and a substantive answer</h3>
+<section id="reading-coordinated-questions-and-their-dependencies" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="reading-coordinated-questions-and-their-dependencies"><span class="header-section-number">3</span> Reading Coordinated Questions and Their Dependencies</h2>
+<section id="a-measurement-answer-and-a-substantive-answer" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="a-measurement-answer-and-a-substantive-answer"><span class="header-section-number">3.1</span> A measurement answer and a substantive answer</h3>
 <p>A second invented study observes 400 students in one educational setting. It records three continuously scored indicators of learning confidence and three of belonging at entry, followed by an achievement score at the end of term. These are separate generated participants, not an undocumented extension of the feedback sample. The six indicators are invented measurement summaries, not a validated questionnaire.</p>
 <p>The investigators promise two answers. First, does a proposed two-factor representation provide a defensible summary of the six indicators in this setting? Second, how do those two factors relate to later achievement under a joint model? The first supplies part of the support the second needs, but the second still requires achievement measurement, timing, model form and substantive reasoning of its own.</p>
 <div id="tbl-b-indicators" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,48,30]">
@@ -718,8 +755,8 @@ Figure&nbsp;3: A two-factor measurement model is retained when the later-achieve
 </div>
 <p>The factor-to-indicator arrows represent the measurement loadings. Adding the two arrows to later achievement retains that measurement representation while asking a new question. Residual variation remains in every indicator and in achievement; the diagram is a model specification, not evidence of causal direction.</p>
 </section>
-<section id="read-a-fit-result-without-turning-it-into-a-certificate" class="level3">
-<h3 class="anchored" data-anchor-id="read-a-fit-result-without-turning-it-into-a-certificate">Read a fit result without turning it into a certificate</h3>
+<section id="read-a-fit-result-without-turning-it-into-a-certificate" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="read-a-fit-result-without-turning-it-into-a-certificate"><span class="header-section-number">3.2</span> Read a fit result without turning it into a certificate</h3>
 <p>The six-indicator two-factor model is fitted by maximum likelihood with a mean structure. It has 8 degrees of freedom and gives <span class="math inline">\(\chi^2=8.4265\)</span>, <span class="math inline">\(p=.393\)</span>, CFI = 0.9996, RMSEA = 0.0115 and SRMR = 0.0158. The CFI compares with a baseline model, RMSEA summarizes discrepancy per degree of freedom, and SRMR summarizes standardized residual discrepancies. The small discrepancies are compatible with this deliberately generated process; they do not establish the validity of a real confidence or belonging interpretation <span class="citation" data-cites="bollen1989 kane2013">(<a href="#ref-bollen1989" role="doc-biblioref">Bollen, 1989</a>; <a href="#ref-kane2013" role="doc-biblioref">Kane, 2013</a>)</span>.</p>
 <p>Two separate three-indicator one-factor models would each be just identified under their usual unconstrained covariance specification. Perfect global fit there would test no covariance restriction. The joint two-factor model here has testable restrictions. A reader should therefore ask what the reported fit actually tests before treating a favorable index as evidence.</p>
 <div id="tbl-b-constraints" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[39,27,34]">
@@ -768,8 +805,8 @@ Table&nbsp;7: One restriction can have an implementation, a reason, and a test; 
 </figure>
 </div>
 </section>
-<section id="follow-support-into-the-later-achievement-model" class="level3">
-<h3 class="anchored" data-anchor-id="follow-support-into-the-later-achievement-model">Follow support into the later-achievement model</h3>
+<section id="follow-support-into-the-later-achievement-model" class="level3" data-number="3.3">
+<h3 data-number="3.3" class="anchored" data-anchor-id="follow-support-into-the-later-achievement-model"><span class="header-section-number">3.3</span> Follow support into the later-achievement model</h3>
 <p>The substantive model retains the six-indicator measurement structure and adds</p>
 <p><span class="math display">\[
 Y_i=\alpha+\gamma_C\eta_{Ci}+\gamma_B\eta_{Bi}+\zeta_i,
@@ -831,26 +868,27 @@ Figure&nbsp;4: A measurement answer supplies specified support to a separately o
 </div>
 <p>The measurement answer supports how the later question represents its explanatory variables, and supplies reasons for interpreting the estimated relations as involving confidence and belonging. It does not supply a randomization argument or a verified causal mechanism. The substantive conclusion remains conditional on the measurement specification, association model, selection and timing of the observed students.</p>
 </section>
-<section id="a-qualification-can-have-a-selective-consequence" class="level3">
-<h3 class="anchored" data-anchor-id="a-qualification-can-have-a-selective-consequence">A qualification can have a selective consequence</h3>
+<section id="a-qualification-can-have-a-selective-consequence" class="level3" data-number="3.4">
+<h3 data-number="3.4" class="anchored" data-anchor-id="a-qualification-can-have-a-selective-consequence"><span class="header-section-number">3.4</span> A qualification can have a selective consequence</h3>
 <p>Suppose the instrument has been examined within each of two programs, but equality of item intercepts across programs remains unresolved. A within-program association can still be examined under its own supported measurement model. A claim that one program has a higher latent confidence mean requires additional comparability information. It should not inherit approval from an adequate within-program model. Equally, the unresolved mean comparison is not a reason to reject every within-program association.</p>
 <p>Now suppose a residual association between two similarly worded confidence indicators is substantively justified and added to the model. Refit the measurement and substantive model, then trace which estimates and claims change. An unchanged later-achievement conclusion might survive the sensitivity; a changed conclusion needs revision. The arrow transfers conditions as well as support.</p>
 <p>This logic also helps with indirect effects. A significant overall treatment effect is not a general prerequisite for asking about an indirect effect. However, randomizing treatment does not by itself randomize a mediator or establish the mediator-outcome comparison. Likewise, moderation asks how a specified association or effect varies; it does not establish the mechanism responsible for that variation. The questions and their design support, rather than a ritual sequence of significant tests, determine what must be justified.</p>
 </section>
 </section>
-<section id="evaluating-answers-and-their-cross-question-coherence" class="level2">
-<h2 class="anchored" data-anchor-id="evaluating-answers-and-their-cross-question-coherence">Evaluating Answers and Their Cross-Question Coherence</h2>
-<section id="judge-the-answer-actually-offered" class="level3">
-<h3 class="anchored" data-anchor-id="judge-the-answer-actually-offered">Judge the answer actually offered</h3>
+<section id="evaluating-answers-and-their-cross-question-coherence" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="evaluating-answers-and-their-cross-question-coherence"><span class="header-section-number">4</span> Evaluating Answers and Their Cross-Question Coherence</h2>
+<section id="judge-the-answer-actually-offered" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="judge-the-answer-actually-offered"><span class="header-section-number">4.1</span> Judge the answer actually offered</h3>
 <p>Reading identifies the evidence, reasons, analytical steps and claims. Evaluation then asks whether they support the answer. The six question-level checks are <strong>Question alignment, Evidence integrity, Justification adequacy, Inferential adequacy, Transition fidelity</strong>, and <strong>Claim calibration</strong>. Each receives a reasoned judgment: <strong>adequate for this purpose</strong>, <strong>needs revision</strong>, <strong>insufficient information to judge</strong>, or <strong>not applicable</strong>. These are judgments about particular functions, not scores to total.</p>
 <p>A whole argument can then be <strong>supported as stated</strong>, <strong>supported only after narrowing or revision</strong>, <strong>not supported</strong>, or <strong>not assessable from the accessible record</strong>. An explicitly unresolved answer can be supported as stated. A study need not produce a decisive positive result to complete its question honestly.</p>
 <p>For the feedback case, the statement that gain clears its benchmark while burden remains unresolved matches the supplied evidence and conditions. The stronger claim that the declared joint success criterion has been met does not. The originating problem is an unjustified transition from the time estimate to its acceptability, with consequences for the integrated claim. Penalizing the same mistake under several labels adds little to this diagnosis.</p>
 <p>For the measurement study, a supported single-setting interpretation cannot silently become a cross-program mean comparison. That limitation passes to the particular later question requiring cross-program comparability. If a report promises both answers, add <strong>Cross-question coherence</strong>: does their synthesis retain each answer’s target, population, uncertainty and qualifications? This seventh check concerns joining separately owed answers. Multiple strands within one argument still use the six checks.</p>
 <p>Consider the offered reason, “Because the SEM fits well, the predictor was effectively randomized.” Reading records an identifiable reason in Justification; evaluation judges it inadequate. Model fit concerns agreement with restrictions on the observed distribution. It does not supply the missing design argument. Recording the reason as absent would conceal the actual error.</p>
 </section>
-<section id="three-answers-from-the-same-occupation-records" class="level3">
-<h3 class="anchored" data-anchor-id="three-answers-from-the-same-occupation-records">Three answers from the same occupation records</h3>
+<section id="three-answers-from-the-same-occupation-records" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="three-answers-from-the-same-occupation-records"><span class="header-section-number">4.2</span> Three answers from the same occupation records</h3>
 <p>The historical Canadian occupation data provide a complete transfer <span class="citation" data-cites="fox2019">(<a href="#ref-fox2019" role="doc-biblioref">Fox &amp; Weisberg, 2019</a>)</span>. An occupation is the unit, income is in thousand 1971 Canadian dollars, education is average years, prestige comes from an earlier rating survey, and the remaining predictors are percentage of women and three occupation types. Of 102 records, 98 have a recorded type. All three comparisons below retain those same 98 records.</p>
+<p>An AI assistant combines three results in one sentence. “The education slope is 0.883, the adjusted slope is 0.1164 and the full model has smaller prediction errors, so more education will raise an individual worker’s future pay.” Before reading the table, reconstruct the question behind each result. Which records and comparisons would you check before signing the sentence?</p>
 <p>The additive working model regresses income on education, prestige, percentage of women and two type indicators. Its education slope compares expected occupation income at the same values of the other predictors within supported combinations. It is neither an individual return to schooling nor automatically a causal effect. The supplied record is sufficient for the argument task even if these data are unfamiliar.</p>
 <div id="tbl-supb-occ-pairs" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,36,42]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -893,16 +931,21 @@ Table&nbsp;9: Three separately owed answers in the occupation teaching study.
 </figure>
 </div>
 </section>
-<section id="read-the-supplied-teaching-report" class="level3">
-<h3 class="anchored" data-anchor-id="read-the-supplied-teaching-report">Read the supplied teaching report</h3>
+<section id="read-the-supplied-teaching-report" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="read-the-supplied-teaching-report"><span class="header-section-number">4.3</span> Read the supplied teaching report</h3>
 <blockquote class="blockquote">
 <p><strong>R0 – Common record and declared scope.</strong> We analyzed the 98 complete occupation records described above. Income was scaled to thousand 1971 Canadian dollars. Education and income were historical occupational averages; prestige came from an earlier rating survey. We retained the same rows for all three questions and make no claim of verified probability sampling or randomized education.</p>
 <p><strong>R1 – Marginal answer.</strong> Across these records the education-only least-squares slope was 0.883 thousand dollars per year. This is a descriptive linear summary: occupations with more education tended to have higher average income. It is not an individual or causal effect.</p>
 <p><strong>R2 – Conditional answer.</strong> The intended estimand was the linear conditional-mean education coefficient <span class="math inline">\(\beta_E\)</span>, comparing education at the same prestige, percentage of women, and occupational type. Its fitted estimate was <span class="math inline">\(b_E=0.1164\)</span>, with a classical 95% interval [<span class="math inline">\(-0.4302\)</span>, 0.6631] under the independent linear conditional-mean working model with common variance and the Normal-error reference for the classical interval. HC3 gave [<span class="math inline">\(-0.6429\)</span>, 0.8758]. Influence, functional-form, and support checks limit that model’s interpretation. The direction and practically relevant magnitude remain unresolved under these calculations; the result does not establish no conditional relationship.</p>
-<p><strong>R3 – Prediction answer.</strong> The two fixed OLS learning rules were compared with the shared ten-fold protocol specified here: a fixed pair of rules, balanced folds from seed 80806, identical rows and units, training sets containing every type with full column rank, and pooled case-level errors. The full rule had MAE 1.5412 versus 2.4031 for education-only, difference <span class="math inline">\(-0.8619\)</span>. The examined resplits all favored the full rule. This is internal evidence about learning procedures trained on 88/89 eligible records under the stated same-source exchangeability assumptions. Lower expected error is a provisional conclusion because new-sample uncertainty is not quantified; this is not external validation of a final 98-record equation.</p>
+<p><strong>R3 – Prediction answer.</strong> The two fixed OLS learning rules were compared with the shared ten-fold protocol specified here: a fixed pair of rules, balanced folds from seed 80806, identical rows and units, training sets containing every type with full column rank, and pooled case-level errors. The full rule had MAE 1.5412 versus 2.4031 for education-only, difference <span class="math inline">\(-0.8619\)</span>. This single allocation gives internal evidence about learning procedures trained on 88/89 eligible records under the stated same-source exchangeability assumptions. Lower expected error is a provisional conclusion because new-sample uncertainty is not quantified; this is not external validation of a final 98-record equation.</p>
 <p><strong>R4 – Synthesis.</strong> Education has a positive marginal linear association with income in these historical records. Its conditional association is imprecisely resolved by the specified additive model, while the full learning rule predicts the held-out records more accurately than the education-only rule. These conclusions answer different questions and do not establish that changing education would change income.</p>
 </blockquote>
-<p>The report is an invented teaching reconstruction of these real records, not a statement about the original investigators’ intentions. Its ten-fold comparison uses two fixed learning rules, common balanced folds, seed 80806, complete training types and pooled case errors. The row count and declared protocol are part of the evidence, not incidental software settings.</p>
+<p>The report is an invented teaching reconstruction of these real records, not a statement about the original investigators’ intentions. Its ten-fold comparison uses two fixed learning rules, common balanced folds, seed 80806, complete training types and pooled case errors. Each of the 98 occupations contributes one absolute error per rule. The MAE difference uses the unrounded errors. Chapter 12, Section 2.2, averages the fold means, giving each fold equal weight. Here two folds contain nine occupations and eight contain ten, so the two averages can differ. Neither weighting supplies outcomes for another country or period.</p>
+<p><strong>Could you reproduce these folds?</strong> A seed and the fold sizes alone allow different allocations, so the report needs the recipe. Keep the 98 occupations in the source order of <code>carData::Prestige</code>, fix R’s random-number settings and shuffle the balanced fold labels:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">RNGkind</span>(<span class="st">"Mersenne-Twister"</span>, <span class="st">"Inversion"</span>, <span class="st">"Rejection"</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">80806</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>fold <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">rep</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>, <span class="at">length.out =</span> <span class="dv">98</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Shuffling the occupations instead, with the same seed and fold sizes, gives MAEs of 1.5485 and 2.3960. The ranking is the same, but a reader without the recipe could not check the numbers reported in R3.</p>
 <div id="tbl-supb-occ-traces" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[15,47,38]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-supb-occ-traces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -936,7 +979,7 @@ Table&nbsp;10: Reading the linked-layer functions without three duplicate maps.
 <tr class="odd">
 <td style="text-align: left;"><strong>STAT-J</strong></td>
 <td style="text-align: left;">Pair 1: fixed-record least-squares definition. Pair 2: declared stochastic model and uncertainty conditions. Pair 3: held-out fitting, fixed rules, loss, and exchangeability</td>
-<td style="text-align: left;">R1–R3; model and protocol declarations above; Chapter 8, Sections 1–2, and Chapter 13, Section 2</td>
+<td style="text-align: left;">R1–R3; model and protocol declarations above; Chapter 8, Sections 1–2, and Chapter 12, Section 2</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>SUB-J</strong></td>
@@ -945,8 +988,8 @@ Table&nbsp;10: Reading the linked-layer functions without three duplicate maps.
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>STAT-I</strong></td>
-<td style="text-align: left;">Pair 1’s 0.883 slope; Pair 2’s 0.1164 estimate, intervals, coefficient test and checks; Pair 3’s case-level errors, MAEs, and split sensitivity</td>
-<td style="text-align: left;">Supplied results; Chapter 8, Section 4.4, for the model with type (<span class="math inline">\(M_5\)</span>) that reproduces them; Chapter 9 for the diagnostic and HC3 methods; Chapter 13, Section 2; R1–R3</td>
+<td style="text-align: left;">Pair 1’s 0.883 slope; Pair 2’s 0.1164 estimate, intervals, coefficient test and checks; Pair 3’s held-out errors and pooled MAEs for one allocation</td>
+<td style="text-align: left;">Supplied results; Chapter 8, Section 5.3, for the model with type (<span class="math inline">\(M_5\)</span>) that reproduces them; Chapter 8, Section 3, for the diagnostic and HC3 methods; Chapter 12, Section 2; R1–R3</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>STAT-C</strong></td>
@@ -970,8 +1013,8 @@ Table&nbsp;10: Reading the linked-layer functions without three duplicate maps.
 </div>
 <p>R2 explicitly offers independence as a model condition, but R0 does not establish a probability selection process. The dollar translation follows from scaling income by 1,000. These distinctions let a reader identify a stated reason without treating its empirical support as established. The same passage may perform several functions; the table avoids reproducing three nearly identical maps.</p>
 </section>
-<section id="evaluate-each-answer-and-its-synthesis" class="level3">
-<h3 class="anchored" data-anchor-id="evaluate-each-answer-and-its-synthesis">Evaluate each answer and its synthesis</h3>
+<section id="evaluate-each-answer-and-its-synthesis" class="level3" data-number="4.4">
+<h3 data-number="4.4" class="anchored" data-anchor-id="evaluate-each-answer-and-its-synthesis"><span class="header-section-number">4.4</span> Evaluate each answer and its synthesis</h3>
 <div id="tbl-supb-occ-quality" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-supb-occ-quality-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1004,7 +1047,7 @@ Table&nbsp;11: Apply the six questions before evaluating the study-level synthes
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Inferential adequacy</strong></td>
-<td style="text-align: left;">The slope, intervals, error arithmetic, and comparisons are reproducible. Neither zero-crossing nor a large p-value proves absence; repeated folds are not independent replication. Substantive reasoning must retain those distinctions.</td>
+<td style="text-align: left;">The slopes, intervals and pooled errors can be checked. The conditional interval leaves direction open. To judge sensitivity to fold allocation, request the additional allocations and paired errors for each.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Transition fidelity</strong></td>
@@ -1036,8 +1079,8 @@ Table&nbsp;11: Apply the six questions before evaluating the study-level synthes
 <p>Reading first identifies the inference and claim it offers. Evaluation then finds three failures: “no effect” substitutes a causal null for the conditional-association answer, an omnibus significance test is not held-out validation, and occupations have become workers. The corrected synthesis is R4, not an overarching fourth argument that erases the separate conclusions.</p>
 <p>The distinctions matter: a stated model assumption is identifiable Justification even when its empirical support is incomplete; an explicitly unresolved answer can be reported and supported accurately; and lower internal error does not establish external performance. “Not located” describes the accessible record, not proof that investigators did nothing. A wrong reason remains the offered reason and is then judged inadequate; do not silently replace it with a more defensible one.</p>
 </section>
-<section id="transfer-a-changed-model-claim" class="level3">
-<h3 class="anchored" data-anchor-id="transfer-a-changed-model-claim">Transfer a changed model claim</h3>
+<section id="transfer-a-changed-model-claim" class="level3" data-number="4.5">
+<h3 data-number="4.5" class="anchored" data-anchor-id="transfer-a-changed-model-claim"><span class="header-section-number">4.5</span> Transfer a changed model claim</h3>
 <p>An argument reading can expose a problem without requiring a complete new methods course. The following small changes each alter a specific link between the reported computation and its interpretation.</p>
 <div id="tbl-b-method-transfer" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[49,51]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1081,10 +1124,10 @@ Table&nbsp;12: A changed analytical claim should change the relevant reason or q
 <p>The first two rows preserve a useful distinction from ordinal regression: an assumption may matter little for one prediction and greatly for another. An adequate argument names the decision-facing contrast and shows the consequence. Requiring a ritual sentence that “assumptions were checked” would reveal much less about the research reasoning.</p>
 </section>
 </section>
-<section id="coordinating-construction-and-revision-across-questions" class="level2">
-<h2 class="anchored" data-anchor-id="coordinating-construction-and-revision-across-questions">Coordinating Construction and Revision Across Questions</h2>
-<section id="plan-shared-commitments-while-preserving-each-question" class="level3">
-<h3 class="anchored" data-anchor-id="plan-shared-commitments-while-preserving-each-question">Plan shared commitments while preserving each question</h3>
+<section id="coordinating-construction-and-revision-across-questions" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="coordinating-construction-and-revision-across-questions"><span class="header-section-number">5</span> Coordinating Construction and Revision Across Questions</h2>
+<section id="plan-shared-commitments-while-preserving-each-question" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="plan-shared-commitments-while-preserving-each-question"><span class="header-section-number">5.1</span> Plan shared commitments while preserving each question</h3>
 <p>Construction is an auxiliary use of the approach, distinct from reading or evaluating a completed report. A single multi-strand question has one six-stage cycle because its estimands and integrated answer are planned together. Several coordinated questions retain separate question-level cycles. Their planning aligns common records, measurement and analysis choices, and their completion adds an explicit study-level synthesis.</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -1101,8 +1144,8 @@ Figure&nbsp;5: Each question retains its six-stage cycle; coordinated questions 
 </div>
 </div>
 </section>
-<section id="a-complete-construction-history-for-the-occupation-study" class="level3">
-<h3 class="anchored" data-anchor-id="a-complete-construction-history-for-the-occupation-study">A complete construction history for the occupation study</h3>
+<section id="a-complete-construction-history-for-the-occupation-study" class="level3" data-number="5.2">
+<h3 data-number="5.2" class="anchored" data-anchor-id="a-complete-construction-history-for-the-occupation-study"><span class="header-section-number">5.2</span> A complete construction history for the occupation study</h3>
 <p>The records were collected for earlier purposes. The following chronology is an invented teaching reconstruction of how the three analyses could be planned and completed. It is not a claim that the source investigators registered this plan. Each of the three questions retains its own target and bounded answer.</p>
 <div id="tbl-supb-occ-cycle" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[35,65]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1207,17 +1250,18 @@ Table&nbsp;14: An invented chronology distinguishes repairs from changed researc
 </figure>
 </div>
 </section>
-<section id="follow-revisions-through-their-dependencies" class="level3">
-<h3 class="anchored" data-anchor-id="follow-revisions-through-their-dependencies">Follow revisions through their dependencies</h3>
+<section id="follow-revisions-through-their-dependencies" class="level3" data-number="5.3">
+<h3 data-number="5.3" class="anchored" data-anchor-id="follow-revisions-through-their-dependencies"><span class="header-section-number">5.3</span> Follow revisions through their dependencies</h3>
+<p>Dividing by 100 twice gave income divided by 10,000. The intended divisor was 1,000. With the same rows, ordinary least-squares models and folds, multiplying the response by ten multiplies the income slopes, their SEs, interval endpoints, predictions and MAEs by ten. Each slope and its SE scale together, so its <span class="math inline">\(t\)</span> statistic for a zero slope stays the same. Both MAEs scale together, so the ordering stays the same. Rewrite the amounts in the report and synthesis. The direction of the marginal association, uncertainty about the adjusted direction and internal prediction ranking survive the repair.</p>
 <p>Correcting a measurement-model coding error retains the question but changes the inputs to its answer. A later SEM using that measurement representation must be refitted and its claim re-evaluated. In contrast, deciding after inspection to compare latent means between programs adds a target with new comparability requirements. It needs a revised or additional planning cycle, not a new label on the original association result.</p>
 <p>An explicit decision history makes this distinction visible. A researcher’s final report may be neatly organized even when decisions changed during the work. The reader should locate statements about timing in the protocol, analysis record or disclosed amendments; the final section order is not evidence of prospective planning. “Not located in the accessible record” identifies an information limit. It does not prove that the investigators never considered the issue.</p>
 <p>The same principle applies when AI supplies a model, a table or a paragraph. Those products are analytical proposals until their target, data, conditions and interpretation have been checked. An investigator remains responsible for recognizing a changed question, retaining the record of a correction, and revising dependent claims. A polished paragraph that merges incompatible targets can be less trustworthy than a short explicit statement that one answer remains unresolved.</p>
 </section>
 </section>
-<section id="transferring-the-reading-to-a-published-study" class="level2">
-<h2 class="anchored" data-anchor-id="transferring-the-reading-to-a-published-study">Transferring the Reading to a Published Study</h2>
-<section id="read-the-record-before-borrowing-its-conclusion" class="level3">
-<h3 class="anchored" data-anchor-id="read-the-record-before-borrowing-its-conclusion">Read the record before borrowing its conclusion</h3>
+<section id="transferring-the-reading-to-a-published-study" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="transferring-the-reading-to-a-published-study"><span class="header-section-number">6</span> Transferring the Reading to a Published Study</h2>
+<section id="read-the-record-before-borrowing-its-conclusion" class="level3" data-number="6.1">
+<h3 data-number="6.1" class="anchored" data-anchor-id="read-the-record-before-borrowing-its-conclusion"><span class="header-section-number">6.1</span> Read the record before borrowing its conclusion</h3>
 <p>Bloom and colleagues’ Ctrip experiment provides a real published case <span class="citation" data-cites="bloom2015wfh">(<a href="#ref-bloom2015wfh" role="doc-biblioref">Bloom et al., 2015</a>)</span>. Eligible volunteers in a Chinese call center were allocated to a nine-month home-working arrangement or office work. Appendix Table A.II records 131 assigned to home working and 118 to the office. The intervention included four home days and one office day per working week. These details define the comparison; they do not automatically describe all remote workers or all possible home-working arrangements.</p>
 <p>Two reader-formulated questions will organize this transfer: what happened to performance under the assigned arrangement, and what happened to employee retention? These separately owed answers can inform a shared organizational decision. Retention also affects the later performance record, because an employee who leaves no longer contributes the same subsequent work observations. That connection needs attention when the findings are synthesized.</p>
 <div id="tbl-b-ctrip-trace" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[32,38,30]">
@@ -1272,15 +1316,15 @@ Table&nbsp;15: The published argument is distributed across several documentary 
 </div>
 <p>The <a href="https://doi.org/10.1093/qje/qju032">article</a> and <a href="https://nbloom.people.stanford.edu/research">author’s research page</a> provide the source and replication links. The following calculations were reproduced from the author-linked data, rather than inferred from the abstract. The original records remain at their source; the displayed summaries suffice for the reading task.</p>
 </section>
-<section id="preserve-the-analysis-denominator-and-uncertainty" class="level3">
-<h3 class="anchored" data-anchor-id="preserve-the-analysis-denominator-and-uncertainty">Preserve the analysis denominator and uncertainty</h3>
+<section id="preserve-the-analysis-denominator-and-uncertainty" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="preserve-the-analysis-denominator-and-uncertainty"><span class="header-section-number">6.2</span> Preserve the analysis denominator and uncertainty</h3>
 <p>Table II, column 4 concerns 134 order takers with the required call measures, not all 249 randomized employees. Its 9,426 observations are person-weeks across 85 distinct weeks. The analysis excludes the transition week and applies the authors’ outcome-availability and call-count conditions. Employee fixed effects represent stable employee differences, week effects represent common week differences, and the uncertainty is clustered by employee to accommodate within-employee dependence.</p>
 <p>The reproduced assignment-by-experiment-period coefficient is 0.1198, with clustered SE 0.025. It matches the paper’s displayed 0.120 (0.025), whose published precision is retained here. Exponentiating the unrounded coefficient gives a 12.7304% relative contrast on the fitted logged scale, consistent with the paper’s rounded approximately 13%. A log-scale coefficient does not by itself establish the same ratio for arithmetic mean calls; that translation also depends on the residual distribution and the target being reported.</p>
 <p>The raw retention record has 21 of 131 home-assigned employees leaving, compared with 41 of 118 office-assigned employees: proportions 0.1603 and 0.3475. This is a directly reproduced raw comparison from <code>quit_data.dta</code>; the article’s Section V.B summarizes attrition as 17% and 35%. The file-based home proportion is not an exact reconstruction of that published summary, so the two are kept distinct. It is distinct from the paper’s adjusted probit analyses and supplies no independent estimate of a particular psychological mechanism.</p>
 <p>A statistical trace identifies the selected rows, variables, fixed effects, coefficient and cluster calculation. A substantive trace identifies the employees, the home-working arrangement, what call performance represents and the scope of retention. The reason supplied by randomized assignment is different from the implementation of the regression. Treating the fixed effects themselves as proof of randomization would confuse the model with the design.</p>
 </section>
-<section id="a-short-exploratory-moderation-extension" class="level3">
-<h3 class="anchored" data-anchor-id="a-short-exploratory-moderation-extension">A short exploratory moderation extension</h3>
+<section id="a-short-exploratory-moderation-extension" class="level3" data-number="6.3">
+<h3 data-number="6.3" class="anchored" data-anchor-id="a-short-exploratory-moderation-extension"><span class="header-section-number">6.3</span> A short exploratory moderation extension</h3>
 <p>Now ask a new question: does the log-call assignment contrast differ between the two categories of the replication file’s recorded <code>men</code> indicator, coded 0 for women and 1 for men? This is a teaching reanalysis of the same source data, selected here after the main results. It is exploratory and is not a result being attributed to the original authors. The same selected rows, employee and week effects, and employee-clustered covariance are retained; an assignment-by-experiment-period-by-indicator term allows the contrast to vary. The model also includes the experiment-period-by-indicator term, allowing the groups to have different background changes across the experimental period. The remaining lower-order terms are absorbed by the employee and week effects.</p>
 <div id="tbl-b-ctrip-moderation" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[23,30,15,32]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1321,21 +1365,22 @@ Table&nbsp;16: A new exploratory question uses the original records but has its 
 </div>
 </figure>
 </div>
+<p>Do the two positive estimates establish moderation? Before reading on, specify the comparison and uncertainty you would request. Recall how Chapters 4 and 9 compare effects across groups.</p>
 <p>Both subgroup intervals exclude zero, yet the estimated difference between contrasts is <span class="math inline">\(-0.042\)</span> with SE 0.0495. A <span class="math inline">\(t\)</span> comparison on 133 cluster degrees of freedom leaves its direction unresolved. The subgroup intervals are pointwise, not a simultaneous claim over an unrestricted set of possible probes. The correct comparison uses the covariance of the two estimated contrasts; comparing their separate p-values does not test their difference.</p>
 <p>This is effect-pattern description conditional on the design and observation process, not a causal effect of gender or an explanation of why a difference would occur. A mechanism claim would need additional evidence and identification. A resampling sensitivity, if undertaken, would preserve the assignment and dependence units by resampling employees rather than individual weeks. Bootstrapping alone would not supply causal or measurement support.</p>
 </section>
-<section id="evaluate-a-coherent-synthesis" class="level3">
-<h3 class="anchored" data-anchor-id="evaluate-a-coherent-synthesis">Evaluate a coherent synthesis</h3>
+<section id="evaluate-a-coherent-synthesis" class="level3" data-number="6.4">
+<h3 data-number="6.4" class="anchored" data-anchor-id="evaluate-a-coherent-synthesis"><span class="header-section-number">6.4</span> Evaluate a coherent synthesis</h3>
 <p>A coherent synthesis can say that the source supports improved call performance under the experimental home-working arrangement for its stated analysis and lower observed departure in the randomized sample, while the teaching reanalysis leaves the contrast difference between recorded groups unresolved. It retains the different denominators, outcomes and analysis histories. It does not turn a later choice to work at home into the original randomized comparison.</p>
 <p>The trial’s voluntary eligibility conditions constrain transport to other employees. Outcome availability and attrition constrain interpretation of later performance records. These are places to examine the article’s sensitivity and selection discussion, not automatic reasons to discard every result. They also illustrate why a procedure can reproduce exactly while a stronger causal or generalization claim still needs additional support.</p>
 <p><strong>Predict and explain.</strong> If the employee count stayed fixed but each person contributed twice as many weeks, a calculation treating all weeks as independent would exaggerate the added independent information. More repeated observations can improve precision, but the change depends on within-person dependence. The research explanation must identify the repeated unit, not just quote the larger row count.</p>
 </section>
 </section>
-<section id="summary-and-reading-bridge" class="level2">
-<h2 class="anchored" data-anchor-id="summary-and-reading-bridge">Summary and Reading Bridge</h2>
+<section id="summary-and-reading-bridge" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="summary-and-reading-bridge"><span class="header-section-number">7</span> Summary and Reading Bridge</h2>
 <p>One integrated question can require several estimand-specific statistical strands. Several separately owed answers retain separate arguments, even when one fitted model serves them all. A dependency transfers particular support and its qualifications; it is neither a causal arrow nor a command to perform a ritual sequence of significant tests.</p>
 <p>The feedback example shows why a favorable performance result cannot settle an unresolved burden requirement. The measurement example shows why one supported interpretation can inform a later association while leaving a different mean-comparison claim unresolved. The occupation example shows how a positive marginal slope, an unresolved conditional slope and better internal prediction can coexist. The published experiment shows how allocation, repeated outcomes, selected analysis samples and exploratory extensions must retain their own documentary traces.</p>
-<p>Reading is the primary task: identify the question, answer and support. Evaluation asks whether that support warrants the answer. Construction uses the same distinctions to plan commitments, document changes and revise dependent claims. Organizing the argument and following reporting across the report are auxiliary reading tasks, not additional components. The framework draws on argument, statistical-reasoning and validation traditions <span class="citation" data-cites="toulmin2003 lemire2010 kane2013">(<a href="#ref-kane2013" role="doc-biblioref">Kane, 2013</a>; <a href="#ref-lemire2010" role="doc-biblioref">LeMire, 2010</a>; <a href="#ref-toulmin2003" role="doc-biblioref">Toulmin, 2003</a>)</span>, while the quantitative methods supply the technical detail needed in each setting.</p>
+<p>Reconstruct each answer and its reasons. Apply the six questions to each argument and Cross-question coherence to the synthesis of separately owed answers. These judgments concern the argument. To judge your own work, distinguish a check you initiated from one an assistant proposed and you evaluated. When constructing or repairing a study, follow the six stages for each question, record when decisions changed and revisit the synthesis. Correcting income units restores the plan. Asking about an intervention changes the question and requires fresh support. The framework draws on argument, statistical-reasoning and validation traditions <span class="citation" data-cites="toulmin2003 lemire2010 kane2013">(<a href="#ref-kane2013" role="doc-biblioref">Kane, 2013</a>; <a href="#ref-lemire2010" role="doc-biblioref">LeMire, 2010</a>; <a href="#ref-toulmin2003" role="doc-biblioref">Toulmin, 2003</a>)</span>, while the quantitative methods supply the technical detail needed in each setting.</p>
 <p>The selected models here are explained sufficiently for the reading. Regression, generalized linear models, prediction and causal design develop their calculations and conditions in the relevant method chapters. Factor and structural models have their full treatment in Part Two. Argument Chapter C will develop the additional measurement layer; understanding this chapter’s supplied results does not require completing that future unit.</p>
 <section id="key-terms" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="key-terms">Key terms</h3>
@@ -1391,7 +1436,13 @@ Table&nbsp;17: Selected terms introduced in Argument Chapter B.
 </section>
 <section id="ex-ch01a-02" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ex-ch01a-02">Exercise 2: Read the integrated answer (Foundational)</h3>
-<p>An invented feedback study assigns twelve of 24 classes to each format, with 20 students per class and repeated scores. Its later-performance contrast is 3.7886 points, with one-sided 95% lower bound 2.6285. Its weekly study-time contrast is 20.2128 minutes, with one-sided 95% upper bound 30.9011. The declared success rule requires gain greater than 2 points and extra time below 30 minutes. (1) Read each strand and give the integrated answer. (2) Explain why a test of time difference against zero would answer the wrong burden question. (3) In a separate invented language record, two learners score 58, 65, 68, 76 and 62, 63, 67, 68 at four equally spaced occasions. Explain why an average gain per interval of 6 or 2 is neither a constant observed slope nor the assignment effect at the last occasion.</p>
+<p>In an invented study, twelve of 24 classes receive each feedback format. Each class has 20 students with repeated scores. Adoption requires a twelve-week gain above 2 points and an increase in weekly study time below 30 minutes. The estimates are 3.7886 points and 20.2128 minutes. What further evidence would you seek before recommending adoption?</p>
+<p><strong>Further evidence.</strong> The classes were assigned to the two formats at random. The one-sided 95% lower bound for gain is 2.6285 points. The one-sided 95% upper bound for extra time is 30.9011 minutes.</p>
+<ol type="1">
+<li>Read each comparison and give the joint answer. How does this decision differ from guarding against any false rejection across comparisons?</li>
+<li>Explain why testing the time difference against zero answers the wrong burden question.</li>
+<li>In a separate invented language record, two learners score 58, 65, 68, 76 and 62, 63, 67, 68 at four equally spaced occasions. Explain why an average gain per interval of 6 or 2 is neither a constant observed slope nor the assignment effect at the last occasion.</li>
+</ol>
 <!-- prompt-id: CH01A-E03 -->
 </section>
 <section id="ex-ch01a-03" class="level3 unnumbered">
@@ -1401,17 +1452,41 @@ Table&nbsp;17: Selected terms introduced in Argument Chapter B.
 </section>
 <section id="ex-ch01a-04" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ex-ch01a-04">Exercise 4: Evaluate coordinated answers (Integrative)</h3>
-<p>On 98 historical occupation records, a report gives a positive marginal education slope 0.883, a conditional slope 0.1164 with interval [-0.4302, 0.6631], and ten-fold mean absolute errors 1.5412 for a full additive rule and 2.4031 for an education-only rule. A summary says, “Education has no effect, but the significant full regression proves accurate prediction of individual workers in a future country.” (1) Identify three changes of target or support in that summary. (2) Write a coherent replacement that retains the unresolved answer. (3) Explain when the six question-level evaluations suffice and when Cross-question coherence is added. (4) A separate supplied student-prediction rule has lower held-out error in its source records, but no later-cohort outcomes are available. What evidence is still needed for a future-cohort performance claim?</p>
+<p>An AI assistant concludes that more education will raise an individual worker’s future pay. It cites three results for the same 98 historical occupations, with income in thousands of Canadian dollars.</p>
+<ul>
+<li>The education slope is 0.883.</li>
+<li>Adjusting for prestige, percentage of women and occupation type gives a slope of 0.1164 with 95% interval [-0.4302, 0.6631].</li>
+<li>For one common ten-fold allocation, mean absolute errors pooled over occupations are 1.5412 for the full model and 2.4031 for education alone.</li>
+</ul>
+<ol type="1">
+<li>Reconstruct the three questions. What would you need to check before endorsing the assistant’s conclusion?</li>
+<li>Write a replacement that retains the unresolved answer. What record could show whether the prediction ranking survives other allocations?</li>
+<li>Explain when the six evaluation questions suffice and when to add Cross-question coherence.</li>
+<li>A student-prediction rule has lower held-out error in its source records. What further evidence would support a claim about a future cohort?</li>
+</ol>
 <!-- prompt-id: CH01A-E05 -->
 </section>
 <section id="ex-ch01a-05" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ex-ch01a-05">Exercise 5: Predict and explain a revision (Integrative)</h3>
-<p>An occupation-study plan declares income in thousand dollars, a conditional-association question, and two fixed prediction rules. During computation an analyst finds that a copied calculation divided income by 100 twice instead of by 1,000. Later the team asks whether increasing an individual worker’s education causes higher pay. (1) Predict which numerical outputs need rechecking after the scale repair and explain why this is not automatically a new question. (2) Explain why the later causal question needs a revised or additional construction cycle. (3) In a separate SEM, a corrected measurement-model coding error changes a confidence loading. Identify a later answer that must be revisited and one reason its numerical conclusion might nevertheless survive.</p>
+<p>An occupation study plans to analyze income in thousands of dollars. An analyst finds that a copied calculation divided income by 100 twice instead of by 1,000. Keep the records, least-squares models and folds fixed.</p>
+<ol type="1">
+<li>Predict how the repair changes the slopes, SEs, intervals, tests of zero slopes, predictions and MAEs. Which statements in the synthesis need rewriting? Does the question change?</li>
+<li>After seeing the results the team asks whether increasing an individual worker’s education causes higher pay. Explain why this needs a revised or additional construction cycle.</li>
+<li>In a separate SEM, a corrected measurement-model coding error changes a confidence loading. Identify a later answer that must be revisited and one reason its numerical conclusion might nevertheless survive.</li>
+</ol>
 <!-- prompt-id: CH01A-E06 -->
 </section>
 <section id="ex-ch01a-06" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ex-ch01a-06">Exercise 6: Read the published-study trace (Integrative)</h3>
-<p>Bloom and colleagues’ working-from-home experiment allocated 131 eligible volunteers to home work and 118 to the office. Table II, column 4 (p.&nbsp;187), analyzes logged weekly calls from 134 order takers, using 9,426 person-weeks, employee and week fixed effects, and employee-clustered uncertainty. It reports coefficient 0.120 and SE 0.025. A separate teaching reanalysis adds a recorded-group interaction; its two log-call contrasts are 0.1414 and 0.0994, with a direct difference -0.042 and SE 0.0495. (1) Explain the different roles of 249, 134 and 9,426. (2) Identify where to locate the implemented sample restriction and where to locate the published interpretation. (3) Explain why positive separate subgroup contrasts do not establish moderation. (4) Distinguish reading a stated causal reason from evaluating whether it also justifies generalization to all remote workers. The supplied study details are paraphrased from the article and the authors’ replication record; the interaction analysis is exploratory teaching work, not their reported finding.</p>
+<p>Bloom and colleagues’ experiment allocated 131 eligible volunteers to home work and 118 to the office. Table II, column 4 (p.&nbsp;187), analyzes logged weekly calls from 134 order takers using 9,426 person-weeks, employee and week fixed effects, and employee-clustered uncertainty. It reports a coefficient of 0.120 and SE of 0.025.</p>
+<p>An exploratory teaching analysis estimates log-call contrasts of 0.1414 for women and 0.0994 for men. What would you request to assess moderation?</p>
+<p><strong>Further evidence.</strong> The estimated difference (men minus women) is -0.042 with SE 0.0495. This extension is separate from the authors’ findings. The study details paraphrase the article and replication record.</p>
+<ol type="1">
+<li>Explain the different roles of 249, 134 and 9,426.</li>
+<li>Identify where to locate the implemented sample restriction and where to locate the published interpretation.</li>
+<li>Assess moderation. Why do two positive subgroup contrasts leave that question open?</li>
+<li>Distinguish reading a stated causal reason from evaluating whether it also justifies generalization to all remote workers.</li>
+</ol>
 <div style="page-break-after: always;"></div>
 </section>
 </section>

@@ -103,7 +103,7 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c03294a22ca32d369c42465dc17aab00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-64dd95085486ba474aa5073d996fd209.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -285,13 +285,31 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../part-one/chapter_08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Multiple Regression I: Adjusted Relationships, Group Comparisons, and Model Comparison</span></a>
+ <span class="menu-text">Multiple Regression, Model Comparison, and Diagnostics</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../part-one/chapter_09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Multiple Regression II: Model Assumptions, Diagnostics, and Respecification</span></a>
+ <span class="menu-text">Interaction and Moderation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Binary Logistic Regression</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extending the GLM: Nominal, Ordinal, and Count Outcomes</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistical Learning and Causal Inference with Regression</span></a>
   </div>
 </li>
     </ul>
@@ -334,50 +352,50 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#sec-ch5-inspect" id="toc-sec-ch5-inspect">Read and Prepare Observations</a>
+  <li><a href="#sec-ch5-inspect" id="toc-sec-ch5-inspect"><span class="header-section-number">1</span> Read and Prepare Observations</a>
   <ul>
-  <li><a href="#a-calculation-that-can-be-checked" id="toc-a-calculation-that-can-be-checked">A calculation that can be checked</a></li>
-  <li><a href="#a-data-frame-is-a-table-of-cases-and-variables" id="toc-a-data-frame-is-a-table-of-cases-and-variables">A data frame is a table of cases and variables</a></li>
-  <li><a href="#the-records-behind-a-summary" id="toc-the-records-behind-a-summary">The records behind a summary</a></li>
+  <li><a href="#a-calculation-that-can-be-checked" id="toc-a-calculation-that-can-be-checked"><span class="header-section-number">1.1</span> A calculation that can be checked</a></li>
+  <li><a href="#a-data-frame-is-a-table-of-cases-and-variables" id="toc-a-data-frame-is-a-table-of-cases-and-variables"><span class="header-section-number">1.2</span> A data frame is a table of cases and variables</a></li>
+  <li><a href="#the-records-behind-a-summary" id="toc-the-records-behind-a-summary"><span class="header-section-number">1.3</span> The records behind a summary</a></li>
   </ul></li>
-  <li><a href="#sec-ch5-summaries" id="toc-sec-ch5-summaries">Describe Distributions and Groups</a>
+  <li><a href="#sec-ch5-summaries" id="toc-sec-ch5-summaries"><span class="header-section-number">2</span> Describe Distributions and Groups</a>
   <ul>
-  <li><a href="#shape-centre-and-spread" id="toc-shape-centre-and-spread">Shape, centre, and spread</a></li>
-  <li><a href="#group-summaries-and-weighted-means" id="toc-group-summaries-and-weighted-means">Group summaries and weighted means</a></li>
-  <li><a href="#counts-proportions-and-a-binary-indicator" id="toc-counts-proportions-and-a-binary-indicator">Counts, proportions, and a binary indicator</a></li>
-  <li><a href="#transformations-and-the-normal-model" id="toc-transformations-and-the-normal-model">Transformations and the Normal model</a></li>
-  <li><a href="#ch05-distributions" id="toc-ch05-distributions">A compact distribution catalogue in R</a></li>
+  <li><a href="#shape-centre-and-spread" id="toc-shape-centre-and-spread"><span class="header-section-number">2.1</span> Shape, centre, and spread</a></li>
+  <li><a href="#group-summaries-and-weighted-means" id="toc-group-summaries-and-weighted-means"><span class="header-section-number">2.2</span> Group summaries and weighted means</a></li>
+  <li><a href="#counts-proportions-and-a-binary-indicator" id="toc-counts-proportions-and-a-binary-indicator"><span class="header-section-number">2.3</span> Counts, proportions, and a binary indicator</a></li>
+  <li><a href="#transformations-and-the-normal-model" id="toc-transformations-and-the-normal-model"><span class="header-section-number">2.4</span> Transformations and the Normal model</a></li>
+  <li><a href="#ch05-distributions" id="toc-ch05-distributions"><span class="header-section-number">2.5</span> A compact distribution catalogue in R</a></li>
   </ul></li>
-  <li><a href="#sec-ch5-relationships" id="toc-sec-ch5-relationships">Describe Relationships</a>
+  <li><a href="#sec-ch5-relationships" id="toc-sec-ch5-relationships"><span class="header-section-number">3</span> Describe Relationships</a>
   <ul>
-  <li><a href="#begin-with-the-plotted-observations" id="toc-begin-with-the-plotted-observations">Begin with the plotted observations</a></li>
-  <li><a href="#ch05-matrices" id="toc-ch05-matrices">Covariance and correlation matrices</a></li>
-  <li><a href="#pearson-rank-and-point-biserial-coefficients" id="toc-pearson-rank-and-point-biserial-coefficients">Pearson, rank, and point-biserial coefficients</a></li>
-  <li><a href="#ch05-partial" id="toc-ch05-partial">One-control partial correlation</a></li>
+  <li><a href="#begin-with-the-plotted-observations" id="toc-begin-with-the-plotted-observations"><span class="header-section-number">3.1</span> Begin with the plotted observations</a></li>
+  <li><a href="#ch05-matrices" id="toc-ch05-matrices"><span class="header-section-number">3.2</span> Covariance and correlation matrices</a></li>
+  <li><a href="#pearson-rank-and-point-biserial-coefficients" id="toc-pearson-rank-and-point-biserial-coefficients"><span class="header-section-number">3.3</span> Pearson, rank, and point-biserial coefficients</a></li>
+  <li><a href="#ch05-partial" id="toc-ch05-partial"><span class="header-section-number">3.4</span> One-control partial correlation</a></li>
   </ul></li>
-  <li><a href="#sec-ch5-sampling" id="toc-sec-ch5-sampling">Sampling Variation and Standard Errors</a>
+  <li><a href="#sec-ch5-sampling" id="toc-sec-ch5-sampling"><span class="header-section-number">4</span> Sampling Variation and Standard Errors</a>
   <ul>
-  <li><a href="#a-population-a-sample-and-a-target" id="toc-a-population-a-sample-and-a-target">A population, a sample, and a target</a></li>
-  <li><a href="#the-first-repeated-sample-calculation" id="toc-the-first-repeated-sample-calculation">The first repeated-sample calculation</a></li>
-  <li><a href="#concentration-and-sampling-shape" id="toc-concentration-and-sampling-shape">Concentration and sampling shape</a></li>
-  <li><a href="#bias-and-precision" id="toc-bias-and-precision">Bias and precision</a></li>
-  <li><a href="#sec-ch5-reshape" id="toc-sec-ch5-reshape">SE follows the unit and the comparison</a></li>
+  <li><a href="#a-population-a-sample-and-a-target" id="toc-a-population-a-sample-and-a-target"><span class="header-section-number">4.1</span> A population, a sample, and a target</a></li>
+  <li><a href="#the-first-repeated-sample-calculation" id="toc-the-first-repeated-sample-calculation"><span class="header-section-number">4.2</span> The first repeated-sample calculation</a></li>
+  <li><a href="#concentration-and-sampling-shape" id="toc-concentration-and-sampling-shape"><span class="header-section-number">4.3</span> Concentration and sampling shape</a></li>
+  <li><a href="#bias-and-precision" id="toc-bias-and-precision"><span class="header-section-number">4.4</span> Bias and precision</a></li>
+  <li><a href="#sec-ch5-reshape" id="toc-sec-ch5-reshape"><span class="header-section-number">4.5</span> SE follows the unit and the comparison</a></li>
   </ul></li>
-  <li><a href="#ch05-mean-inference" id="toc-ch05-mean-inference">Intervals and Tests for Means and Correlations</a>
+  <li><a href="#ch05-mean-inference" id="toc-ch05-mean-inference"><span class="header-section-number">5</span> Intervals and Tests for Means and Correlations</a>
   <ul>
-  <li><a href="#ch05-z-t" id="toc-ch05-z-t">Estimate, SE, critical value, and interval</a></li>
-  <li><a href="#supplied-summaries-and-a-planned-direction" id="toc-supplied-summaries-and-a-planned-direction">Supplied summaries and a planned direction</a></li>
-  <li><a href="#ch05-paired" id="toc-ch05-paired">Paired observations and complete pairs</a></li>
-  <li><a href="#ch05-welch" id="toc-ch05-welch">Two independent groups and Welch’s method</a></li>
-  <li><a href="#ch05-coverage" id="toc-ch05-coverage">Coverage belongs to the procedure</a></li>
-  <li><a href="#ch05-correlation-tests" id="toc-ch05-correlation-tests">A selected correlation test</a></li>
+  <li><a href="#ch05-z-t" id="toc-ch05-z-t"><span class="header-section-number">5.1</span> Estimate, SE, critical value, and interval</a></li>
+  <li><a href="#supplied-summaries-and-a-planned-direction" id="toc-supplied-summaries-and-a-planned-direction"><span class="header-section-number">5.2</span> Supplied summaries and a planned direction</a></li>
+  <li><a href="#ch05-paired" id="toc-ch05-paired"><span class="header-section-number">5.3</span> Paired observations and complete pairs</a></li>
+  <li><a href="#ch05-welch" id="toc-ch05-welch"><span class="header-section-number">5.4</span> Two independent groups and Welch’s method</a></li>
+  <li><a href="#ch05-coverage" id="toc-ch05-coverage"><span class="header-section-number">5.5</span> Coverage belongs to the procedure</a></li>
+  <li><a href="#ch05-correlation-tests" id="toc-ch05-correlation-tests"><span class="header-section-number">5.6</span> A selected correlation test</a></li>
   </ul></li>
-  <li><a href="#sec-ch5-report" id="toc-sec-ch5-report">Report the Study</a>
+  <li><a href="#sec-ch5-report" id="toc-sec-ch5-report"><span class="header-section-number">6</span> Report the Study</a>
   <ul>
-  <li><a href="#connect-the-question-methods-and-results" id="toc-connect-the-question-methods-and-results">Connect the question, methods and results</a></li>
-  <li><a href="#use-quarto-to-connect-the-study-and-its-source" id="toc-use-quarto-to-connect-the-study-and-its-source">Use Quarto to connect the study and its source</a></li>
+  <li><a href="#connect-the-question-methods-and-results" id="toc-connect-the-question-methods-and-results"><span class="header-section-number">6.1</span> Connect the question, methods and results</a></li>
+  <li><a href="#use-quarto-to-connect-the-study-and-its-source" id="toc-use-quarto-to-connect-the-study-and-its-source"><span class="header-section-number">6.2</span> Use Quarto to connect the study and its source</a></li>
   </ul></li>
-  <li><a href="#sec-ch5-summary" id="toc-sec-ch5-summary">Reading Bridge</a>
+  <li><a href="#sec-ch5-summary" id="toc-sec-ch5-summary"><span class="header-section-number">7</span> Reading Bridge</a>
   <ul>
   <li><a href="#key-terms" id="toc-key-terms">Key terms</a></li>
   <li><a href="#further-reading" id="toc-further-reading">Further reading</a></li>
@@ -419,16 +437,17 @@ window.Quarto = {
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 60</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>The result describes the three recorded scores. Using it to estimate another group’s mean would add a target and an account of how these observations inform that target. The calculation is simple; deciding what it answers still depends on the study.</p>
-<section id="sec-ch5-inspect" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch5-inspect">Read and Prepare Observations</h2>
+<p>You can ask an AI assistant to write an R script. Give it the question, the meaning of a row and the comparison you want. Before running the script, decide what would convince you that it used the right records. Trace one case through the code and check the count used in the output. A script can run without a warning and still answer a different question. Section 4.5 shows how even the right mean can hide a mistake.</p>
+<section id="sec-ch5-inspect" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="sec-ch5-inspect"><span class="header-section-number">1</span> Read and Prepare Observations</h2>
 <p><span id="sec-ch5-start"></span> <span id="ch05-data"></span></p>
-<section id="a-calculation-that-can-be-checked" class="level3">
-<h3 class="anchored" data-anchor-id="a-calculation-that-can-be-checked">A calculation that can be checked</h3>
+<section id="a-calculation-that-can-be-checked" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="a-calculation-that-can-be-checked"><span class="header-section-number">1.1</span> A calculation that can be checked</h3>
 <p><strong>R</strong> is the programming language and statistical computing platform used in this chapter. It performs calculations, fits statistical models and draws graphs <span class="citation" data-cites="rcore2025">(<a href="#ref-rcore2025" role="doc-biblioref">R Core Team, 2025</a>)</span>. A saved R script records the commands behind an answer so that the calculation can be checked and rerun. <strong>RStudio</strong> is an integrated development environment (IDE): a workspace that brings together a code editor, the R Console, plots and Help. We write and run commands in RStudio; R carries out the computations.</p>
 <p><strong>Quarto</strong> is software for professional publication. It brings prose, equations, R code, computed results, tables, figures and references together in one source document, which can be rendered as an HTML page, a typeset PDF, a Word document or a presentation <span class="citation" data-cites="quarto2026">(<a href="#ref-quarto2026" role="doc-biblioref">Posit Software, PBC, 2026</a>)</span>. For example, we can write a report in RStudio that explains the three quiz scores, asks R to calculate their mean, and uses Quarto to place the answer beside its explanation. When the scores change, rendering the document again can update the calculation and the report together. These three tools connect observations to a reported result. A reproducible computation can still answer the wrong question, so the records and their meaning come first.</p>
 </section>
-<section id="a-data-frame-is-a-table-of-cases-and-variables" class="level3">
-<h3 class="anchored" data-anchor-id="a-data-frame-is-a-table-of-cases-and-variables">A data frame is a table of cases and variables</h3>
+<section id="a-data-frame-is-a-table-of-cases-and-variables" class="level3" data-number="1.2">
+<h3 data-number="1.2" class="anchored" data-anchor-id="a-data-frame-is-a-table-of-cases-and-variables"><span class="header-section-number">1.2</span> A data frame is a table of cases and variables</h3>
 <p>A <strong>data frame</strong> is a table whose columns can hold different types of values. The entry <span class="math inline">\(x_{ij}\)</span> is case <span class="math inline">\(i\)</span>’s value on variable <span class="math inline">\(j\)</span>; text and category columns can sit beside numbers. Its layout should make the observational unit clear. In the next table a row represents one student; the columns give an identifier, a baseline score and a follow-up score, and student B’s follow-up score is unavailable. A row can instead record one person on one occasion or under one condition, so count the represented units as well as the rows.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>small <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">student =</span> <span class="fu">c</span>(<span class="st">"A"</span>, <span class="st">"B"</span>, <span class="st">"C"</span>),</span>
@@ -482,8 +501,8 @@ Table&nbsp;1: Three students, with one follow-up unavailable.
 </div>
 <p>Their changes, 5 and 8 points, average 6.5 points. Subtracting the two separately available means happens to give <span class="math inline">\(66.5-60=6.5\)</span> as well, but the baseline mean uses three students and the follow-up mean two. The agreement is a coincidence of these numbers; Exercise 3 changes one score and the two calculations part. The measurement definition and codebook must also support any decision to treat a recorded zero as an unavailable value.</p>
 </section>
-<section id="the-records-behind-a-summary" class="level3">
-<h3 class="anchored" data-anchor-id="the-records-behind-a-summary">The records behind a summary</h3>
+<section id="the-records-behind-a-summary" class="level3" data-number="1.3">
+<h3 data-number="1.3" class="anchored" data-anchor-id="the-records-behind-a-summary"><span class="header-section-number">1.3</span> The records behind a summary</h3>
 <p>The <a href="https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/airquality.html">airquality documentation</a> describes daily New York measurements from May to September 1973. A row is a day. <code>Ozone</code> is ozone in parts per billion (ppb), <code>Wind</code> wind speed in miles per hour, <code>Temp</code> maximum temperature in degrees Fahrenheit, and <code>Solar.R</code> solar radiation in Langleys. <code>Month</code> and <code>Day</code> identify dates within that period. There are 153 days and six variables, but ozone is recorded on only 116 days and missing on 37. The available ozone values are:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>air <span class="ot">&lt;-</span> airquality</span>
@@ -498,11 +517,11 @@ Table&nbsp;1: Three students, with one follow-up unavailable.
 <p>The 153 days are a historical record for one city and period. Complete records define the cases of a calculation; they do not establish random sampling. Treating these records as evidence about other years, unrecorded days or all New York summer days adds assumptions about selection, time and measurement, which Section 4 makes explicit.</p>
 </section>
 </section>
-<section id="sec-ch5-summaries" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch5-summaries">Describe Distributions and Groups</h2>
+<section id="sec-ch5-summaries" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="sec-ch5-summaries"><span class="header-section-number">2</span> Describe Distributions and Groups</h2>
 <p><span id="ch05-descriptions"></span></p>
-<section id="shape-centre-and-spread" class="level3">
-<h3 class="anchored" data-anchor-id="shape-centre-and-spread">Shape, centre, and spread</h3>
+<section id="shape-centre-and-spread" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="shape-centre-and-spread"><span class="header-section-number">2.1</span> Shape, centre, and spread</h3>
 <p>A distribution shows how the values are arranged. Before reducing the 116 ozone measurements to numbers, look at their shape. A histogram groups nearby values into intervals and counts the observations in each interval; a boxplot compresses their location and spread.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(ozone, <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">180</span>, <span class="at">by =</span> <span class="dv">20</span>), <span class="at">xlab =</span> <span class="st">"Ozone (ppb)"</span>, <span class="at">main =</span> <span class="st">""</span>)</span>
@@ -636,8 +655,8 @@ Table&nbsp;3: Two quartile rules applied to the same four values.
 </div>
 <p>The observations are the same; the rules differ. Type 7 uses positions 1.75 and 3.25, so each quartile moves part of the way between neighbouring values, and its IQR is half the other value. A reproducible report names the rule when it affects the answer, and a boxplot’s hinges need not equal either rule’s quartiles.</p>
 </section>
-<section id="group-summaries-and-weighted-means" class="level3">
-<h3 class="anchored" data-anchor-id="group-summaries-and-weighted-means">Group summaries and weighted means</h3>
+<section id="group-summaries-and-weighted-means" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="group-summaries-and-weighted-means"><span class="header-section-number">2.2</span> Group summaries and weighted means</h3>
 <p>For the ozone records, the month codes identify groups of days. A <strong>factor</strong> stores such categories with named levels in a stated order, and <code>tapply()</code> applies a function within each level:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>air_observed <span class="ot">&lt;-</span> <span class="fu">na.omit</span>(air[<span class="fu">c</span>(<span class="st">"Ozone"</span>, <span class="st">"Month"</span>)])</span>
@@ -729,8 +748,8 @@ Figure&nbsp;2: Recorded ozone distributions by month; each box uses that month�
 \]</span></p>
 <p>The rule applied to the five monthly ozone means returns 42.1293 ppb, the mean of all 116 recorded days. For June and July alone, with 9 and 26 recorded days, the recorded-day mean is 51.4857 ppb and the equal-month mean 44.2799 ppb. Neither is the correct one in general: the question decides whether days or months receive equal weight.</p>
 </section>
-<section id="counts-proportions-and-a-binary-indicator" class="level3">
-<h3 class="anchored" data-anchor-id="counts-proportions-and-a-binary-indicator">Counts, proportions, and a binary indicator</h3>
+<section id="counts-proportions-and-a-binary-indicator" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="counts-proportions-and-a-binary-indicator"><span class="header-section-number">2.3</span> Counts, proportions, and a binary indicator</h3>
 <p>The <a href="https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/mtcars.html">mtcars documentation</a> describes 32 car-model records from the 1974 <em>Motor Trend</em> magazine, covering 1973–1974 models. Each row is a car model. The variable <code>mpg</code> gives fuel economy in miles per US gallon, while <code>am</code> codes automatic transmission as 0 and manual transmission as 1. Use 20 mpg as a teaching threshold, label the transmission categories, and form their two-way table:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>cars <span class="ot">&lt;-</span> mtcars</span>
@@ -792,8 +811,8 @@ Table&nbsp;5: Three percentages from one table, each with its denominator.
 <p>The first two rows condition on transmission and differ by 55.8704 percentage points. The third reverses the condition: among the 14 models that meet the threshold, 71.4286% are manual. “Meeting the threshold among manual models” and “manual among threshold-meeting models” answer different questions, and naming the denominator keeps them apart. The percentages describe an association among the 32 recorded models, whose transmission groups also differ in weight and engine. Neither direction of conditioning identifies what changing a transmission would do.</p>
 <p>A binary indicator has one further property: its mean is the proportion coded 1. Of the 32 models, 14 meet the threshold, so the indicator <code>cars$mpg &gt;= 20</code> has mean <span class="math inline">\(14/32=.4375\)</span>. The 0/1 <code>am</code> variable is such an indicator, and Section 3.3 uses it in a point-biserial correlation; Section 5.5 uses a 0/1 indicator to describe interval coverage.</p>
 </section>
-<section id="transformations-and-the-normal-model" class="level3">
-<h3 class="anchored" data-anchor-id="transformations-and-the-normal-model">Transformations and the Normal model</h3>
+<section id="transformations-and-the-normal-model" class="level3" data-number="2.4">
+<h3 data-number="2.4" class="anchored" data-anchor-id="transformations-and-the-normal-model"><span class="header-section-number">2.4</span> Transformations and the Normal model</h3>
 <p>A linear transformation changes location and units predictably. If <span class="math inline">\(y_i=a+bx_i\)</span>, the mean becomes <span class="math inline">\(a+b\bar x\)</span>, the variance <span class="math inline">\(b^2s^2\)</span> and the SD <span class="math inline">\(|b|s\)</span>. The Celsius conversion has <span class="math inline">\(a=-32(5/9)\)</span> and <span class="math inline">\(b=5/9\)</span>, so the mean temperature of 77.8824 and SD of 9.4653 degrees Fahrenheit become 25.4902 and 5.2585 degrees Celsius: subtracting the constant moves the mean only, and the factor <span class="math inline">\(5/9\)</span> rescales both.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>temp <span class="ot">&lt;-</span> (air<span class="sc">$</span>Temp <span class="sc">-</span> <span class="dv">32</span>) <span class="sc">*</span> <span class="dv">5</span> <span class="sc">/</span> <span class="dv">9</span></span>
@@ -876,8 +895,8 @@ Figure&nbsp;3: Probability is an area under a stipulated Normal density.
 </div>
 <p>The curve’s height is a density. Probability belongs to an area, such as the shaded region in <a href="#fig-ch05-normal-area" class="quarto-xref">Figure&nbsp;3</a>, rather than to the height at one exact score.</p>
 </section>
-<section id="ch05-distributions" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-distributions">A compact distribution catalogue in R</h3>
+<section id="ch05-distributions" class="level3" data-number="2.5">
+<h3 data-number="2.5" class="anchored" data-anchor-id="ch05-distributions"><span class="header-section-number">2.5</span> A compact distribution catalogue in R</h3>
 <p>The binomial model shows how the four prefixes ask different questions of one process. <span class="math inline">\(X\sim\operatorname{Binomial}(20,.3)\)</span> counts successes in 20 independent trials with success probability .3:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">d =</span> <span class="fu">dbinom</span>(<span class="dv">4</span>, <span class="at">size =</span> <span class="dv">20</span>, <span class="at">prob =</span> .<span class="dv">3</span>),</span>
@@ -977,12 +996,12 @@ Table&nbsp;7: Distribution functions respect the model’s support and parameter
 </div>
 </section>
 </section>
-<section id="sec-ch5-relationships" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch5-relationships">Describe Relationships</h2>
+<section id="sec-ch5-relationships" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="sec-ch5-relationships"><span class="header-section-number">3</span> Describe Relationships</h2>
 <p><span id="ch05-correlations"></span></p>
 <p>The same 32 complete car-model records support this section’s plots, coefficients and matrices. These describe the recorded relationships; Section 5.6 adds inference about a process correlation.</p>
-<section id="begin-with-the-plotted-observations" class="level3">
-<h3 class="anchored" data-anchor-id="begin-with-the-plotted-observations">Begin with the plotted observations</h3>
+<section id="begin-with-the-plotted-observations" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="begin-with-the-plotted-observations"><span class="header-section-number">3.1</span> Begin with the plotted observations</h3>
 <p>Mean comparisons group observations by a category. A relationship between two quantitative variables begins instead with pairs of values. For the 32 car models, <code>wt</code> measures weight in thousands of pounds and <code>mpg</code> fuel economy in miles per US gallon. All 32 rows record both, so the graph and every numerical description use the same rows:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(mtcars<span class="sc">$</span>wt, mtcars<span class="sc">$</span>mpg, <span class="at">pch =</span> <span class="dv">16</span>,</span>
@@ -1035,8 +1054,8 @@ Figure&nbsp;6: An exact curved relationship with zero Pearson correlation.
 </div>
 <p>The cross-products at <span class="math inline">\(x\)</span> and <span class="math inline">\(-x\)</span> cancel by symmetry, although knowing <span class="math inline">\(x\)</span> determines <span class="math inline">\(y\)</span>. Pearson correlation describes linear association, so “the variables are unrelated” would overstate this result.</p>
 </section>
-<section id="ch05-matrices" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-matrices">Covariance and correlation matrices</h3>
+<section id="ch05-matrices" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="ch05-matrices"><span class="header-section-number">3.2</span> Covariance and correlation matrices</h3>
 <p>A covariance matrix extends the pairwise calculation to several variables: its diagonal holds variances and its off-diagonal entries covariances. A correlation matrix standardizes each entry, with ones on the diagonal for variables with positive variance. Both describe one common set of rows. For fuel economy, gross horsepower (<code>hp</code>) and weight, all 32 rows are complete, and three lines produce both matrices.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>X <span class="ot">&lt;-</span> mtcars[<span class="fu">c</span>(<span class="st">"mpg"</span>, <span class="st">"hp"</span>, <span class="st">"wt"</span>)]</span>
@@ -1150,8 +1169,8 @@ Figure&nbsp;7: Every off-diagonal matrix entry summarizes a pair of measurements
 </div>
 <p><code>diag(d)</code> places the SDs on the diagonal of <span class="math inline">\(\mathbf D\)</span>, and <code>%*%</code> multiplies matrices, so the last line computes <span class="math inline">\(\mathbf{DRD}\)</span>. Correlations alone therefore cannot recover the covariance matrix: the SDs and their units are also needed. Multiplying each correlation by the corresponding pair of SDs reconstructs its covariance. A constant column has zero SD and an undefined correlation, so it must be detected before converting. Common rows matter when measurements are missing. Computing each entry from a different pairwise subset can produce a matrix that describes no single joint sample and is not positive semidefinite, so it can imply an impossible negative variance for a combination of the variables. For airquality’s ozone, solar radiation and wind, the individual recorded counts are 116, 146 and 153, but the common set contains 111 days.</p>
 </section>
-<section id="pearson-rank-and-point-biserial-coefficients" class="level3">
-<h3 class="anchored" data-anchor-id="pearson-rank-and-point-biserial-coefficients">Pearson, rank, and point-biserial coefficients</h3>
+<section id="pearson-rank-and-point-biserial-coefficients" class="level3" data-number="3.3">
+<h3 data-number="3.3" class="anchored" data-anchor-id="pearson-rank-and-point-biserial-coefficients"><span class="header-section-number">3.3</span> Pearson, rank, and point-biserial coefficients</h3>
 <p>Pearson correlation uses the measured scales and describes linear association. <strong>Spearman correlation</strong> applies Pearson’s formula to the ranks and describes monotone association: values move consistently in one direction, even along a curve. <strong>Kendall correlation</strong> compares concordant and discordant orderings of pairs, with an adjustment for ties. For mpg and horsepower:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">Pearson =</span> <span class="fu">cor</span>(X<span class="sc">$</span>mpg, X<span class="sc">$</span>hp),</span>
@@ -1224,8 +1243,8 @@ Table&nbsp;10: Four coefficients, what each describes, and its value.
 </div>
 <p>The different magnitudes do not make the largest coefficient the best description in general: the question and the plot decide which association matters. With average ranks, tied horsepower values share the average of the positions they would occupy; the rank plot and Spearman coefficient use those same ranks. Ties also affect test calibration. The point-biserial .5998 corresponds to manual and automatic means of 24.3923 and 17.1474 mpg; reversing the 0/1 coding reverses its sign and leaves the same two groups. For more than two categories, arbitrary numerical labels do not define a meaningful scale for correlation, so the coding must follow the variable’s role.</p>
 </section>
-<section id="ch05-partial" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-partial">One-control partial correlation</h3>
+<section id="ch05-partial" class="level3" data-number="3.4">
+<h3 data-number="3.4" class="anchored" data-anchor-id="ch05-partial"><span class="header-section-number">3.4</span> One-control partial correlation</h3>
 <p>Changing the cases and adjusting a relationship on the same cases answer different questions. For variables <span class="math inline">\(X\)</span>, <span class="math inline">\(Y\)</span> and <span class="math inline">\(Z\)</span>, the <strong>partial correlation</strong> of <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> controlling linearly for <span class="math inline">\(Z\)</span> is</p>
 <p><span class="math display">\[
 r_{XY\cdot Z}=\frac{r_{XY}-r_{XZ}r_{YZ}}
@@ -1260,11 +1279,11 @@ Figure&nbsp;9: Mileage and horsepower after separately fitting their linear rela
 <p>Section 5.6 supplies the test when this partial coefficient is the preselected question. Linear adjustment keeps the same cases; restricting the analysis to lighter cars would instead change the records, and the two operations need not yield the same relationship.</p>
 </section>
 </section>
-<section id="sec-ch5-sampling" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch5-sampling">Sampling Variation and Standard Errors</h2>
+<section id="sec-ch5-sampling" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="sec-ch5-sampling"><span class="header-section-number">4</span> Sampling Variation and Standard Errors</h2>
 <p><span id="ch05-sampling"></span></p>
-<section id="a-population-a-sample-and-a-target" class="level3">
-<h3 class="anchored" data-anchor-id="a-population-a-sample-and-a-target">A population, a sample, and a target</h3>
+<section id="a-population-a-sample-and-a-target" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="a-population-a-sample-and-a-target"><span class="header-section-number">4.1</span> A population, a sample, and a target</h3>
 <p>Section 1 distinguished the recorded days from a wider population. A population inference now needs the process by which its observations were selected. Filtering recorded values in R describes which observations enter a particular calculation; it supplies no random sampling mechanism. The invented school system, with 20,000 students in schools of different types, gives a compact reminder:</p>
 <div id="tbl-ch05-sampling-schemes" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[30,70]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1428,8 +1447,8 @@ Table&nbsp;13: Inferential objects with their R counterparts.
 </div>
 <p><a href="#tbl-ch05-inferential-objects" class="quarto-xref">Table&nbsp;13</a> separates the scientific target from its computational representation. Storing a result in an object named <code>estimate</code> does not define its estimand; that definition comes from the question, the participants, the comparison and the outcome.</p>
 </section>
-<section id="the-first-repeated-sample-calculation" class="level3">
-<h3 class="anchored" data-anchor-id="the-first-repeated-sample-calculation">The first repeated-sample calculation</h3>
+<section id="the-first-repeated-sample-calculation" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="the-first-repeated-sample-calculation"><span class="header-section-number">4.2</span> The first repeated-sample calculation</h3>
 <p>Consider independent exponential waits with mean and SD both 10 minutes, many short and a few long. R’s <code>rexp()</code> uses the <strong>rate</strong>, the reciprocal of the mean, so <code>rate = 1 / 10</code> gives a ten-minute mean. One call repeats the whole sampling operation, drawing five waits and averaging them, 5,000 times:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">60203</span>)</span>
@@ -1519,8 +1538,8 @@ Table&nbsp;14: Repetitions and study size change different things (seed 60203).
 <p>From panel (a) to panel (b) only the number of repetitions changes. The histogram becomes smoother and its empirical SE settles near the model SE <span class="math inline">\(10/\sqrt{30}=1.8257\)</span> minutes, which has not changed: more repetitions show the same sampling distribution more steadily. From panel (b) to panel (c) the study size quadruples, so the model SE halves to <span class="math inline">\(10/\sqrt{120}=0.9129\)</span> minutes and the histogram narrows. The density scale makes each bar’s area the fraction of generated means in its interval, so the three panels are directly comparable. With finitely many repetitions, an empirical SE need not equal its model value exactly.</p>
 <p>Keep three quantities distinct. The 10-minute SD describes individual waits. The SE describes how sample means vary at a stated study size. A particular sample’s <strong>error</strong>, such as <span class="math inline">\(11.3-10=1.3\)</span> minutes for an illustrative mean of 11.3, is one realized departure from the target; an SE summarizes the distribution of possible estimates and does not reveal the error of a particular one. Halving an SE under this model takes four times as many observations.</p>
 </section>
-<section id="concentration-and-sampling-shape" class="level3">
-<h3 class="anchored" data-anchor-id="concentration-and-sampling-shape">Concentration and sampling shape</h3>
+<section id="concentration-and-sampling-shape" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="concentration-and-sampling-shape"><span class="header-section-number">4.3</span> Concentration and sampling shape</h3>
 <p>Two results explain the changing distributions of sample means. The <strong>law of large numbers</strong> concerns concentration: under its conditions, larger samples make the mean more likely to lie close to the population mean. The <strong>central limit theorem</strong> concerns shape: under conditions such as independent, identically distributed observations with finite variance, the centred and scaled sample mean approaches a Normal distribution. A running mean shows the first idea along one sequence of draws: after draw <span class="math inline">\(k\)</span>, average the first <span class="math inline">\(k\)</span> waits.</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -1562,8 +1581,8 @@ Figure&nbsp;12: Individual waits and averages answer different questions. The li
 </div>
 <p>This extends Chapter 2’s waiting-time example using 5, 30 and 120 waits, so the larger study is the same one compared in Section 4.2. The histograms of <a href="#fig-ch05-waiting" class="quarto-xref">Figure&nbsp;12</a> change shape as well as width: means of larger samples become more nearly symmetric, although individual waits keep their exponential distribution. Concentration describes closeness to the target; the central limit theorem describes the sampling shape after centring and scaling. Neither makes individual observations Normal. Strong dependence, extreme tails or a dominating observation can make a familiar approximation poor, and there is no universal sample-size cutoff.</p>
 </section>
-<section id="bias-and-precision" class="level3">
-<h3 class="anchored" data-anchor-id="bias-and-precision">Bias and precision</h3>
+<section id="bias-and-precision" class="level3" data-number="4.4">
+<h3 data-number="4.4" class="anchored" data-anchor-id="bias-and-precision"><span class="header-section-number">4.4</span> Bias and precision</h3>
 <p>An estimator’s <strong>expectation</strong> is its probability-weighted average across the declared repetitions, and its <strong>bias</strong> is that expectation minus the target. An estimator averaging 3.4 when the target is 3 has bias 0.4. <strong>Precision</strong> concerns how tightly the possible values cluster: an estimator can be centred correctly and still vary widely from one sample to the next.</p>
 <p>To compare the two variance divisors, change the target to the variance of the waiting-time process, 100 squared minutes. For each of 5,000 independent samples of five waits, compute one variance with divisor <span class="math inline">\(n-1\)</span> and one with divisor <span class="math inline">\(n\)</span>. The second is always four-fifths of the first for samples of five; <a href="#tbl-ch05-bias-evidence" class="quarto-xref">Table&nbsp;15</a> reports their averages.</p>
 <div id="tbl-ch05-bias-evidence" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[34,33,33]">
@@ -1614,19 +1633,26 @@ E\left\{\frac{1}{n}\sum_{i=1}^{n}(X_i-\bar X)^2\right\}=\frac{n-1}{n}\sigma^2.
 \]</span></p>
 <p>The <span class="math inline">\(n-1\)</span> rule is unbiased under the independent common-distribution model; the <span class="math inline">\(n\)</span> rule has downward bias <span class="math inline">\(\sigma^2/n=20\)</span> squared minutes here. The simulation average 101.2241 can differ from 100 even for the unbiased rule, because 5,000 samples approximate the expectation rather than enumerating every possible sample. Both rules can be far from 100 in a single sample. The <span class="math inline">\(n\)</span> estimate is always four-fifths of the <span class="math inline">\(n-1\)</span> estimate here, so it varies less across repetitions while being centred on the wrong value: an apparently stable estimate can systematically miss its target, which is why precision and bias are reported separately.</p>
 </section>
-<section id="sec-ch5-reshape" class="level3">
-<h3 class="anchored" data-anchor-id="sec-ch5-reshape">SE follows the unit and the comparison</h3>
-<p>An SE follows the observational units that can vary independently. The <a href="https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/sleep.html">sleep documentation</a> describes extra hours of sleep, relative to a control period, under two drugs for ten people. <code>ID</code> identifies a person, <code>group</code> a drug and <code>extra</code> the extra hours; negative values mean less sleep than under control. Twenty measurement rows therefore represent ten people, and alignment by person comes before subtraction:</p>
+<section id="sec-ch5-reshape" class="level3" data-number="4.5">
+<h3 data-number="4.5" class="anchored" data-anchor-id="sec-ch5-reshape"><span class="header-section-number">4.5</span> SE follows the unit and the comparison</h3>
+<p>Suppose two files give extra hours of sleep under two drugs. A script subtracts the lists row by row. What would you need to know before using the standard error it reports?</p>
+<p>An SE follows the observational units that can vary independently. The <a href="https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/sleep.html">sleep documentation</a> describes extra hours of sleep, relative to a control period, under two drugs for ten people. <code>ID</code> identifies a person, <code>group</code> a drug and <code>extra</code> the extra hours; negative values mean less sleep than under control. Twenty measurement rows therefore represent ten people, and alignment by person comes before subtraction. First check whether the records contain one row for each person under each drug.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>sleep_wide <span class="ot">&lt;-</span> <span class="fu">reshape</span>(sleep, <span class="at">idvar =</span> <span class="st">"ID"</span>, <span class="at">timevar =</span> <span class="st">"group"</span>,</span>
-<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">direction =</span> <span class="st">"wide"</span>)</span>
-<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>sleep_d <span class="ot">&lt;-</span> sleep_wide<span class="sc">$</span>extra<span class="fl">.2</span> <span class="sc">-</span> sleep_wide<span class="sc">$</span>extra<span class="fl">.1</span></span>
-<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">mean =</span> <span class="fu">mean</span>(sleep_d), <span class="at">SD =</span> <span class="fu">sd</span>(sleep_d),</span>
-<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">SE =</span> <span class="fu">sd</span>(sleep_d) <span class="sc">/</span> <span class="fu">sqrt</span>(<span class="fu">length</span>(sleep_d)))</span>
-<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;         mean           SD           SE </span></span>
-<span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 1.5800000000 1.2299954833 0.3889587239</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="fu">all</span>(<span class="fu">table</span>(sleep<span class="sc">$</span>ID, sleep<span class="sc">$</span>group) <span class="sc">==</span> <span class="dv">1</span>)</span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] TRUE</span></span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>sleep_wide <span class="ot">&lt;-</span> <span class="fu">reshape</span>(sleep, <span class="at">idvar =</span> <span class="st">"ID"</span>, <span class="at">timevar =</span> <span class="st">"group"</span>,</span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">direction =</span> <span class="st">"wide"</span>)</span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a>usable <span class="ot">&lt;-</span> <span class="fu">complete.cases</span>(sleep_wide[<span class="fu">c</span>(<span class="st">"extra.1"</span>, <span class="st">"extra.2"</span>)])</span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(usable)</span>
+<span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 10</span></span>
+<span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a>sleep_wide <span class="ot">&lt;-</span> sleep_wide[usable, ]</span>
+<span id="cb38-9"><a href="#cb38-9" aria-hidden="true" tabindex="-1"></a>sleep_d <span class="ot">&lt;-</span> sleep_wide<span class="sc">$</span>extra<span class="fl">.2</span> <span class="sc">-</span> sleep_wide<span class="sc">$</span>extra<span class="fl">.1</span></span>
+<span id="cb38-10"><a href="#cb38-10" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">mean =</span> <span class="fu">mean</span>(sleep_d), <span class="at">SD =</span> <span class="fu">sd</span>(sleep_d),</span>
+<span id="cb38-11"><a href="#cb38-11" aria-hidden="true" tabindex="-1"></a>  <span class="at">SE =</span> <span class="fu">sd</span>(sleep_d) <span class="sc">/</span> <span class="fu">sqrt</span>(<span class="fu">length</span>(sleep_d)))</span>
+<span id="cb38-12"><a href="#cb38-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;         mean           SD           SE </span></span>
+<span id="cb38-13"><a href="#cb38-13" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; 1.5800000000 1.2299954833 0.3889587239</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Each person’s two measurements occupy one row, as <code>extra.1</code> and <code>extra.2</code>. A valid pair matches the same person in both conditions. The subtraction is <strong>drug 2 minus drug 1</strong>. The ten differences have mean 1.58 hours and SD 1.23 hours, and because the same people enter both conditions, the mean difference equals the difference of the condition means, <span class="math inline">\(2.33-0.75=1.58\)</span>. Their variance keeps the pairing:</p>
+<p>The first result, <code>TRUE</code>, confirms the row counts. <code>reshape()</code> uses the ID to put each person’s two measurements on one row. A row can be present while its measurement is missing, so <code>usable</code> marks the people with an observed value under both drugs. Here all ten are usable. Keeping only those rows makes the calculation by hand and the paired test in Section 5.3 use the same people. We subtract <strong>drug 1 from drug 2</strong>. The ten differences have mean 1.58 hours and SD 1.23 hours, and because the same people enter both conditions, the mean difference equals the difference of the condition means, <span class="math inline">\(2.33-0.75=1.58\)</span>. Reordering just one list before subtracting by position would preserve both means. It could change who was compared with whom and hence the SE. Exercise 6 illustrates this with four people. For correctly matched records the variance of the differences keeps the covariance within people,</p>
 <p><span class="math display">\[
 s_d^2=s_2^2+s_1^2-2s_{12},
 \]</span></p>
@@ -1681,10 +1707,10 @@ Table&nbsp;16: Two SE calculations for the same ten people.
 <p>Two other design consequences follow the same principle. If schools are independent blocks, uncertainty follows their contrasts rather than the student identifiers within them. Sampling without replacement from a finite register changes uncertainty through the sampling fraction. Across these settings, the estimand, dependence and design decide the uncertainty calculation; row counts alone cannot.</p>
 </section>
 </section>
-<section id="ch05-mean-inference" class="level2">
-<h2 class="anchored" data-anchor-id="ch05-mean-inference">Intervals and Tests for Means and Correlations</h2>
-<section id="ch05-z-t" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-z-t">Estimate, SE, critical value, and interval</h3>
+<section id="ch05-mean-inference" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="ch05-mean-inference"><span class="header-section-number">5</span> Intervals and Tests for Means and Correlations</h2>
+<section id="ch05-z-t" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="ch05-z-t"><span class="header-section-number">5.1</span> Estimate, SE, critical value, and interval</h3>
 <p>An estimate answers a numerical question; an interval describes uncertainty about its target under a stated procedure. Before asking R for either, name the outcome and its units, the included observations, the parameter and the repetition that makes an SE meaningful: the model and design determine the calculation, and a function’s default cannot supply them. The common construction is</p>
 <p><span class="math display">\[
 \text{interval}=\widehat\theta\pm c^*
@@ -1769,8 +1795,8 @@ Table&nbsp;17: One mean, two explicitly different uncertainty assumptions.
 </div>
 <p>The t row uses the observed SD, 6.0269, and the critical value 2.0395. Both its SE and its multiplier exceed those of the known-SD row, so its interval is wider. Both intervals contain 20 mpg, matching their tests’ failure to reject that null at .05; this matching holds when interval and test share a method, assumptions and calibration. A p-value is a tail probability under the null and those conditions, not the probability that the null is true, and including 20 establishes neither exact equality nor practical equivalence. An interval for a process mean also differs from a range containing 95% of individual cars. These calculations illustrate working process models: the historical collection of car models does not become a probability sample when <code>t.test()</code> runs, and a broader inference needs a supported target process with appropriate dependence and distribution conditions.</p>
 </section>
-<section id="supplied-summaries-and-a-planned-direction" class="level3">
-<h3 class="anchored" data-anchor-id="supplied-summaries-and-a-planned-direction">Supplied summaries and a planned direction</h3>
+<section id="supplied-summaries-and-a-planned-direction" class="level3" data-number="5.2">
+<h3 data-number="5.2" class="anchored" data-anchor-id="supplied-summaries-and-a-planned-direction"><span class="header-section-number">5.2</span> Supplied summaries and a planned direction</h3>
 <p>An invented district study supplies only summaries: <span class="math inline">\(n=25\)</span>, mean 52 and sample SD 5 under independent Normal sampling. They are enough, so we use them directly rather than inventing observations to pass into <code>t.test()</code>. For the null mean 50, the estimated SE is <span class="math inline">\(5/\sqrt{25}=1\)</span> and the statistic is <span class="math inline">\(t=(52-50)/1=2\)</span> on 24 df. <code>pt()</code> turns the statistic into tail areas:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">two_sided =</span> <span class="dv">2</span> <span class="sc">*</span> <span class="fu">pt</span>(<span class="dv">2</span>, <span class="at">df =</span> <span class="dv">24</span>, <span class="at">lower.tail =</span> <span class="cn">FALSE</span>),</span>
@@ -1780,8 +1806,8 @@ Table&nbsp;17: One mean, two explicitly different uncertainty assumptions.
 </div>
 <p>The two-sided p-value is .0569; the upper-tail p-value for the alternative <span class="math inline">\(\mu&gt;50\)</span> is .0285. They differ because they answer different questions, and a directional alternative must come from the question before the result is seen. Had the planned alternative been <span class="math inline">\(\mu&lt;50\)</span>, the same statistic would give lower-tail <span class="math inline">\(p=.9715\)</span>, above .5; halving a two-sided p-value blindly can therefore report the wrong tail. The two-sided 95% interval is [49.9361, 54.0639], using R’s critical value 2.0639, and it contains 50, consistent with the two-sided test; the upper-tail test does not correspond to that interval. The rounded t-table value 2.064 gives [49.936, 54.064]; a task that stipulates that rounded critical value keeps those endpoints. The difference is rounding, not a changed conclusion.</p>
 </section>
-<section id="ch05-paired" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-paired">Paired observations and complete pairs</h3>
+<section id="ch05-paired" class="level3" data-number="5.3">
+<h3 data-number="5.3" class="anchored" data-anchor-id="ch05-paired"><span class="header-section-number">5.3</span> Paired observations and complete pairs</h3>
 <p>The sleep measurements return us to a comparison whose unit is a person: ten complete pairs, not twenty independent people. Their condition means are 0.75 and 2.33 hours, and the mean of their aligned differences is 1.58 hours. Nine differences are positive and one is zero, ranging from 0 to 4.6 hours.</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -1815,8 +1841,8 @@ Figure&nbsp;13: Two measurements for each of ten people.
 <p>The output gives <span class="math inline">\(t(9)=4.0621\)</span>, <span class="math inline">\(p=.0028\)</span> and the 95% interval [0.7001, 2.4599] hours around the mean difference 1.58. A paired t calculation is a one-sample t calculation on the within-person differences, so the same result follows from <code>t.test(sleep_d)</code>. Raising the confidence to 99% widens the interval to [0.3159, 2.8441] while the observations and the estimate stay the same.</p>
 <p>With missing measurements, keep the rows that have both values before forming differences; removing missing entries separately from each column could align different people. Complete-pair analysis also changes who contributes and may need a missingness justification: a software exclusion is not that justification. The interval concerns a process mean, not a guarantee of benefit for every person, and ten differences give limited protection against non-Normal tails or influential cases. Neither the paired call nor the dataset establishes random sampling, treatment order, absence of carryover or the other conditions needed for a causal interpretation.</p>
 </section>
-<section id="ch05-welch" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-welch">Two independent groups and Welch’s method</h3>
+<section id="ch05-welch" class="level3" data-number="5.4">
+<h3 data-number="5.4" class="anchored" data-anchor-id="ch05-welch"><span class="header-section-number">5.4</span> Two independent groups and Welch’s method</h3>
 <p>Now compare separate automatic and manual car models. Let <span class="math inline">\(\Delta\mu=\mu_A-\mu_M\)</span> be the automatic-minus-manual process mean mpg difference. Under an independent-groups working model the two means contribute separate variance terms. Welch’s method estimates both and allows the group variances to differ <span class="citation" data-cites="welch1947">(<a href="#ref-welch1947" role="doc-biblioref">Welch, 1947</a>)</span>. With <span class="math inline">\(a=s_A^2/n_A\)</span> and <span class="math inline">\(b=s_M^2/n_M\)</span>,</p>
 <p><span class="math display">\[
 \widehat{\Delta\mu}=\bar y_A-\bar y_M,\qquad
@@ -1889,8 +1915,8 @@ Table&nbsp;18: The same automatic-minus-manual estimate, <span class="math inlin
 </div>
 <p>The estimate and the observations are unchanged; the variance assumption and the calibration differ. The equal-variance t reference is exact for independent Normal groups with a common variance, whereas Welch’s reference remains approximate even for independent Normal groups with unequal variances. The choice comes from the design and subject knowledge before the analysis: a smaller p-value, or a preliminary variance test, is not a reason to adopt the common-variance assumption. Neither method resolves the differences in weight, engine and other features that accompany transmission, so these observational comparisons do not isolate a transmission effect.</p>
 </section>
-<section id="ch05-coverage" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-coverage">Coverage belongs to the procedure</h3>
+<section id="ch05-coverage" class="level3" data-number="5.5">
+<h3 data-number="5.5" class="anchored" data-anchor-id="ch05-coverage"><span class="header-section-number">5.5</span> Coverage belongs to the procedure</h3>
 <p>What makes an interval procedure a 95% procedure? A known process lets us see. Let independent differences be Normal with mean 1.5 hours and SD 1.2 hours; these are teaching constants, not a reconstruction of the sleep study. Each repeated study draws fresh differences, estimates their mean and SE, and forms a 95% t interval; recalculating one interval on the same observations would reproduce that interval, not test the procedure. Before looking at <a href="#fig-ch05-coverage" class="quarto-xref">Figure&nbsp;14</a>, predict what will change when each study grows from 10 to 40 observations: the interval widths, the procedure’s nominal coverage, or both?</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -1970,8 +1996,8 @@ Table&nbsp;19: Coverage of 95% t intervals from the Normal process, using 2,000 
 \]</span></p>
 <p>All three fractions lie within one MCSE of .95. Increasing <span class="math inline">\(B\)</span> reduces the simulation noise, quadrupling it halves the MCSE. Increasing <span class="math inline">\(n\)</span> supplies more information in each study and narrows the intervals, from 10 to 40 halving the model SE, without raising the nominal 95% coverage above 95%. The individual-difference SD, the mean’s SE and the simulation’s MCSE describe different sources of variation. For one observed interval the parameter is inside or outside; the 95% describes repeated use of the procedure.</p>
 </section>
-<section id="ch05-correlation-tests" class="level3">
-<h3 class="anchored" data-anchor-id="ch05-correlation-tests">A selected correlation test</h3>
+<section id="ch05-correlation-tests" class="level3" data-number="5.6">
+<h3 data-number="5.6" class="anchored" data-anchor-id="ch05-correlation-tests"><span class="header-section-number">5.6</span> A selected correlation test</h3>
 <p>The descriptive weight–mpg correlation concerns the recorded models. Inference adds a target process correlation <span class="math inline">\(\rho\)</span> and a supporting model. Suppose we selected the two-sided null <span class="math inline">\(H_0:\rho=0\)</span> before examining the result, with level <span class="math inline">\(\alpha=.05\)</span>. Under independent bivariate-Normal sampling the zero-correlation statistic</p>
 <p><span class="math display">\[
 t=r\sqrt{\frac{n-2}{1-r^2}},\qquad df=n-2,
@@ -2031,11 +2057,11 @@ t=r_{XY\cdot Z}\sqrt{\frac{n-k-2}{1-r_{XY\cdot Z}^{\,2}}},\qquad df=n-k-2,
 <p>The point-biserial test of Section 3.3’s .5998 gives <span class="math inline">\(t(30)=4.1061\)</span>, <span class="math inline">\(p=.0003\)</span>, the statistic of Section 5.4’s equal-variance two-sample t with manual first, under independent, conditionally Normal outcomes and a common variance; it generally differs from Welch’s test. The equivalence concerns that common-variance model; it does not select the appropriate assumptions for the study.</p>
 </section>
 </section>
-<section id="sec-ch5-report" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch5-report">Report the Study</h2>
+<section id="sec-ch5-report" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="sec-ch5-report"><span class="header-section-number">6</span> Report the Study</h2>
 <p><span id="ch05-report"></span></p>
-<section id="connect-the-question-methods-and-results" class="level3">
-<h3 class="anchored" data-anchor-id="connect-the-question-methods-and-results">Connect the question, methods and results</h3>
+<section id="connect-the-question-methods-and-results" class="level3" data-number="6.1">
+<h3 data-number="6.1" class="anchored" data-anchor-id="connect-the-question-methods-and-results"><span class="header-section-number">6.1</span> Connect the question, methods and results</h3>
 <p>A study report lets readers follow a question through the evidence used to answer it. Explain what was recorded, how the observations were obtained, which comparison addresses the question, and why the analysis is appropriate. Then present the results and explain their implications and limitations. The code and its output support this account; readers also need the study information that gives the numbers their meaning.</p>
 <p>For the sleep example, the question concerns the difference in extra sleep between two drugs. The outcome is measured in hours, and ten people each supply two measurements. This design makes the within-person difference, drug 2 minus drug 1, the relevant comparison. The analysis states its model for those differences; the report also identifies missing information about assignment, treatment order and carryover. Within that account, the result paragraph can read:</p>
 <blockquote class="blockquote">
@@ -2043,8 +2069,8 @@ t=r_{XY\cdot Z}\sqrt{\frac{n-k-2}{1-r_{XY\cdot Z}^{\,2}}},\qquad df=n-k-2,
 </blockquote>
 <p>The first two sentences describe the recorded people. The next adds model-based uncertainty for a named target, rather than a range of individual responses. The final sentence identifies the information a causal claim would need. A successful computation supplies the result; the study setting supplies the argument for using it <span class="citation" data-cites="peng2011">(<a href="#ref-peng2011" role="doc-biblioref">Peng, 2011</a>)</span>.</p>
 </section>
-<section id="use-quarto-to-connect-the-study-and-its-source" class="level3">
-<h3 class="anchored" data-anchor-id="use-quarto-to-connect-the-study-and-its-source">Use Quarto to connect the study and its source</h3>
+<section id="use-quarto-to-connect-the-study-and-its-source" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="use-quarto-to-connect-the-study-and-its-source"><span class="header-section-number">6.2</span> Use Quarto to connect the study and its source</h3>
 <p>A saved script records calculations. For reporting the study, Quarto offers a practical way to bring explanatory prose, mathematical equations, R code, computed values, tables, figures, citations and a reference list together in one editable source <span class="citation" data-cites="quarto2026">(<a href="#ref-quarto2026" role="doc-biblioref">Posit Software, PBC, 2026</a>)</span>. Rendering turns that source into a document for readers and can run its R code to produce the results. The source therefore records how a reported number or figure was obtained alongside the explanation of what it means.</p>
 <div id="tbl-ch05-report-formats" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[30,70]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -2082,12 +2108,12 @@ Table&nbsp;20: Quarto outputs serve different reading and presentation purposes.
 </figure>
 </div>
 <p>The same calculations, equations and figures can support each format. A presentation still needs its content selected and organized for slides: changing the output format alone does not decide what an audience should see or how much it can read at once.</p>
-<p>For the paired analysis, the same observations and subtraction direction produce the estimate and interval quoted above. A change in the confidence level from .95 to .99 widens the interval from [0.7001, 2.4599] to [0.3159, 2.8441] hours, while the estimate stays 1.58. The report must change its confidence statement as well as its numbers. A reproducible source makes that connection inspectable; automation cannot decide whether the interpretation remains appropriate.</p>
-<p>When a data-selection rule or a method changes, rerunning the source updates the computed values; the interpretation still needs to be reread. A reproducible report keeps question, data, code, output and explanation consistent. Rendering shows that a document can be produced, while the evidence and reasoning determine what its claims establish.</p>
+<p>Suppose an editor asks for a 99% interval in the sleep report. Before making the change, what should stay the same? Check the records and the subtraction order, then trace the confidence setting through to the output. The critical value increases. The interval widens from [0.7001, 2.4599] at 95% to [0.3159, 2.8441] hours at 99%. The estimate of 1.58 hours, its SE and the two-sided test of a zero mean difference stay the same.</p>
+<p>Compare the table and the sentence with the new output. If an assistant adds that both drugs were randomly assigned, look for the assignment record. Changing a confidence level supplies no new evidence about assignment, order or carryover. Keep the conclusion within what the study documents.</p>
 </section>
 </section>
-<section id="sec-ch5-summary" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch5-summary">Reading Bridge</h2>
+<section id="sec-ch5-summary" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="sec-ch5-summary"><span class="header-section-number">7</span> Reading Bridge</h2>
 <p>When a study reports a mean, interval or association, identify what was recorded, which observations entered the calculation, the statistic or comparison and its units. Next locate the repetition or model that supports the SE, reference distribution, interval or test. Finally separate the numerical result from the assumptions needed for population, practical or causal claims. R reproduces a computation; the study’s evidence and design support its interpretation.</p>
 <p>This chapter connected base-R descriptions to sampling variation, mean inference and selected correlation inference. Chapter 6 applies the same reading pattern to counts and group models, introduces a small ggplot2 plotting vocabulary, and examines fitting criteria and procedures across repetitions. Chapters 7–8 extend correlations, comparisons and linear adjustment into regression arguments.</p>
 <section id="key-terms" class="level3 unnumbered">

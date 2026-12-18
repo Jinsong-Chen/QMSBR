@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c03294a22ca32d369c42465dc17aab00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-64dd95085486ba474aa5073d996fd209.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -230,13 +230,31 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../part-one/chapter_08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Multiple Regression I: Adjusted Relationships, Group Comparisons, and Model Comparison</span></a>
+ <span class="menu-text">Multiple Regression, Model Comparison, and Diagnostics</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../part-one/chapter_09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Multiple Regression II: Model Assumptions, Diagnostics, and Respecification</span></a>
+ <span class="menu-text">Interaction and Moderation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Binary Logistic Regression</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extending the GLM: Nominal, Ordinal, and Count Outcomes</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistical Learning and Causal Inference with Regression</span></a>
   </div>
 </li>
     </ul>
@@ -252,7 +270,7 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Part One Concept Reference</h1>
-<p class="subtitle lead">Central concepts and notation for Chapters 1–14</p>
+<p class="subtitle lead">Central concepts and notation for Chapters 1–12</p>
 </div>
 
 
@@ -287,20 +305,18 @@ window.Quarto = {
   <li><a href="#sec-concepts-ch05" id="toc-sec-concepts-ch05">Chapter 5: Description and Basic Inference with R</a></li>
   <li><a href="#sec-concepts-ch06" id="toc-sec-concepts-ch06">Chapter 6: Group Comparisons and Statistical Modelling with R</a></li>
   <li><a href="#sec-concepts-ch07" id="toc-sec-concepts-ch07">Chapter 7: Simple Linear Regression</a></li>
-  <li><a href="#sec-concepts-ch08" id="toc-sec-concepts-ch08">Chapter 8: Multiple Regression I: Adjusted Relationships, Group Comparisons, and Model Comparison</a></li>
-  <li><a href="#sec-concepts-ch09" id="toc-sec-concepts-ch09">Chapter 9: Multiple Regression II: Model Assumptions, Diagnostics, and Respecification</a></li>
-  <li><a href="#sec-concepts-ch10" id="toc-sec-concepts-ch10">Chapter 10: Interaction and Moderation</a></li>
-  <li><a href="#sec-concepts-ch11" id="toc-sec-concepts-ch11">Chapter 11: Binary Logistic Regression</a></li>
-  <li><a href="#sec-concepts-ch12" id="toc-sec-concepts-ch12">Chapter 12: Extending the GLM: Nominal, Ordinal, and Count Outcomes</a></li>
-  <li><a href="#sec-concepts-ch13" id="toc-sec-concepts-ch13">Chapter 13: Prediction, Cross-Validation, and Regularization</a></li>
-  <li><a href="#sec-concepts-ch14" id="toc-sec-concepts-ch14">Chapter 14: Regression Pitfalls and Causal Design</a></li>
+  <li><a href="#sec-concepts-ch08" id="toc-sec-concepts-ch08">Chapter 8: Multiple Regression, Model Comparison, and Diagnostics</a></li>
+  <li><a href="#sec-concepts-ch09" id="toc-sec-concepts-ch09">Chapter 9: Interaction and Moderation</a></li>
+  <li><a href="#sec-concepts-ch10" id="toc-sec-concepts-ch10">Chapter 10: Binary Logistic Regression</a></li>
+  <li><a href="#sec-concepts-ch11" id="toc-sec-concepts-ch11">Chapter 11: Extending the GLM: Nominal, Ordinal, and Count Outcomes</a></li>
+  <li><a href="#sec-concepts-ch12" id="toc-sec-concepts-ch12">Chapter 12: Statistical Learning and Causal Inference with Regression</a></li>
   <li><a href="#sec-concepts-arg-a" id="toc-sec-concepts-arg-a">Argument Chapter A: How to Read a Quantitative Study as an Argument</a></li>
   <li><a href="#sec-concepts-arg-b" id="toc-sec-concepts-arg-b">Argument Chapter B: Extending the Argument-Based Approach to Quantitative Studies</a></li>
   <li><a href="#sec-concepts-procedures" id="toc-sec-concepts-procedures">Procedures and Their Conditions</a></li>
   <li><a href="#sec-concepts-notation" id="toc-sec-concepts-notation">Shared Notation</a></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="part_one_concept_reference.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
-<p>This reference gathers the Key terms tables of Chapters 1–14 and of Argument Chapters A and B, followed by the procedures of Chapters 3 and 4 and the notation that several chapters share. Each table appears under its chapter’s heading and lists the concepts that chapter explains principally: each term with its common alternatives, and its meaning or the distinction that matters most. The reference is meant to be consulted while reading rather than read through: a term’s first use, its worked example, and the reasoning around it stay in the chapter that teaches it. Chapters 1–9 are available on the website; the tables for Chapters 10–14 point forward to chapter readings that are not yet available.</p>
+<p>This reference gathers the Key terms tables of Chapters 1–12 and of Argument Chapters A and B, followed by the procedures of Chapters 3 and 4 and the notation that several chapters share. Each table appears under its chapter’s heading and lists the concepts that chapter explains principally: each term with its common alternatives, and its meaning or the distinction that matters most. The reference is meant to be consulted while reading rather than read through: a term’s first use, its worked example, and the reasoning around it stay in the chapter that teaches it.</p>
 <p>A few conventions govern the rows. Names that pick out the same concept share one entry, so <em>mean</em> and <em>arithmetic mean</em> appear together, and <em>outcome</em>, <em>response</em>, and <em>dependent variable</em> are explained as one analytical role. A more specific role, such as treatment, exposure, or confounder, carries additional design or substantive meaning that the study itself must supply. Related concepts with different meanings, such as mean and median or SD and SE, keep separate entries. A term is listed under the chapter that explains it principally rather than the chapter that first mentions it, so a brief early introduction and a later full account can coexist: Chapter 1 introduces cases and samples through its studies, while Chapter 2 develops their use in reading records and calculations. Argument Chapters A and B, <em>How to Read a Quantitative Study as an Argument</em> and <em>Extending the Argument-Based Approach to Quantitative Studies</em>, extend the reading of one question-level argument to several statistical strands and coordinated questions; the notation table abbreviates them as <em>Arg. A</em> and <em>Arg. B</em>.</p>
 <section id="sec-concepts-ch01" class="level2">
 <h2 class="anchored" data-anchor-id="sec-concepts-ch01">Chapter 1: The Quantitative Research Journey</h2>
@@ -837,10 +853,14 @@ Table&nbsp;6: Key terms of Chapter 6.
 <td style="text-align: left;">Notation such as <code>score ~ group</code> naming an outcome and the variables that explain it for a fitting function. It does not state whether observations are independent or paired; that comes from the design.</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">Independent unit (unit that repeats; cluster)</td>
+<td style="text-align: left;">The unit whose results can be treated as separate evidence, such as a student assigned individually or a school inside which class types are compared. The design supplies it, and no residual plot can show it. Records that share a unit, or cluster, tend to resemble one another, so counting them as independent usually makes an SE too small; Welch’s correction for unequal spread does not address this.</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">Categorical effect scales (difference in proportions; risk ratio; odds ratio; Cramér’s V)</td>
 <td style="text-align: left;">Four ways to state the size of an association in a table, each answering its own question: the difference in proportions gives an absolute gap, the risk ratio a relative gap, the odds ratio a ratio of odds that stays the same when rows and columns exchange roles, and Cramér’s V a unit-free strength, from 0 to 1, for a table of any size.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Objective function</td>
 <td style="text-align: left;">A numerical criterion evaluated at candidate parameter values for fixed data; fitting seeks a stated minimum or maximum.</td>
 </tr>
@@ -911,8 +931,32 @@ Table&nbsp;7: Key terms of Chapter 7.
 <td style="text-align: left;">An interval for one new outcome at a stated predictor value from the same process. Its variance adds the error variance to the fitted-mean variance, so it is wider than the mean-response interval and keeps a nonzero floor as the sample grows.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Residual plot (residuals against fitted values)</td>
-<td style="text-align: left;">A plot of each residual against its fitted value, read for its centre, where a curve questions the straight-line mean, and its spread, where widening scatter questions one error SD and the prediction interval built on it.</td>
+<td style="text-align: left;">Regression assumptions (L.I.N.E.; model checking; regression diagnostics)</td>
+<td style="text-align: left;">Linearity of the mean, independence of the errors, Normal errors and equal error variance. They concern the unobserved errors, not the raw outcome or predictor, and are examined through residual displays and, for independence, through the design. Checking asks which answer a departure affects and whether the conclusion survives; it is not a pass–fail test.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Residual plot (residuals against fitted values; heteroscedasticity)</td>
+<td style="text-align: left;">A plot of each residual against its fitted value, read for its centre, where a curve questions the straight-line mean, and its spread, where widening scatter (heteroscedasticity, or unequal variance) questions one error SD and the prediction interval built on it.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Standardized residual (Normal Q–Q plot; scale–location plot)</td>
+<td style="text-align: left;">A residual divided by its estimated SD, <span class="math inline">\(e_i/(s_e\sqrt{1-h_i})\)</span>, roughly standard Normal under the model. A Q–Q plot compares the ordered standardized residuals with Normal quantiles; a scale–location plot shows whether their spread changes with the fitted value. A pooled Q–Q plot cannot separate non-Normal errors from spread that differs across cases.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Leverage and influence (Cook’s distance)</td>
+<td style="text-align: left;">Leverage measures how far a case’s predictor value lies from the mean, or with several predictors how unusual their combination is; it averages the number of coefficients divided by <span class="math inline">\(n\)</span>. Influence is how much the fit changes when the case is omitted, and it needs leverage and a residual together. Cook’s distance summarizes it over all the fitted values. Check an influential case and report the fit with and without it.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Polynomial term (squared term; curvature; centering)</td>
+<td style="text-align: left;">A power of a predictor added as a further column, so that the fitted mean can curve while the model stays linear in its coefficients. The slope then depends on the predictor’s value, <span class="math inline">\(\beta_1+2\beta_2x\)</span> with a square; centering before squaring moves the linear coefficient’s reading to the centre without changing the fit.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Outcome transformation (square root; log; reciprocal; Box–Cox)</td>
+<td style="text-align: left;">Fitting the line to a function of the outcome, chosen from the pattern of residual spread and from the question the new scale answers. The Box–Cox family indexes the familiar scales by <span class="math inline">\(\lambda\)</span> and compares their residual sums of squares in common units. A changed scale is a changed question, and <span class="math inline">\(R^2\)</span> does not carry across it.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Log-transformed outcome (geometric mean; percentage difference)</td>
+<td style="text-align: left;">Fitting the logarithm of the outcome, so that a slope is a difference in mean log outcome and <span class="math inline">\(100(e^{\beta}-1)\)</span> is a percentage difference in the geometric mean, the exponentiated mean of the logs.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Extrapolation (predictor support)</td>
@@ -933,7 +977,7 @@ Table&nbsp;7: Key terms of Chapter 7.
 </div>
 </section>
 <section id="sec-concepts-ch08" class="level2">
-<h2 class="anchored" data-anchor-id="sec-concepts-ch08">Chapter 8: Multiple Regression I: Adjusted Relationships, Group Comparisons, and Model Comparison</h2>
+<h2 class="anchored" data-anchor-id="sec-concepts-ch08">Chapter 8: Multiple Regression, Model Comparison, and Diagnostics</h2>
 <div id="tbl-intro-concepts-ch08" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch08-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -965,12 +1009,28 @@ Table&nbsp;8: Key terms of Chapter 8.
 <td style="text-align: left;">In the regression sense, confounding is a distortion of the relationship between a focal predictor and the outcome by a variable associated with both; statistical control includes such variables so that the focal coefficient compares units at the same values of them. Control yields an adjusted association for the measured, included variables in the form the model gives them, not automatically a causal effect.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Partial regression (residualization; added-variable form)</td>
-<td style="text-align: left;">Regressing both the outcome and one predictor on the other predictors, then relating their residuals. The residual slope equals the partial slope; the residual correlation is the partial correlation, unit-free.</td>
+<td style="text-align: left;">Partial regression (residualization; added-variable plot)</td>
+<td style="text-align: left;">Regressing both the outcome and one predictor on the other predictors, then relating their residuals. The residual slope equals the partial slope; the residual correlation is the partial correlation, unit-free. Plotting the two residuals gives the added-variable plot, where a case pulls on the slope through its distance from zero and from the line.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Coefficient covariance matrix</td>
 <td style="text-align: left;">The estimated variances and covariances of the fitted coefficients (<code>vcov()</code> in R). Any linear combination of coefficients, such as a fitted mean or a contrast, has variance <span class="math inline">\(\mathbf c^{\mathsf T}\widehat{\mathbf V}\mathbf c\)</span>; adding SEs or ignoring covariances is a different, incorrect calculation.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Multicollinearity (redundancy among predictors)</td>
+<td style="text-align: left;">Strong linear association among predictors, so that one can be predicted well from the others. It can increase the uncertainty of individual slopes. Prediction can remain precise at common predictor combinations and become unstable at poorly represented ones.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Variance inflation factor (VIF; tolerance)</td>
+<td style="text-align: left;"><span class="math inline">\(\mathrm{VIF}_j=1/(1-R^2_j)\)</span>, where <span class="math inline">\(R^2_j\)</span> comes from regressing <span class="math inline">\(x_j\)</span> on the other predictors and <span class="math inline">\(1-R^2_j\)</span> is the tolerance. Holding error variance and predictor spread fixed, the VIF multiplies the slope variance relative to uncorrelated predictors. Cutoffs such as 5 or 10 are conventions.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Heteroscedasticity-consistent covariance (HC3; robust standard error)</td>
+<td style="text-align: left;">A coefficient covariance that allows a different error variance for each case, using each squared residual adjusted for leverage. It can raise or lower a standard error and leaves the coefficients unchanged; it does not repair a wrong mean, dependence, or measurement error.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bootstrap (case resampling; percentile interval)</td>
+<td style="text-align: left;">Refitting the model to many resamples of the records drawn with replacement and using the spread of the refitted estimates as an SE, or their middle 95% as a percentile interval. It treats the resampled units as independent and exchangeable; it does not repair dependence, thin support, measurement error, or an observational design.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Adjusted <span class="math inline">\(R^2\)</span></td>
@@ -983,6 +1043,14 @@ Table&nbsp;8: Key terms of Chapter 8.
 <tr class="even">
 <td style="text-align: left;">Nested-model <span class="math inline">\(F\)</span> test (partial <span class="math inline">\(F\)</span>; extra sum of squares; block test)</td>
 <td style="text-align: left;">Compares a reduced model with a full one that contains it, fitted to the same records and outcome: the RSS reduction per added coefficient, divided by the full model’s residual mean square, on <span class="math inline">\(q\)</span> and <span class="math inline">\(n-p_F-1\)</span> df. It tests the added block jointly, not each coefficient separately.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Standardized slope (beta weight)</td>
+<td style="text-align: left;">A partial slope expressed in outcome SDs per predictor SD, <span class="math inline">\(\beta^*_j=\widehat\beta_j\,s_{x_j}/s_y\)</span>, with the other predictors held fixed. It compares predictors within one model and sample; it is not a causal ranking.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Unique and shared parts of <span class="math inline">\(R^2\)</span> (variance partition; change in <span class="math inline">\(R^2\)</span>)</td>
+<td style="text-align: left;">Dividing a model’s <span class="math inline">\(R^2\)</span> into parts explained uniquely by each predictor, the change in <span class="math inline">\(R^2\)</span> when it is added last, and a part shared among predictors. A predictor’s total part is its squared correlation with the outcome; unique parts can be small for redundant predictors.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Likelihood-ratio test (deviance difference)</td>
@@ -1019,7 +1087,7 @@ Table&nbsp;8: Key terms of Chapter 8.
 </div>
 </section>
 <section id="sec-concepts-ch09" class="level2">
-<h2 class="anchored" data-anchor-id="sec-concepts-ch09">Chapter 9: Multiple Regression II: Model Assumptions, Diagnostics, and Respecification</h2>
+<h2 class="anchored" data-anchor-id="sec-concepts-ch09">Chapter 9: Interaction and Moderation</h2>
 <div id="tbl-intro-concepts-ch09" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch09-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1039,60 +1107,68 @@ Table&nbsp;9: Key terms of Chapter 9.
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Model checking (regression diagnostics)</td>
-<td style="text-align: left;">Examining whether a fitted model’s mean function and error assumptions are adequate for the answers drawn from it, mainly through residual plots and the design. It judges whether departures are minor, whether they change conclusions, and whether a better model is available; it is not a pass–fail ritual.</td>
+<td style="text-align: left;">Interaction (product term; nonadditivity)</td>
+<td style="text-align: left;">A model term formed by multiplying predictors, so that the slope of one depends on the value of another: in <span class="math inline">\(y=\beta_0+\beta_1x+\beta_2w+\beta_3xw+\varepsilon\)</span>, <span class="math inline">\(\beta_3\)</span> is the change in the slope of <span class="math inline">\(x\)</span> per unit of <span class="math inline">\(w\)</span>, and equally the reverse. Nonadditivity is defined on the modeled scale.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Regression assumptions (L.I.N.E.)</td>
-<td style="text-align: left;">Linearity of the conditional mean, independence of the errors, Normal errors, and equal error variance at every combination of predictor values. They concern the unobserved errors, not the raw outcome or predictors, and are checked through residual plots and the design.</td>
+<td style="text-align: left;">Moderator (moderating variable; moderation)</td>
+<td style="text-align: left;">The variable, written <span class="math inline">\(w\)</span> (or <span class="math inline">\(w_1\)</span>, <span class="math inline">\(w_2\)</span> for several), across whose values or groups the relationship of a focal predictor <span class="math inline">\(x\)</span> is allowed to vary. The algebra is symmetric, so the label comes from theory, timing or design; without such grounds, symmetric language and both sets of simple slopes are used.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Standardized residual (Normal Q–Q plot; scale–location plot)</td>
-<td style="text-align: left;">A residual divided by its estimated SD, <span class="math inline">\(e_i/(s_e\sqrt{1-h_i})\)</span>, roughly standard Normal under the model. A Q–Q plot compares the ordered standardized residuals with Normal quantiles; a scale–location plot shows whether their spread changes with the fitted value. A pooled Q–Q plot cannot separate non-Normal errors from spread that differs across cases.</td>
+<td style="text-align: left;">Simple slope (conditional slope; conditional effect)</td>
+<td style="text-align: left;">The slope of a focal predictor at a stated value of the moderator, such as <span class="math inline">\(\beta_1+\beta_3w\)</span>. Its SE combines the variances and the covariance of the coefficients involved; adding SEs or dropping the covariance is a different, incorrect calculation.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Leverage and influence (Cook’s distance)</td>
-<td style="text-align: left;">Leverage measures how unusual a case’s combination of predictor values is. The leverages average <span class="math inline">\((p+1)/n\)</span>. Cook’s distance measures the overall change in fitted values when a case is omitted. Its influence on a particular slope also depends on where the case lies on that predictor after adjustment for the others. Check influential cases and report how the fit changes when they are omitted.</td>
+<td style="text-align: left;">Pick-a-point approach (simple slope analysis; probing)</td>
+<td style="text-align: left;">Estimating and graphing simple slopes at a few moderator values, such as the mean and one SD either side, the quartiles, the medians of the thirds, meaningful cut points, the two values of a 0/1 moderator or each level of a factor; <code>sim_slopes()</code> sets them with <code>modx.values</code>. It reports magnitudes at interpretable values, but its significance statements depend on the probes chosen.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Heteroscedasticity-consistent covariance (HC3; robust standard error)</td>
-<td style="text-align: left;">A coefficient covariance that allows a different error variance for each case, using each squared residual adjusted for leverage. It can raise or lower a standard error and leaves the coefficients unchanged; it does not repair a wrong mean, dependence, or measurement error.</td>
+<td style="text-align: left;">Johnson–Neyman technique (region of significance)</td>
+<td style="text-align: left;">Searching the whole moderator range for the boundaries at which the pointwise interval for a simple slope touches zero, as <code>johnson_neyman()</code> does. Within the observed range there are four cases: one boundary, two boundaries, or none with the slope significant throughout or nowhere. A boundary outside the data has no empirical support, and a pointwise band is not a simultaneous band.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Multicollinearity (redundancy among predictors)</td>
-<td style="text-align: left;">Strong linear association among predictors, so that one can be predicted well from the others. It leaves the joint fit intact but makes individual coefficients unstable, inflates their standard errors, and makes holding the other predictors fixed a comparison the records rarely show.</td>
+<td style="text-align: left;">Hierarchy principle (marginality)</td>
+<td style="text-align: left;">The rule that a model with a product term keeps every lower-order term the product contains, even when those coefficients are small or nonsignificant.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Variance inflation factor (VIF; tolerance)</td>
-<td style="text-align: left;"><span class="math inline">\(\mathrm{VIF}_j=1/(1-R^2_j)\)</span>, where <span class="math inline">\(R^2_j\)</span> comes from regressing <span class="math inline">\(x_j\)</span> on the other predictors and <span class="math inline">\(1-R^2_j\)</span> is the tolerance. Holding error variance and predictor spread fixed, the VIF multiplies the slope variance relative to uncorrelated predictors. Cutoffs such as 5 or 10 are conventions.</td>
+<td style="text-align: left;">Centering a predictor (mean-centering)</td>
+<td style="text-align: left;">Subtracting a chosen value, often the mean, from a predictor so that the lower-order coefficients become slopes at that value; centering the moderator at a probe makes the focal coefficient the simple slope there. The fit and the product’s estimate and test do not change, and collinearity is not reduced in a way that matters.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Standardized coefficient (beta weight)</td>
-<td style="text-align: left;">A partial slope expressed in outcome SDs per predictor SD, <span class="math inline">\(\beta^*_j=\widehat\beta_j\,s_{x_j}/s_y\)</span>, with the other predictors held fixed. It compares predictors within one model and sample; it is not a causal ranking.</td>
+<td style="text-align: left;">Standardizing (z-score; standardized coefficients)</td>
+<td style="text-align: left;">Centering a variable at its mean and dividing by its SD, so that effects measured in different units can be compared in SD units. In a product model, standardize first, then multiply: the product is formed from the z-scores. The fit and the product’s <span class="math inline">\(t\)</span> do not change. Raw units suit meaningful units, comparisons across samples and 0/1 predictors.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Variance partition (unique and shared contributions; change in <span class="math inline">\(R^2\)</span>)</td>
-<td style="text-align: left;">Dividing a model’s <span class="math inline">\(R^2\)</span> into parts explained uniquely by each predictor, the change in <span class="math inline">\(R^2\)</span> when it is added last, and a part shared among predictors. A predictor’s total part is its squared correlation with the outcome; unique parts can be small for redundant predictors.</td>
+<td style="text-align: left;">Residual and wild bootstrap (design-fixed resampling)</td>
+<td style="text-align: left;">Two schemes that keep the predictor values and rebuild the outcomes from the fitted values plus an error. The residual bootstrap draws each error from the pool of all rescaled residuals and so assumes one error distribution; the wild bootstrap keeps each case’s own residual and flips its sign at random, so each case keeps its own error scale. Case resampling, by contrast, redraws whole records and lets the predictors vary.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Outcome transformation (log; square root; Box–Cox)</td>
-<td style="text-align: left;">Refitting the model to a function of the outcome to stabilize its spread or reduce skew. The Box–Cox family <span class="math inline">\(y^{(\lambda)}\)</span> includes the log (<span class="math inline">\(\lambda=0\)</span>) and square root (<span class="math inline">\(\lambda=1/2\)</span>) and chooses <span class="math inline">\(\lambda\)</span> by likelihood. A changed scale is a changed question, and fit statistics do not carry across it.</td>
+<td style="text-align: left;">Difference of differences (interaction contrast)</td>
+<td style="text-align: left;">A comparison of two simple effects or slopes. With indicators and their products, a product coefficient is a difference of differences of cell means.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Log-transformed outcome (geometric-mean scale)</td>
-<td style="text-align: left;">Fitting the logarithm of the outcome, so that a coefficient is an additive difference in expected log outcome and <span class="math inline">\(100(e^{\beta}-1)\)</span> percent is a multiplicative difference in geometric means.</td>
+<td style="text-align: left;">Partial eta squared (<span class="math inline">\(\eta^2_{\text{partial}}\)</span>)</td>
+<td style="text-align: left;">An effect’s sum of squares divided by the sum of that effect’s and the error sum of squares; with unequal cell sizes a sequential main effect’s value depends on factor order.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Polynomial term (quadratic term; curvature)</td>
-<td style="text-align: left;">A power of a predictor added as a further column so that the fitted mean can curve while the model stays linear in its coefficients. The predictor’s slope then depends on its value; centering before squaring moves the linear coefficient’s reading to the centre without changing the fit.</td>
+<td style="text-align: left;">Separate-slopes model (analysis of covariance with interaction)</td>
+<td style="text-align: left;">A regression of an outcome on a factor, a covariate and their products, giving each group its own covariate slope; group differences are read at a covariate value inside every group’s observed range.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Bootstrap (case resampling; percentile interval)</td>
-<td style="text-align: left;">Refitting the model to many resamples of the records drawn with replacement and using the spread of the refitted estimates as an SE, or their middle 95% as a percentile interval. It treats the resampled units as independent and exchangeable; it does not repair dependence, thin support, measurement error, or an observational design.</td>
+<td style="text-align: left;">Parallel moderators (partial moderation)</td>
+<td style="text-align: left;">Two or more moderators of one focal slope, each with its own product term; each product coefficient is the change in that slope per unit of one moderator with the others held fixed.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Cluster-robust standard error (school-clustered covariance)</td>
-<td style="text-align: left;">A coefficient covariance that sums residual contributions within clusters, such as schools, before combining them, allowing dependence within clusters under an approximation that treats clusters as independent. It changes uncertainty, not the coefficient, and does not repair missing outcomes or weighting.</td>
+<td style="text-align: left;">Equal moderation (equal-moderation model)</td>
+<td style="text-align: left;">The special case of one moderator of two slopes in which the moderator changes both slopes equally, <span class="math inline">\(\beta_4=\beta_5\)</span>, so the model has one product, <span class="math inline">\((x_1+x_2)w\)</span>. “Equal” needs the two predictors on a common scale, such as z-scores. It is tested against the general model by a one-df nested comparison, the equality constraint of path analysis; the verdict depends on which products that general model contains.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">All-pairs model (general two-way model)</td>
+<td style="text-align: left;">The model with every two-way product of its predictors, <code>(x1 + x2 + x3)^2</code> in R. Parallel moderators of one slope and one moderator of two slopes are its special cases, and the nested <span class="math inline">\(F\)</span> checks each; one product in a restricted model can stand in for an omitted one, and a product of related predictors for a curve.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Higher-order interaction (three-way interaction; moderated moderation)</td>
+<td style="text-align: left;">A product of three or more predictors, kept with all its lower-order terms. In <code>y ~ x * w * u</code>, the three-way term asks whether the moderation of the slope of <span class="math inline">\(x\)</span> by <span class="math inline">\(w\)</span> changes across <span class="math inline">\(u\)</span>; it needs support in every cell it compares.</td>
 </tr>
 </tbody>
 </table>
@@ -1101,7 +1177,7 @@ Table&nbsp;9: Key terms of Chapter 9.
 </div>
 </section>
 <section id="sec-concepts-ch10" class="level2">
-<h2 class="anchored" data-anchor-id="sec-concepts-ch10">Chapter 10: Interaction and Moderation</h2>
+<h2 class="anchored" data-anchor-id="sec-concepts-ch10">Chapter 10: Binary Logistic Regression</h2>
 <div id="tbl-intro-concepts-ch10" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1121,78 +1197,8 @@ Table&nbsp;10: Key terms of Chapter 10.
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Interaction (product term; nonadditivity)</td>
-<td style="text-align: left;">A model term formed by multiplying predictors, so that the slope of one depends on the value of another: in <span class="math inline">\(y=\beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_1x_2+\varepsilon\)</span>, <span class="math inline">\(\beta_3\)</span> is the change in the slope of <span class="math inline">\(x_1\)</span> per unit of <span class="math inline">\(x_2\)</span> and equally the change in the slope of <span class="math inline">\(x_2\)</span> per unit of <span class="math inline">\(x_1\)</span>. Nonadditivity is defined on the modeled scale; a nonlinear change of outcome scale can create or remove it.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Moderator (moderating variable; moderation)</td>
-<td style="text-align: left;">The variable across whose values or groups a named focal relationship is allowed to vary. The product-term algebra is symmetric, so the label comes from theory, timing or design; when roles cannot be justified, symmetric language and both sets of simple slopes are used. A moderation reading describes when a relationship differs, not how an effect is transmitted.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Simple slope (conditional slope; conditional effect)</td>
-<td style="text-align: left;">The slope of a focal predictor at a stated value of the moderator, such as <span class="math inline">\(\beta_1+\beta_3w\)</span>. Its SE is the square root of <span class="math inline">\(\operatorname{Var}(\widehat\beta_1)+w^2\operatorname{Var}(\widehat\beta_3)+2w\operatorname{Cov}(\widehat\beta_1,\widehat\beta_3)\)</span>, which combines the variances and the covariance of the coefficients involved; adding SEs or dropping the covariance is a different, incorrect calculation.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Pick-a-point approach (simple slope analysis; probing)</td>
-<td style="text-align: left;">Estimating and graphing simple slopes at a few moderator values, such as the mean and one SD either side, the quartiles, meaningful cut points, or the two values of a 0/1 moderator. It reports magnitudes at interpretable values, but its significance statements depend on the probes chosen.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Johnson–Neyman technique (region of significance)</td>
-<td style="text-align: left;">Finding the moderator values at which the pointwise interval for a simple slope touches zero, the roots of a quadratic. Within the observed range there can be one, two or no boundaries; a boundary outside the data has no empirical support, and a pointwise band is not a simultaneous band.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Hierarchy principle (marginality)</td>
-<td style="text-align: left;">The rule that a model with a product term keeps every lower-order term the product contains, even when those coefficients are small or nonsignificant. Omitting one forces a slope to zero at an arbitrary origin and changes the fitted surface when a predictor is shifted.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Centering a predictor (mean-centering)</td>
-<td style="text-align: left;">Subtracting a chosen value, often the mean, from a predictor so that the lower-order coefficients become slopes at that value. It changes the intercept and lower-order coefficients, and their SEs, while leaving the fitted values, the product’s estimate and its test unchanged; it adds no information and does not reduce collinearity in a way that matters.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Difference of differences (interaction contrast)</td>
-<td style="text-align: left;">A comparison of two simple effects or slopes, such as a status difference at one level minus that at another. In a regression with indicators and their products, a product coefficient is a difference of differences of cell means; its SE comes from the coefficient covariance.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Partial eta squared (<span class="math inline">\(\eta^2_{\text{partial}}\)</span>)</td>
-<td style="text-align: left;">An effect’s sum of squares divided by the sum of that effect’s and the error sum of squares, <span class="math inline">\(SS_{\text{effect}}/(SS_{\text{effect}}+SS_{\text{error}})\)</span>. It equals <span class="math inline">\(\eta^2\)</span> in a one-way design. With unequal cell sizes, a sequential main effect’s sum of squares and its partial eta squared can depend on factor order.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Separate-slopes model (analysis of covariance with interaction)</td>
-<td style="text-align: left;">A regression of an outcome on a factor, a covariate and their products, giving each group its own covariate slope. The products test whether the slopes differ; group differences are then read at a stated covariate value inside every group’s observed range.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Higher-order interaction (three-way interaction; moderated moderation)</td>
-<td style="text-align: left;">A product of three or more predictors, kept with all its lower-order terms. A three-way term asks whether the moderation of one predictor’s slope by a second predictor changes across a third; it needs support in every cell it compares.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-</section>
-<section id="sec-concepts-ch11" class="level2">
-<h2 class="anchored" data-anchor-id="sec-concepts-ch11">Chapter 11: Binary Logistic Regression</h2>
-<div id="tbl-intro-concepts-ch11" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;11: Key terms of Chapter 11.
-</figcaption>
-<div aria-describedby="tbl-intro-concepts-ch11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 28%">
-<col style="width: 72%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Term and common alternatives</th>
-<th style="text-align: left;">Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
 <td style="text-align: left;">Generalized linear model (GLM)</td>
-<td style="text-align: left;">A random component (the outcome’s distribution), a linear predictor <span class="math inline">\(\eta=\beta_0+\beta_1x_1+\cdots+\beta_px_p\)</span> and a link <span class="math inline">\(g(\mu)=\eta\)</span> connecting the conditional mean to it, with variance <span class="math inline">\(\phi V(\mu)\)</span>; ordinary regression is the Normal, identity-link case, and changing the distribution and link gives the models of Chapters 11 and 12.</td>
+<td style="text-align: left;">A random component (the outcome’s distribution), a linear predictor <span class="math inline">\(\eta=\beta_0+\beta_1x_1+\cdots+\beta_px_p\)</span> and a link <span class="math inline">\(g(\mu)=\eta\)</span> connecting the conditional mean to it, with variance <span class="math inline">\(\phi V(\mu)\)</span>; ordinary regression is the Normal, identity-link case, and changing the distribution and link gives the models of Chapters 10 and 11.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Event and non-event (the category coded 1)</td>
@@ -1251,12 +1257,12 @@ Table&nbsp;11: Key terms of Chapter 11.
 <td style="text-align: left;">The exponential of a product coefficient: the factor by which one predictor’s odds ratio changes per unit of the other. It is read through conditional odds ratios at stated values and predicted-probability plots, with the scale named.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Empirical logit</td>
-<td style="text-align: left;">The log-odds of a grouped event count with one half added to each count, plotted against a predictor to check that the log-odds is linear in it.</td>
+<td style="text-align: left;">Binned residual</td>
+<td style="text-align: left;">The mean raw residual within a group of cases with similar fitted probabilities, or similar values of one predictor, against an approximate two-SE band; it replaces the residual-versus-fitted plot, which shows only two bands for binary data.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Binned residual</td>
-<td style="text-align: left;">The mean raw residual within a group of cases with similar fitted probabilities, against an approximate two-SE band; it replaces the residual-versus-fitted plot, which shows only two bands for binary data.</td>
+<td style="text-align: left;">Leverage and Cook’s distance in logistic regression</td>
+<td style="text-align: left;">The leverage is the hat value of the final weighted IRLS fit: a case’s weight <span class="math inline">\(\widehat\pi_i(1-\widehat\pi_i)\)</span> times a weighted distance <span class="math inline">\(\mathbf x_i^{\mathsf T}(\mathbf X^{\mathsf T}\mathbf W\mathbf X)^{-1}\mathbf x_i\)</span> of its predictor values, so even an unusual combination of predictors has little leverage when its fitted probability is close to 0 or 1. Cook’s distance combines it with the Pearson residual.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Separation (complete; quasi-complete)</td>
@@ -1264,7 +1270,7 @@ Table&nbsp;11: Key terms of Chapter 11.
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Calibration and discrimination</td>
-<td style="text-align: left;">Calibration asks whether fitted probabilities match observed frequencies, discrimination whether they rank events above non-events; they answer distinct questions, and new-case performance needs held-out data.</td>
+<td style="text-align: left;">Calibration asks whether fitted probabilities match observed frequencies, discrimination whether they rank events above non-events, summarized by the concordance <span class="math inline">\(C\)</span>, the area under the ROC curve (AUC); they answer distinct questions, and new-case performance needs held-out data.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Linear probability model (LPM)</td>
@@ -1280,14 +1286,14 @@ Table&nbsp;11: Key terms of Chapter 11.
 </figure>
 </div>
 </section>
-<section id="sec-concepts-ch12" class="level2">
-<h2 class="anchored" data-anchor-id="sec-concepts-ch12">Chapter 12: Extending the GLM: Nominal, Ordinal, and Count Outcomes</h2>
-<div id="tbl-intro-concepts-ch12" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
+<section id="sec-concepts-ch11" class="level2">
+<h2 class="anchored" data-anchor-id="sec-concepts-ch11">Chapter 11: Extending the GLM: Nominal, Ordinal, and Count Outcomes</h2>
+<div id="tbl-intro-concepts-ch11" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;12: Key terms of Chapter 12.
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;11: Key terms of Chapter 11.
 </figcaption>
-<div aria-describedby="tbl-intro-concepts-ch12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-intro-concepts-ch11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 28%">
@@ -1390,14 +1396,14 @@ Table&nbsp;12: Key terms of Chapter 12.
 </figure>
 </div>
 </section>
-<section id="sec-concepts-ch13" class="level2">
-<h2 class="anchored" data-anchor-id="sec-concepts-ch13">Chapter 13: Prediction, Cross-Validation, and Regularization</h2>
-<div id="tbl-intro-concepts-ch13" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
+<section id="sec-concepts-ch12" class="level2">
+<h2 class="anchored" data-anchor-id="sec-concepts-ch12">Chapter 12: Statistical Learning and Causal Inference with Regression</h2>
+<div id="tbl-intro-concepts-ch12" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;13: Key terms of Chapter 13.
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12: Key terms of Chapter 12.
 </figcaption>
-<div aria-describedby="tbl-intro-concepts-ch13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-intro-concepts-ch12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 28%">
@@ -1411,166 +1417,104 @@ Table&nbsp;13: Key terms of Chapter 13.
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Generalization error (prediction error; risk)</td>
-<td style="text-align: left;">Expected loss on a new unit from the stated deployment distribution. It can be defined for one fitted model conditional on its training data, or averaged over training samples for a learning rule at a stated training size; held-out observations estimate the chosen target.</td>
+<td style="text-align: left;">Prediction function (prediction rule)</td>
+<td style="text-align: left;">A rule that maps the inputs available for a unit to a predicted outcome. A fitted rule <span class="math inline">\(\widehat f\)</span> estimates <span class="math inline">\(f\)</span> in <span class="math inline">\(Y=f(x)+\varepsilon\)</span> and is judged by its error on units it has not seen, not by whether its coefficients describe causes.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Deployment moment (prediction time)</td>
-<td style="text-align: left;">The point at which a prediction must be produced, which decides whether a predictor is available. A variable recorded later may improve measured performance but cannot be used for that earlier prediction task.</td>
+<td style="text-align: left;">Flexibility (model complexity)</td>
+<td style="text-align: left;">How closely a family of rules can follow the training records, from a constant to a high-degree polynomial. More flexibility lowers training error but raises error on unseen units once the rule follows noise.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Apparent error and optimism (training error; resubstitution error)</td>
-<td style="text-align: left;">Loss on the records used to fit the rule. Using those outcomes in fitting generally makes this loss optimistic for new-case performance; the gap to held-out loss is the optimism, which greater flexibility can increase, without a guaranteed ordering in every sample or for every loss.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Root mean squared error (RMSE)</td>
-<td style="text-align: left;">The square root of the mean squared prediction error, in outcome units. It penalizes a large error far more than MAE does, so the choice between them states which mistakes matter.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Out-of-sample <span class="math inline">\(R^2\)</span></td>
-<td style="text-align: left;">One minus the held-out squared error divided by the held-out squared error of a named constant reference fitted to the same training rows. It can be negative and is not the in-sample <span class="math inline">\(R^2\)</span> of Chapter 7.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><span class="math inline">\(k\)</span>-fold cross-validation</td>
-<td style="text-align: left;">Splitting the development records into <span class="math inline">\(k\)</span> folds, fitting on <span class="math inline">\(k-1\)</span> of them and predicting the withheld fold in turn, so that every record is predicted once by a fit that did not use it. It estimates the risk of a learning rule at training size about <span class="math inline">\((k-1)n/k\)</span>; the folds’ training sets overlap.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Data leakage (information leakage)</td>
-<td style="text-align: left;">Using information unavailable at the deployment moment, or letting held-out records influence a training or selection step used to predict them. It can make performance estimates optimistic; there is no general proportional rule for the size of that optimism.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Development and test split (holdout set)</td>
-<td style="text-align: left;">A partition in which fitting, screening and tuning use the development records, while test outcomes remain protected until the rule is fixed. Adapting the rule after seeing test results uses the test set for development; repeating an unchanged calculation does not itself do so.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Penalized regression (shrinkage; ridge; lasso; elastic net)</td>
-<td style="text-align: left;">Fitting that adds a coefficient penalty to the loss, trading bias against variance. Ridge’s squared penalty generally shrinks coefficients without selecting exact zeros; the lasso’s absolute-value penalty can set coefficients to zero, and elastic net combines the penalties.</td>
+<td style="text-align: left;">Apparent and held-out error and optimism (training error; out-of-sample error)</td>
+<td style="text-align: left;">Apparent error is the loss on the records used to fit the rule; held-out error is the loss on records the fit did not use. Optimism is the amount by which apparent error understates error on unseen units; it grows with flexibility.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Bias–variance trade-off</td>
-<td style="text-align: left;">The split of expected squared prediction error into noise variance, squared bias and variance across training samples. A penalty can add bias and remove more variance, lowering the total.</td>
+<td style="text-align: left;">The split of expected squared prediction error at an input into irreducible error (the noise variance), squared bias and variance across training samples. A less flexible or penalized rule adds bias and can remove more variance, lowering the total.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Tuning parameter (penalty; <span class="math inline">\(\lambda\)</span>)</td>
-<td style="text-align: left;">A quantity that indexes a family of fits and is chosen from data the fit did not see. Choosing it is itself a data-dependent step and belongs inside the resample.</td>
+<td style="text-align: left;"><span class="math inline">\(k\)</span>-fold cross-validation (out-of-fold prediction)</td>
+<td style="text-align: left;">Splitting the development records into <span class="math inline">\(k\)</span> folds, fitting on <span class="math inline">\(k-1\)</span> of them and predicting the withheld fold in turn, so that each record receives one out-of-fold prediction. It estimates the error of the fitting recipe, not of one fitted rule.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">One-standard-error rule</td>
-<td style="text-align: left;">A convention choosing the largest penalty whose observed cross-validated loss is within the estimated standard error at the minimum. It prefers a simpler fit under that empirical tolerance; it does not bound the increase in true prediction error.</td>
+<td style="text-align: left;">Protected test set (holdout set)</td>
+<td style="text-align: left;">Records set aside before any fitting, screening or tuning and used once to assess the rule frozen on the development records. Changing the rule after seeing their results turns them into development data.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Nested cross-validation</td>
-<td style="text-align: left;">Cross-validation with an outer loop that assesses a whole selection or tuning procedure and an inner loop, inside each outer training part, that makes the selection. It estimates how the procedure, not one chosen rule, performs.</td>
+<td style="text-align: left;">Prediction date and data leakage (prediction time; information leakage)</td>
+<td style="text-align: left;">The prediction date is the moment at which a prediction must be produced, and only inputs recorded by then are admissible. Leakage lets later information, such as a first-period grade for a September flag, or the outcomes of the records being assessed, enter a fitting, screening or tuning step. It makes held-out error optimistic.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Proper scoring rule (log loss; Brier score)</td>
-<td style="text-align: left;">A score for a predicted probability that is minimized in expectation by the true probability, so that honest uncertainty is rewarded. Accuracy and a single confusion matrix are not proper scores.</td>
+<td style="text-align: left;">Reproducibility and transportability (internal and external validation)</td>
+<td style="text-align: left;">Reproducibility is performance on unseen units from the population that supplied the development records; transportability is performance in a different setting, such as another school or year. Random folds speak only for the first.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Calibration</td>
-<td style="text-align: left;">Agreement between predicted probabilities and observed event rates among cases with similar predictions. It is invisible in a ranking measure such as AUC and is checked on held-out predictions.</td>
+<td style="text-align: left;">Regularization: ridge, lasso and elastic net (penalized regression; shrinkage; penalty size <span class="math inline">\(\lambda\)</span>; mix <span class="math inline">\(\alpha\)</span>; coefficient path)</td>
+<td style="text-align: left;">Fitting that adds a penalty on coefficient size to the loss, trading a little bias for less variance. <span class="math inline">\(\lambda\)</span> sets how strongly coefficients shrink and <span class="math inline">\(\alpha\)</span> the penalty’s form, from ridge (<span class="math inline">\(\alpha=0\)</span>, shrinks without zeros) to the lasso (<span class="math inline">\(\alpha=1\)</span>, sets some coefficients exactly to zero), with the elastic net between. A coefficient path traces the fitted coefficients across penalty sizes.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Discrimination (AUC; concordance)</td>
-<td style="text-align: left;">The probability that a randomly chosen event case receives a higher score than a non-event case, with half credit for tied scores. It depends on ranking and does not establish calibration of the probabilities.</td>
+<td style="text-align: left;">One-standard-error rule (<span class="math inline">\(\lambda_{\min}\)</span>; <span class="math inline">\(\lambda_{1\mathrm{SE}}\)</span>)</td>
+<td style="text-align: left;">Choosing the largest penalty whose cross-validated error lies within one standard error of the minimum at <span class="math inline">\(\lambda_{\min}\)</span>. It prefers a simpler rule under that empirical tolerance.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Decision threshold (operating point)</td>
-<td style="text-align: left;">The predicted probability above which an action is taken, determined by the ratio of the costs of the two errors and not by the model. Two decision-makers with different costs read the same probabilities and act differently.</td>
+<td style="text-align: left;">Brier score</td>
+<td style="text-align: left;">The mean squared difference between a predicted probability and the 0/1 outcome. It rewards probabilities that are well ranked and well calibrated, and is read against the base-rate rule that gives every unit the event rate.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Confusion matrix (sensitivity; specificity; precision; accuracy)</td>
-<td style="text-align: left;">The two-by-two table crossing a rule’s actions with the outcomes. Sensitivity is the share of events flagged, specificity the share of non-events left unflagged, precision the share of flags that are events, and accuracy the share of correct decisions, which depends heavily on how common the event is.</td>
+<td style="text-align: left;">Calibration-in-the-large and calibration slope</td>
+<td style="text-align: left;">Two numbers from refitting the outcome on the logit of held-out predicted probabilities: the intercept with that logit as an offset, ideally 0, checks the overall level; the slope, ideally 1, falls below 1 when the probabilities are too extreme.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Dataset shift</td>
-<td style="text-align: left;">A difference between the distributions in the development and use settings, potentially involving predictors, outcome frequencies or their relationship. Internal resampling alone does not establish performance in a different setting.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-</section>
-<section id="sec-concepts-ch14" class="level2">
-<h2 class="anchored" data-anchor-id="sec-concepts-ch14">Chapter 14: Regression Pitfalls and Causal Design</h2>
-<div id="tbl-intro-concepts-ch14" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-ch14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;14: Key terms of Chapter 14.
-</figcaption>
-<div aria-describedby="tbl-intro-concepts-ch14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 28%">
-<col style="width: 72%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Term and common alternatives</th>
-<th style="text-align: left;">Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Directed acyclic graph (causal diagram; DAG)</td>
-<td style="text-align: left;">A diagram whose arrows state assumed direct causes and whose directed paths cannot return to their starting point; it records assumptions that can be questioned, rather than conclusions produced by the data.</td>
+<td style="text-align: left;">AUC and ROC curve (c statistic; concordance)</td>
+<td style="text-align: left;">The ROC curve plots sensitivity against one minus specificity over every threshold; the area under it is the probability that a randomly chosen event case is ranked above a non-event case. It reflects ranking, not calibration.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Mediator (intermediate variable)</td>
-<td style="text-align: left;">A variable caused by the focal predictor and lying on a path to the outcome; one kind of post-treatment variable, not a synonym for every variable measured after treatment. Conditioning on it changes a total-effect comparison; a direct causal reading needs additional identification and modeling conditions.</td>
+<td style="text-align: left;">Threshold from costs (decision threshold; operating point)</td>
+<td style="text-align: left;">The predicted probability at which acting and not acting have equal expected cost, <span class="math inline">\(t=C_{FP}/(C_{FP}+C_{FN})\)</span>. It comes from the declared costs of the two errors rather than from the model, and presumes calibrated probabilities.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Collider (common effect)</td>
-<td style="text-align: left;">A variable caused by two others. A path through a collider is blocked unless the collider or a descendant is conditioned on; such conditioning can induce an association along that path.</td>
+<td style="text-align: left;">Average causal effect over a target population (<span class="math inline">\(\Delta\mu\)</span>; target population)</td>
+<td style="text-align: left;">The mean of the individual effects <span class="math inline">\(Y_{i1}-Y_{i0}\)</span> over a named set of units, such as a district’s cohort. Changing the units averaged over changes the target as well as the estimate.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Adjustment set</td>
-<td style="text-align: left;">The variables conditioned on for a stated estimand under an assumed structure, justified by that structure and the timing rather than by the available columns or a coefficient’s movement.</td>
+<td style="text-align: left;">Identification (consistency; no interference)</td>
+<td style="text-align: left;">Showing that a causal quantity equals a quantity of the observed-data distribution under stated conditions, which the data cannot confirm: consistency, no interference, exchangeability and positivity. Consistency means a unit’s observed outcome is its potential outcome under the exposure it received, which needs a well-defined exposure; no interference means one unit’s exposure does not change another unit’s outcome.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Aggregation reversal (Simpson’s paradox; strict Simpson reversal)</td>
-<td style="text-align: left;">A sign difference between a pooled comparison and the stratified or standardized comparisons, strict when every stratum points the opposite way to the pooled result; it arises from composition, not from a computational error.</td>
+<td style="text-align: left;">Exchangeability (conditional exchangeability; no unmeasured confounding)</td>
+<td style="text-align: left;">Exposed and unexposed units would have the same distribution of potential outcomes, overall or within levels of measured pre-exposure variables. Randomization supplies it over repeated allocations; otherwise it is an assumption the data cannot confirm.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Within-group, between-group, and pooled comparison</td>
-<td style="text-align: left;">Three estimands from one dataset: inside a level of the grouping variable, across group summaries, and across all rows ignoring the grouping, with the pooled slope a weighted average of the other two by the within and between shares of predictor variation.</td>
+<td style="text-align: left;">Positivity and overlap (limited overlap)</td>
+<td style="text-align: left;">Positivity is a property of the assignment probabilities: every unit could receive each condition, whatever its adjustment variables. Overlap is what a sample shows of it; limited overlap means few or no units of one group in some range.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Direct standardization (standardized comparison)</td>
-<td style="text-align: left;">Recomputing each group’s summary under one declared common distribution of a stratifying variable; a third estimand rather than a compromise between the pooled and conditional comparisons.</td>
+<td style="text-align: left;">Cluster-robust standard error (school-clustered covariance; CR1)</td>
+<td style="text-align: left;">A coefficient SE that adds residual contributions within clusters, such as schools, before combining the clusters, so it allows dependence inside a cluster and treats the clusters as independent. It changes the uncertainty, not the coefficient, and its approximation improves with the number of clusters.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Range restriction (restriction of range)</td>
-<td style="text-align: left;">Keeping only part of the observed range; restricting the predictor under a correctly specified linear model costs precision, apparent strength and support outside the window, while restricting on the outcome also moves the slope.</td>
+<td style="text-align: left;">Causal model and causal diagram (directed acyclic graph; DAG)</td>
+<td style="text-align: left;">A causal model states which variables cause which; its diagram draws each assumed direct cause as an arrow, with no path returning to its start. It records assumptions, not conclusions produced by the data.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Missingness mechanisms (MCAR; MAR; MNAR)</td>
-<td style="text-align: left;">MCAR means missingness is unrelated to observed and missing values; MAR means it is unrelated to missing values conditional on observed information; MNAR means dependence on missing values remains. Complete-case validity depends on the target and mechanism, and MNAR requires assumptions not identified by the observed data alone.</td>
+<td style="text-align: left;">Confounder, back-door path and sufficient adjustment set</td>
+<td style="text-align: left;">A back-door path runs from the exposure to the outcome and begins with an arrow into the exposure; a confounder lies on such a path, typically as a common cause. A sufficient adjustment set blocks every back-door path, opens no other path and contains no consequence of the exposure.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Attenuation from measurement error</td>
-<td style="text-align: left;">In a single-predictor linear model, classical predictor error multiplies the population slope by reliability. With several predictors the direction can differ; a mismeasured control can leave residual confounding.</td>
+<td style="text-align: left;">Mediator, total and direct effect</td>
+<td style="text-align: left;">A mediator lies on a path from the exposure to the outcome. The total effect includes every path; holding the mediator fixed targets a direct effect, a different question that also requires no unmeasured mediator–outcome confounding.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Ecological inference (ecological fallacy)</td>
-<td style="text-align: left;">Inferring an individual-level relationship from aggregate records. Aggregate and individual relationships can differ in sign and magnitude; the aggregate relationship alone does not identify the individual comparison.</td>
+<td style="text-align: left;">Collider and selection bias (endogenous selection)</td>
+<td style="text-align: left;">A collider, a common effect of two variables on a path, blocks the path. Conditioning on it or a consequence of it, as when only the units it selects are analyzed, opens the path and can distort or create an association.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Specification sensitivity (multiverse analysis; analyst degrees of freedom)</td>
-<td style="text-align: left;">The spread of an estimate across the defensible analyses that could have been run; a disclosure about specification, not evidence about an omitted common cause, selection or measurement shared by every version.</td>
+<td style="text-align: left;">Simpson’s paradox (aggregation reversal)</td>
+<td style="text-align: left;">An association whose direction reverses when the data are split by a third variable; in the strict form it reverses within every subgroup. The assumed structure, not the counts, decides which comparison answers a causal question: within-group for a confounder, overall for a mediator.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Pseudoreplication (dependence as a design fact)</td>
-<td style="text-align: left;">Treating dependent observations as independent replicates, misrepresenting uncertainty. The relevant dependence, sampling and assignment structure must be represented; its effect on a standard error depends on the comparison.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Identification argument (design warrant)</td>
-<td style="text-align: left;">The explicit reasons a comparison estimates the intended causal quantity, whether assignment or a named quasi-experimental design with its stated assumption; naming a design is not meeting its assumption.</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Bounded regression claim (credible-claim template)</td>
-<td style="text-align: left;">A concluding statement whose unit, verb, conditioning set, supported range, design and disclosed sensitivity all match the analysis that produced it.</td>
+<td style="text-align: left;">Adjustment formula and g-computation (standardization; back-door adjustment; parametric g-formula)</td>
+<td style="text-align: left;"><span class="math inline">\(\widehat{\Delta\mu}=\sum_b (n_b/n)(\bar y_{1b}-\bar y_{0b})\)</span>, the within-band differences weighted by each band’s share of the target population. Residual confounding remains when the bands are coarse or the adjustment variable is measured with error. g-computation puts fitted means in place of band means: predict every unit’s outcome with the exposure set to 1 and to 0, and average the differences.</td>
 </tr>
 </tbody>
 </table>
@@ -1583,7 +1527,7 @@ Table&nbsp;14: Key terms of Chapter 14.
 <div id="tbl-intro-concepts-arg-a" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-arg-a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;15: Key terms of Argument Chapter A.
+Table&nbsp;13: Key terms of Argument Chapter A.
 </figcaption>
 <div aria-describedby="tbl-intro-concepts-arg-a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1621,7 +1565,7 @@ Table&nbsp;15: Key terms of Argument Chapter A.
 <div id="tbl-intro-concepts-arg-b" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,72]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-arg-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;16: Key terms of Argument Chapter B.
+Table&nbsp;14: Key terms of Argument Chapter B.
 </figcaption>
 <div aria-describedby="tbl-intro-concepts-arg-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1656,7 +1600,7 @@ Table&nbsp;16: Key terms of Argument Chapter B.
 <div id="tbl-intro-concepts-procedures" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,16,28,29,9]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-procedures-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;17: Procedures and their conditions.
+Table&nbsp;15: Procedures and their conditions.
 </figcaption>
 <div aria-describedby="tbl-intro-concepts-procedures-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1752,7 +1696,7 @@ Table&nbsp;17: Procedures and their conditions.
 <div id="tbl-intro-concepts-notation" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[12,20,32,10,26]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intro-concepts-notation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;18: Notation shared by two or more chapters.
+Table&nbsp;16: Notation shared by two or more chapters.
 </figcaption>
 <div aria-describedby="tbl-intro-concepts-notation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1854,203 +1798,203 @@ Table&nbsp;18: Notation shared by two or more chapters.
 <td style="text-align: left;">Estimands</td>
 <td style="text-align: left;"><span class="math inline">\(Y_{i1}\)</span>, <span class="math inline">\(Y_{i0}\)</span></td>
 <td style="text-align: left;">Participant <span class="math inline">\(i\)</span>’s potential outcomes: the score participant <span class="math inline">\(i\)</span> would have under assignment 1 and under assignment 0; over the <span class="math inline">\(n\)</span> stated participants the mean assignment effect is <span class="math inline">\(\Delta\mu=\frac{1}{n}\sum_{i=1}^{n}\{Y_{i1}-Y_{i0}\}\)</span></td>
-<td style="text-align: left;">Ch. 3; Ch. 5; Ch. 14</td>
+<td style="text-align: left;">Ch. 3; Ch. 5; Ch. 12</td>
 <td style="text-align: left;">Each participant reveals only the outcome of the assigned condition; the second index names an assignment, not the observed group of <span class="math inline">\(Y_{ij}\)</span></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Estimands</td>
 <td style="text-align: left;"><span class="math inline">\(\Delta\mu\)</span>, <span class="math inline">\(\widehat{\Delta\mu}\)</span></td>
-<td style="text-align: left;">A difference in means as an estimand, <span class="math inline">\(\Delta\mu=\mu_1-\mu_0\)</span> or the mean assignment effect over the stated participants, and its estimate <span class="math inline">\(\widehat{\Delta\mu}=\bar y_1-\bar y_0\)</span>; a stipulated value of <span class="math inline">\(\Delta\mu\)</span> serves planning and power calculations</td>
-<td style="text-align: left;">Ch. 3; Ch. 14</td>
-<td style="text-align: left;"><span class="math inline">\(\Delta p=p_1-p_0\)</span> for a difference in proportions (Ch. 6); <span class="math inline">\(\theta\)</span>, <span class="math inline">\(\widehat\theta\)</span> for a generic estimand and estimator, distinct from the negative-binomial <span class="math inline">\(\theta\)</span> of Chapter 12; <span class="math inline">\(\tau\)</span> and a bare <span class="math inline">\(\Delta\)</span> are not used</td>
+<td style="text-align: left;">A difference in means as an estimand, <span class="math inline">\(\Delta\mu=\mu_1-\mu_0\)</span> or the mean assignment effect over the stated participants, also for a 0/1 outcome, whose group means are proportions (Ch. 12); <span class="math inline">\(\widehat{\Delta\mu}\)</span> is any estimator of it: the difference in group means <span class="math inline">\(\widehat{\Delta\mu}=\bar y_1-\bar y_0\)</span> under an allocation with one probability for everyone, or a standardized average under conditional exchangeability and positivity (Ch. 12); a stipulated value of <span class="math inline">\(\Delta\mu\)</span> serves planning and power calculations</td>
+<td style="text-align: left;">Ch. 3; Ch. 12</td>
+<td style="text-align: left;">The crude difference of an observational comparison is written with its group means, never <span class="math inline">\(\Delta\mu\)</span> or <span class="math inline">\(\widehat{\Delta\mu}\)</span>; <span class="math inline">\(\Delta p=p_1-p_0\)</span> for a difference in proportions (Ch. 6), and Chapter 12 keeps <span class="math inline">\(\Delta\mu\)</span> for a causal average of a 0/1 outcome; <span class="math inline">\(\theta\)</span>, <span class="math inline">\(\widehat\theta\)</span> for a generic estimand and estimator, distinct from the negative-binomial <span class="math inline">\(\theta\)</span> of Chapter 11; <span class="math inline">\(\tau\)</span> and a bare <span class="math inline">\(\Delta\)</span> are not used</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">Estimands</td>
+<td style="text-align: left;"><span class="math inline">\(\widehat\mu(1,\text{prior}_i)\)</span>, <span class="math inline">\(\widehat\mu(0,\text{prior}_i)\)</span></td>
+<td style="text-align: left;">Fitted means of an outcome model for unit <span class="math inline">\(i\)</span> with the exposure set to 1 and to 0; their mean difference over the named cohort is the g-computation estimate of <span class="math inline">\(\Delta\mu\)</span></td>
+<td style="text-align: left;">Ch. 12</td>
+<td style="text-align: left;">Distinct from the group means <span class="math inline">\(\bar y_1\)</span>, <span class="math inline">\(\bar y_0\)</span> and from the mean response <span class="math inline">\(\mu_0=\beta_0+\beta_1x_0\)</span> of Ch. 7</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">Uncertainty</td>
 <td style="text-align: left;"><span class="math inline">\(SE(\cdot)\)</span>, <span class="math inline">\(\widehat{SE}(\cdot)\)</span></td>
 <td style="text-align: left;">The standard error of an estimator and its estimate; the hat marks the estimate. Name the statistic: <span class="math inline">\(SE(\bar y)\)</span>, <span class="math inline">\(SE(\bar y_1-\bar y_0)\)</span>, <span class="math inline">\(SE(\widehat C)\)</span></td>
 <td style="text-align: left;">Ch. 3</td>
 <td style="text-align: left;">The hat marks an estimated SE; a chapter that abbreviates the notation says so where it does</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Uncertainty</td>
 <td style="text-align: left;"><span class="math inline">\(\operatorname{Var}(\cdot)\)</span>, <span class="math inline">\(\operatorname{Cov}(\cdot,\cdot)\)</span>, <span class="math inline">\(E(\cdot)\)</span></td>
 <td style="text-align: left;">Variance, covariance, and expectation; upright operator names with round brackets. Chapter 2 defines <span class="math inline">\(E(X)\)</span> for a probability model; Chapter 3 applies the same expectation to an estimator over stated repetitions, <span class="math inline">\(E_{\mathrm{assign}}(\cdot)\)</span> when the repetition needs naming</td>
 <td style="text-align: left;">Ch. 2; Ch. 3</td>
 <td style="text-align: left;"><span class="math inline">\(E[\cdot]\)</span> and <span class="math inline">\(\mathbb E\)</span> are not used</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Probability</td>
 <td style="text-align: left;"><span class="math inline">\(P(\cdot)\)</span></td>
 <td style="text-align: left;">Probability of an event</td>
 <td style="text-align: left;">Ch. 2</td>
 <td style="text-align: left;">—</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Distributions</td>
 <td style="text-align: left;"><span class="math inline">\(\lambda\)</span></td>
 <td style="text-align: left;">A Poisson rate</td>
-<td style="text-align: left;">Ch. 2; Ch. 12</td>
-<td style="text-align: left;">Chapter 12 writes a Poisson model’s expected count as <span class="math inline">\(\lambda\)</span> and, with exposure <span class="math inline">\(t_i\)</span>, a unit’s rate per unit exposure as <span class="math inline">\(\lambda_i\)</span>, so that its expected count is <span class="math inline">\(t_i\lambda_i\)</span>; Chapter 6 uses <span class="math inline">\(\lambda\)</span> for the noncentrality of a <span class="math inline">\(t\)</span> distribution, Chapter 9 for the Box–Cox power, and Chapter 13 for a penalty size</td>
+<td style="text-align: left;">Ch. 2; Ch. 11</td>
+<td style="text-align: left;">Chapter 11 writes a Poisson model’s expected count as <span class="math inline">\(\lambda\)</span> and, with exposure <span class="math inline">\(t_i\)</span>, a unit’s rate per unit exposure as <span class="math inline">\(\lambda_i\)</span>, so that its expected count is <span class="math inline">\(t_i\lambda_i\)</span>; Chapter 6 uses <span class="math inline">\(\lambda\)</span> for the noncentrality of a <span class="math inline">\(t\)</span> distribution, Chapter 7 for the Box–Cox power, and Chapter 12 for a penalty size</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Design</td>
 <td style="text-align: left;"><span class="math inline">\(m\)</span>, <span class="math inline">\(\mathrm{ICC}\)</span>, <span class="math inline">\(\mathrm{deff}\)</span></td>
 <td style="text-align: left;">Units per cluster, such as students per sampled school; the intraclass correlation, the share of outcome variance lying between clusters; the design effect <span class="math inline">\(\mathrm{deff}=1+(m-1)\,\mathrm{ICC}\)</span> for a mean from equal clusters</td>
 <td style="text-align: left;">Ch. 2; Ch. 3</td>
-<td style="text-align: left;">Chapter 2 introduces all three and Chapter 3 uses deff for a clustered SE. ICC and deff are upright abbreviations, not products of letters; Chapter 14 writes the intraclass correlation as <span class="math inline">\(\rho_I\)</span></td>
+<td style="text-align: left;">Chapter 2 introduces all three and Chapter 3 uses deff for a clustered SE. ICC and deff are upright abbreviations, not products of letters</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Simulation</td>
 <td style="text-align: left;"><span class="math inline">\(B\)</span></td>
 <td style="text-align: left;">Number of simulation repetitions or bootstrap resamples, distinct from a study’s sample size <span class="math inline">\(n\)</span></td>
-<td style="text-align: left;">Ch. 5; Ch. 9</td>
+<td style="text-align: left;">Ch. 5; Ch. 8</td>
 <td style="text-align: left;">Monte Carlo SE shrinks with <span class="math inline">\(B\)</span>; the study SE does not</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Reference distributions</td>
 <td style="text-align: left;"><span class="math inline">\(z\)</span>, <span class="math inline">\(z^*\)</span></td>
 <td style="text-align: left;">A standardized score and a standard Normal critical value</td>
 <td style="text-align: left;">Ch. 2; Ch. 3</td>
 <td style="text-align: left;">—</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Reference distributions</td>
 <td style="text-align: left;"><span class="math inline">\(t_{df}\)</span>, <span class="math inline">\(t^*\)</span></td>
 <td style="text-align: left;">The t distribution with <span class="math inline">\(df\)</span> degrees of freedom; a critical value</td>
 <td style="text-align: left;">Ch. 3</td>
 <td style="text-align: left;"><span class="math inline">\(t_{n-2}\)</span> in regression</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Reference distributions</td>
 <td style="text-align: left;"><span class="math inline">\(\chi^2\)</span>, <span class="math inline">\(F(df_1, df_2)\)</span></td>
 <td style="text-align: left;">Chi-square and F reference distributions with their degrees of freedom</td>
 <td style="text-align: left;">Ch. 3; Ch. 4</td>
 <td style="text-align: left;">—</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Testing</td>
 <td style="text-align: left;"><span class="math inline">\(X^2\)</span></td>
 <td style="text-align: left;">Observed Pearson chi-square statistic</td>
 <td style="text-align: left;">Ch. 3</td>
 <td style="text-align: left;">Distinguish it from the <span class="math inline">\(\chi^2_{df}\)</span> reference distribution</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Reference distributions</td>
 <td style="text-align: left;"><span class="math inline">\(df\)</span></td>
 <td style="text-align: left;">Degrees of freedom, upright; subscripts only when two are needed</td>
 <td style="text-align: left;">Ch. 2; Ch. 3</td>
 <td style="text-align: left;">Fractional Welch degrees of freedom follow the precision rule of the <em>Displayed values</em> row</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Testing</td>
 <td style="text-align: left;"><span class="math inline">\(H_0\)</span>, <span class="math inline">\(H_A\)</span>, <span class="math inline">\(\alpha\)</span>, <span class="math inline">\(\beta\)</span>, <span class="math inline">\(1-\beta\)</span></td>
 <td style="text-align: left;">Null and alternative hypotheses; Type I and Type II error probabilities; power at a specified alternative</td>
 <td style="text-align: left;">Ch. 3</td>
-<td style="text-align: left;"><span class="math inline">\(\beta\)</span> here is distinct from a regression coefficient, and <span class="math inline">\(\alpha\)</span> from the elastic-net mixing parameter of Chapter 13</td>
+<td style="text-align: left;"><span class="math inline">\(\beta\)</span> here is distinct from a regression coefficient, and <span class="math inline">\(\alpha\)</span> from the elastic-net mixing parameter of Chapter 12</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Magnitude</td>
 <td style="text-align: left;"><span class="math inline">\(d\)</span>, <span class="math inline">\(g\)</span></td>
 <td style="text-align: left;">Standardized mean difference (Cohen’s <span class="math inline">\(d\)</span>, Hedges’ <span class="math inline">\(g\)</span>)</td>
 <td style="text-align: left;">Ch. 3</td>
 <td style="text-align: left;">—</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">ANOVA</td>
 <td style="text-align: left;"><span class="math inline">\(SS_B\)</span>, <span class="math inline">\(SS_W\)</span>, <span class="math inline">\(SS_T\)</span>, <span class="math inline">\(MS_B\)</span>, <span class="math inline">\(MS_W\)</span>; <span class="math inline">\(SS_A\)</span>, <span class="math inline">\(SS_{AB}\)</span>, <span class="math inline">\(SS_E\)</span>, <span class="math inline">\(MS_E\)</span></td>
 <td style="text-align: left;">Sums of squares and mean squares between, within, and total; factor, interaction and error terms of the two-way table; subscripted plain letters</td>
 <td style="text-align: left;">Ch. 4</td>
 <td style="text-align: left;">In the two-way table <span class="math inline">\(SS_B\)</span> denotes factor B, not all between-cell variation</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">ANOVA</td>
 <td style="text-align: left;"><span class="math inline">\(\alpha_j\)</span>, <span class="math inline">\(\beta_k\)</span>, <span class="math inline">\((\alpha\beta)_{jk}\)</span></td>
 <td style="text-align: left;">Factor-model main effects and interaction departures in the two-way model</td>
 <td style="text-align: left;">Ch. 4</td>
-<td style="text-align: left;">Distinct from the unindexed Type I and Type II error probabilities <span class="math inline">\(\alpha\)</span> and <span class="math inline">\(\beta\)</span>. Chapter 10 writes the second factor’s effects as <span class="math inline">\(\gamma_k\)</span> and the interaction as <span class="math inline">\((\alpha\gamma)_{jk}\)</span>, keeping <span class="math inline">\(\beta\)</span> for regression coefficients</td>
+<td style="text-align: left;">Distinct from the unindexed Type I and Type II error probabilities <span class="math inline">\(\alpha\)</span> and <span class="math inline">\(\beta\)</span>. Chapter 9 writes the two-factor model as a regression on indicators, with coefficients <span class="math inline">\(\beta_{Aj}\)</span>, <span class="math inline">\(\beta_{Bk}\)</span> and <span class="math inline">\(\beta_{ABjk}\)</span>, and writes equal moderation as the restriction <span class="math inline">\(\beta_4=\beta_5\)</span></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">ANOVA</td>
 <td style="text-align: left;"><span class="math inline">\(\eta^2\)</span></td>
 <td style="text-align: left;">Eta squared, an ANOVA effect-size measure</td>
 <td style="text-align: left;">Ch. 4</td>
 <td style="text-align: left;">—</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">ANOVA</td>
 <td style="text-align: left;"><span class="math inline">\(c_j\)</span>, <span class="math inline">\(C\)</span>, <span class="math inline">\(\widehat C\)</span></td>
 <td style="text-align: left;">Contrast coefficients, a contrast <span class="math inline">\(C=\sum_j c_j\mu_j\)</span> with <span class="math inline">\(\sum_j c_j=0\)</span>, and its estimate <span class="math inline">\(\widehat C=\sum_j c_j\bar y_j\)</span></td>
 <td style="text-align: left;">Ch. 4</td>
-<td style="text-align: left;"><span class="math inline">\(L\)</span> is not used for contrasts; <span class="math inline">\(L(\cdot)\)</span> is a likelihood. Chapter 8 writes a contrast of regression coefficients as <span class="math inline">\(C=\mathbf c^{\mathsf T}\boldsymbol\beta\)</span> with estimate <span class="math inline">\(\widehat C=\mathbf c^{\mathsf T}\widehat{\boldsymbol\beta}\)</span>, and Chapter 10’s Appendix A uses the same <span class="math inline">\(\mathbf c^{\mathsf T}\boldsymbol\beta\)</span> form</td>
+<td style="text-align: left;"><span class="math inline">\(L\)</span> is not used for contrasts; <span class="math inline">\(L(\cdot)\)</span> is a likelihood. Chapter 8 writes a contrast of regression coefficients as <span class="math inline">\(C=\mathbf c^{\mathsf T}\boldsymbol\beta\)</span> with estimate <span class="math inline">\(\widehat C=\mathbf c^{\mathsf T}\widehat{\boldsymbol\beta}\)</span>, and Chapter 9’s Appendix A applies such weights as a contrast vector in words and R code</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">ANOVA</td>
 <td style="text-align: left;"><span class="math inline">\(DD\)</span>, <span class="math inline">\(\widehat{DD}\)</span></td>
 <td style="text-align: left;">A difference of differences between group means and its estimate</td>
 <td style="text-align: left;">Ch. 6</td>
-<td style="text-align: left;">Chapter 4 develops the object as an interaction contrast declared in advance; Chapter 10 names the same object in words and reads it as a product coefficient of an indicator regression, with its SE from the coefficient covariance</td>
+<td style="text-align: left;">Chapter 4 develops the object as an interaction contrast declared in advance; Chapter 9 names the same object in words and reads it as a product coefficient of an indicator regression, with its SE from the coefficient covariance</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Regression</td>
 <td style="text-align: left;"><span class="math inline">\(\beta_0\)</span>, <span class="math inline">\(\beta_1\)</span>, <span class="math inline">\(\beta_j\)</span>; <span class="math inline">\(\widehat\beta_0\)</span>, <span class="math inline">\(\widehat\beta_1\)</span></td>
 <td style="text-align: left;">Process intercept and slopes and their OLS estimates</td>
 <td style="text-align: left;">Ch. 7</td>
 <td style="text-align: left;">—</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Regression</td>
 <td style="text-align: left;"><span class="math inline">\(\widehat y_i\)</span>, <span class="math inline">\(e_i\)</span>, <span class="math inline">\(\varepsilon_i\)</span></td>
 <td style="text-align: left;">Fitted value, residual, and error term of case <span class="math inline">\(i\)</span></td>
 <td style="text-align: left;">Ch. 4; Ch. 7</td>
 <td style="text-align: left;">Chapter 4 uses the grouped forms <span class="math inline">\(\widehat y_{ij}\)</span>, <span class="math inline">\(e_{ij}\)</span>, <span class="math inline">\(\varepsilon_{ij}\)</span></td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">Regression</td>
-<td style="text-align: left;"><span class="math inline">\(T_i\)</span>; <span class="math inline">\(\varepsilon_{i1}\)</span>, <span class="math inline">\(\varepsilon_{i2}\)</span></td>
-<td style="text-align: left;">A case’s stable true score and the independent errors of two measurements of it</td>
-<td style="text-align: left;">Ch. 7; Ch. 14</td>
-<td style="text-align: left;">Distinct from the residual <span class="math inline">\(e_i\)</span></td>
-</tr>
 <tr class="odd">
-<td style="text-align: left;">Regression</td>
-<td style="text-align: left;"><span class="math inline">\(S_{xx}\)</span>, <span class="math inline">\(S_{xy}\)</span></td>
-<td style="text-align: left;">Centered sums of squares and cross-products</td>
-<td style="text-align: left;">Ch. 7; Ch. 14</td>
-<td style="text-align: left;">—</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;">Regression</td>
 <td style="text-align: left;"><span class="math inline">\(RSS\)</span>, <span class="math inline">\(RegSS\)</span>, <span class="math inline">\(TSS\)</span></td>
 <td style="text-align: left;">Residual, regression, and total sums of squares in regression; upright multi-letter names</td>
 <td style="text-align: left;">Ch. 7</td>
 <td style="text-align: left;">Distinct from the ANOVA <span class="math inline">\(SS\)</span> family</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Regression</td>
 <td style="text-align: left;"><span class="math inline">\(s_e\)</span></td>
 <td style="text-align: left;">Residual standard deviation (residual standard error)</td>
 <td style="text-align: left;">Ch. 7</td>
 <td style="text-align: left;"><span class="math inline">\(\widehat\sigma_{\mathrm{ML}}\)</span> is the maximum-likelihood scale, a different estimate (Ch. 8)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Regression</td>
 <td style="text-align: left;"><span class="math inline">\(R^2\)</span></td>
 <td style="text-align: left;">Coefficient of determination</td>
 <td style="text-align: left;">Ch. 7</td>
 <td style="text-align: left;">Adjusted <span class="math inline">\(R^2\)</span> named in words</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">Regression</td>
 <td style="text-align: left;"><span class="math inline">\(D\)</span>, <span class="math inline">\(D_i\)</span>, <span class="math inline">\(D_j\)</span></td>
 <td style="text-align: left;">Indicator (0/1) variables; <span class="math inline">\(D_i\)</span> marks case <span class="math inline">\(i\)</span>’s membership, and <span class="math inline">\(J-1\)</span> indicator columns <span class="math inline">\(D_j\)</span> code a <span class="math inline">\(J\)</span>-level factor with a named reference level</td>
 <td style="text-align: left;">Ch. 2; Ch. 6</td>
-<td style="text-align: left;">Chapter 6 writes a factor’s indicators with level subscripts, such as <span class="math inline">\(D_I\)</span> and <span class="math inline">\(D_L\)</span>. Chapters 8 and 10 write indicators as predictors, <span class="math inline">\(x\)</span> with a level subscript such as <span class="math inline">\(x_{\mathrm{prof}}\)</span> or <span class="math inline">\(x_{A2}\)</span>, with coefficients such as <span class="math inline">\(\beta_{\mathrm{prof}}\)</span>. Distinct from the deviance <span class="math inline">\(D\)</span> (Chs. 11–12), Cook’s distance <span class="math inline">\(D_i\)</span> (Ch. 9), the group difference <span class="math inline">\(D_j(x)\)</span> (Ch. 10), and the diagonal SD matrix <span class="math inline">\(\mathbf D\)</span> (Ch. 5)</td>
+<td style="text-align: left;">Chapter 6 writes a factor’s indicators with level subscripts, such as <span class="math inline">\(D_I\)</span> and <span class="math inline">\(D_L\)</span>. Chapters 8 and 9 write indicators as predictors, <span class="math inline">\(x\)</span> with a level subscript such as <span class="math inline">\(x_{\mathrm{prof}}\)</span> or <span class="math inline">\(x_{A2}\)</span>, with coefficients such as <span class="math inline">\(\beta_{\mathrm{prof}}\)</span>. Distinct from the deviance <span class="math inline">\(D\)</span> (Chs. 10–11), Cook’s distance <span class="math inline">\(D_i\)</span> (Chs. 7, 8 and 10), the group difference <span class="math inline">\(D_j(x)\)</span> (Ch. 9), and the diagonal SD matrix <span class="math inline">\(\mathbf D\)</span> (Ch. 5)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Regression</td>
+<td style="text-align: left;"><span class="math inline">\(x\)</span>, <span class="math inline">\(w\)</span>; <span class="math inline">\(w_1\)</span>, <span class="math inline">\(w_2\)</span>; <span class="math inline">\(u\)</span></td>
+<td style="text-align: left;">In moderation analysis, the single focal predictor and its moderator; two parallel moderators; the variable that moderates a moderation</td>
+<td style="text-align: left;">Ch. 9</td>
+<td style="text-align: left;">Chapter 9 keeps <span class="math inline">\(x_1\)</span> and <span class="math inline">\(x_2\)</span> for the general product model of its Section 1.1 and for two focal predictors; <span class="math inline">\(z\)</span> stays a standardized score and never names a moderator</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Regression</td>
 <td style="text-align: left;"><span class="math inline">\(\mathbf X\)</span>, <span class="math inline">\(\mathbf y\)</span>, <span class="math inline">\(\mathbf H\)</span>, <span class="math inline">\(\widehat{\boldsymbol\beta}\)</span></td>
 <td style="text-align: left;">Design matrix, outcome vector, hat matrix, and coefficient vector; bold, with <span class="math inline">\(\mathbf X^{\mathsf T}\mathbf X\)</span> for the cross-product</td>
-<td style="text-align: left;">Ch. 8; Ch. 9; Ch. 11</td>
+<td style="text-align: left;">Ch. 8; Ch. 10; Ch. 12</td>
 <td style="text-align: left;">Matrices and vectors are bold, with a superscript <span class="math inline">\(\mathsf T\)</span> for a transpose; an element such as <span class="math inline">\(s_{jk}\)</span> is an italic scalar. <span class="math inline">\(h_{ii}=\mathbf x_i^{\mathsf T}(\mathbf X^{\mathsf T}\mathbf X)^{-1}\mathbf x_i\)</span>, with <span class="math inline">\(\mathbf x_i\)</span> case <span class="math inline">\(i\)</span>’s row of <span class="math inline">\(\mathbf X\)</span> written as a column, including an initial 1 for the intercept</td>
 </tr>
 <tr class="odd">
@@ -2064,15 +2008,15 @@ Table&nbsp;18: Notation shared by two or more chapters.
 <td style="text-align: left;">Checks</td>
 <td style="text-align: left;"><span class="math inline">\(h_i\)</span>, <span class="math inline">\(h_{ii}\)</span>, <span class="math inline">\(D_i\)</span></td>
 <td style="text-align: left;">Leverage and Cook’s distance of case <span class="math inline">\(i\)</span></td>
-<td style="text-align: left;">Ch. 9</td>
-<td style="text-align: left;">Chapter 7 defines leverage and Cook’s distance in words for a one-predictor line; Chapter 9 gives formulas for several predictors, writing the leverage as <span class="math inline">\(h_i\)</span> in the main text and as <span class="math inline">\(h_{ii}\)</span>, the diagonal entry of <span class="math inline">\(\mathbf H\)</span>, in Appendices A and B, and Cook’s distance as <span class="math inline">\(D_i\)</span></td>
+<td style="text-align: left;">Ch. 7; Ch. 8; Ch. 10</td>
+<td style="text-align: left;">Chapter 7 gives both by formula for a one-predictor line; Chapter 8 reads them for several predictors, writing the leverage as <span class="math inline">\(h_i\)</span> in the main text and as <span class="math inline">\(h_{ii}\)</span>, the diagonal entry of <span class="math inline">\(\mathbf H\)</span>, in Appendix B; Chapter 10 writes <span class="math inline">\(h_i\)</span> for the leverage of the final weighted IRLS fit, <span class="math inline">\(\widehat\pi_i(1-\widehat\pi_i)\,\mathbf x_i^{\mathsf T}(\mathbf X^{\mathsf T}\mathbf W\mathbf X)^{-1}\mathbf x_i\)</span>, and <span class="math inline">\(D_i\)</span> with the Pearson residual <span class="math inline">\(r_i^{P}\)</span></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Likelihood</td>
 <td style="text-align: left;"><span class="math inline">\(L(\cdot)\)</span>, <span class="math inline">\(\ell(\cdot)\)</span>, <span class="math inline">\(AIC\)</span>, <span class="math inline">\(BIC\)</span></td>
 <td style="text-align: left;">Likelihood, log-likelihood, and information criteria</td>
-<td style="text-align: left;">Ch. 8; Ch. 9; Ch. 11</td>
-<td style="text-align: left;">Chapter 8 supplies a Normal likelihood for its likelihood-ratio test and criteria and compares models with them, Chapter 9 reads them for its respecified models, Chapter 11 develops likelihood fully, and Chapter 12 carries it to its nominal, ordinal and count models. Chapters 8, 11 and 12 write the criteria as <span class="math inline">\(-2\ell+2K\)</span> and <span class="math inline">\(-2\ell+K\log n\)</span> at the maximized log-likelihood, with <span class="math inline">\(K\)</span> counting every estimated parameter</td>
+<td style="text-align: left;">Ch. 8; Ch. 10; Ch. 11</td>
+<td style="text-align: left;">Chapter 8 supplies a Normal likelihood for its likelihood-ratio test and criteria and compares models with them, Chapter 9 reads the criteria for its product models, Chapter 10 develops likelihood fully, and Chapter 11 carries it to its nominal, ordinal and count models. Chapters 8, 10 and 11 write the criteria as <span class="math inline">\(-2\ell+2K\)</span> and <span class="math inline">\(-2\ell+K\log n\)</span> at the maximized log-likelihood, with <span class="math inline">\(K\)</span> counting every estimated parameter</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Design/contrasts</td>
@@ -2113,35 +2057,35 @@ Table&nbsp;18: Notation shared by two or more chapters.
 <td style="text-align: left;">GLM</td>
 <td style="text-align: left;"><span class="math inline">\(\pi_i\)</span>, <span class="math inline">\(\pi(x)\)</span>, <span class="math inline">\(\widehat\pi_i\)</span></td>
 <td style="text-align: left;">Conditional event probability and its fitted value</td>
-<td style="text-align: left;">Ch. 11; Ch. 13</td>
-<td style="text-align: left;">Chapter 12 writes category probabilities as <span class="math inline">\(P(y=k)\)</span> (row below) and uses <span class="math inline">\(\pi_i\)</span> for a zero-inflated model’s probability that unit <span class="math inline">\(i\)</span> belongs to the always-zero component</td>
+<td style="text-align: left;">Ch. 10; Ch. 12</td>
+<td style="text-align: left;">Chapter 11 writes category probabilities as <span class="math inline">\(P(y=k)\)</span> (row below) and uses <span class="math inline">\(\pi_i\)</span> for a zero-inflated model’s probability that unit <span class="math inline">\(i\)</span> belongs to the always-zero component</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">GLM</td>
 <td style="text-align: left;"><span class="math inline">\(K\)</span>, <span class="math inline">\(\pi_k\)</span>; <span class="math inline">\(J\)</span>, <span class="math inline">\(P(y=k)\)</span></td>
 <td style="text-align: left;">Number of categories and the probability of category <span class="math inline">\(k\)</span></td>
-<td style="text-align: left;">Ch. 2; Ch. 12</td>
-<td style="text-align: left;">Chapter 2 writes the probabilities of one categorical variable’s <span class="math inline">\(K\)</span> categories as <span class="math inline">\(\pi_1,\ldots,\pi_K\)</span>; Chapter 12 writes an outcome’s <span class="math inline">\(J\)</span> categories with conditional probabilities <span class="math inline">\(P(y=k)\)</span>, category linear predictors <span class="math inline">\(\eta_k\)</span> and ordinal thresholds <span class="math inline">\(\zeta_k\)</span>. In AIC and BIC, <span class="math inline">\(K\)</span> counts the estimated parameters (Likelihood row)</td>
+<td style="text-align: left;">Ch. 2; Ch. 11</td>
+<td style="text-align: left;">Chapter 2 writes the probabilities of one categorical variable’s <span class="math inline">\(K\)</span> categories as <span class="math inline">\(\pi_1,\ldots,\pi_K\)</span>; Chapter 11 writes an outcome’s <span class="math inline">\(J\)</span> categories with conditional probabilities <span class="math inline">\(P(y=k)\)</span>, category linear predictors <span class="math inline">\(\eta_k\)</span> and ordinal thresholds <span class="math inline">\(\zeta_k\)</span>. In AIC and BIC, <span class="math inline">\(K\)</span> counts the estimated parameters (Likelihood row)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">GLM</td>
 <td style="text-align: left;"><span class="math inline">\(\eta_i\)</span>, <span class="math inline">\(\operatorname{logit}\)</span></td>
 <td style="text-align: left;">Linear predictor; the logit link <span class="math inline">\(\operatorname{logit}(\pi)=\log\{\pi/(1-\pi)\}\)</span> and its inverse <span class="math inline">\(\operatorname{logit}^{-1}\)</span></td>
-<td style="text-align: left;">Ch. 11; Ch. 12</td>
+<td style="text-align: left;">Ch. 10; Ch. 11</td>
 <td style="text-align: left;">Both chapters write the conditional variance as <span class="math inline">\(\phi\,V(\mu)\)</span>, with dispersion <span class="math inline">\(\phi\)</span> and variance function <span class="math inline">\(V(\mu)\)</span>, and the general link as <span class="math inline">\(g(\cdot)\)</span></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">GLM</td>
 <td style="text-align: left;"><span class="math inline">\(D\)</span>, <span class="math inline">\(G^2\)</span></td>
 <td style="text-align: left;">Deviance, and the likelihood-ratio statistic, referred to a chi-square distribution whose df count the parameters compared</td>
-<td style="text-align: left;">Ch. 11; Ch. 12</td>
-<td style="text-align: left;">Chapter 11 writes <span class="math inline">\(D=-2\widehat\ell\)</span> for ungrouped binary records and <span class="math inline">\(G^2\)</span> for the drop in deviance between nested models; Chapter 12 writes <span class="math inline">\(D=2\{\ell_{\mathrm{saturated}}-\ell\}\)</span>, and for a table <span class="math inline">\(G^2=2\sum O\log(O/E)\)</span>, a loglinear model’s deviance against the saturated model, beside Pearson’s <span class="math inline">\(X^2\)</span></td>
+<td style="text-align: left;">Ch. 10; Ch. 11</td>
+<td style="text-align: left;">Chapter 10 writes <span class="math inline">\(D=-2\widehat\ell\)</span> for ungrouped binary records and <span class="math inline">\(G^2\)</span> for the drop in deviance between nested models; Chapter 11 writes <span class="math inline">\(D=2\{\ell_{\mathrm{saturated}}-\ell\}\)</span>, and for a table <span class="math inline">\(G^2=2\sum O\log(O/E)\)</span>, a loglinear model’s deviance against the saturated model, beside Pearson’s <span class="math inline">\(X^2\)</span></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Prediction</td>
 <td style="text-align: left;"><span class="math inline">\(MAE\)</span></td>
 <td style="text-align: left;">Mean absolute error of held-out predictions</td>
-<td style="text-align: left;">Ch. 13</td>
+<td style="text-align: left;">Ch. 12</td>
 <td style="text-align: left;">RMSE is the square root of the mean squared error.</td>
 </tr>
 </tbody>

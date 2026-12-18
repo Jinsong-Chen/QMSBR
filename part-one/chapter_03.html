@@ -68,7 +68,7 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c03294a22ca32d369c42465dc17aab00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-64dd95085486ba474aa5073d996fd209.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -250,13 +250,31 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../part-one/chapter_08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Multiple Regression I: Adjusted Relationships, Group Comparisons, and Model Comparison</span></a>
+ <span class="menu-text">Multiple Regression, Model Comparison, and Diagnostics</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../part-one/chapter_09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Multiple Regression II: Model Assumptions, Diagnostics, and Respecification</span></a>
+ <span class="menu-text">Interaction and Moderation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Binary Logistic Regression</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Extending the GLM: Nominal, Ordinal, and Count Outcomes</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../part-one/chapter_12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistical Learning and Causal Inference with Regression</span></a>
   </div>
 </li>
     </ul>
@@ -299,56 +317,56 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#sec-ch03-estimation" id="toc-sec-ch03-estimation">From a Sample to an Estimate</a>
+  <li><a href="#sec-ch03-estimation" id="toc-sec-ch03-estimation"><span class="header-section-number">1</span> From a Sample to an Estimate</a>
   <ul>
-  <li><a href="#the-study-and-its-estimated-difference" id="toc-the-study-and-its-estimated-difference">The study and its estimated difference</a></li>
-  <li><a href="#estimand-estimator-estimation-and-estimate" id="toc-estimand-estimator-estimation-and-estimate">Estimand, estimator, estimation, and estimate</a></li>
-  <li><a href="#name-the-repetition-and-working-model" id="toc-name-the-repetition-and-working-model">Name the repetition and working model</a></li>
-  <li><a href="#expectation-bias-and-precision" id="toc-expectation-bias-and-precision">Expectation, bias, and precision</a></li>
+  <li><a href="#the-study-and-its-estimated-difference" id="toc-the-study-and-its-estimated-difference"><span class="header-section-number">1.1</span> The study and its estimated difference</a></li>
+  <li><a href="#estimand-estimator-estimation-and-estimate" id="toc-estimand-estimator-estimation-and-estimate"><span class="header-section-number">1.2</span> Estimand, estimator, estimation, and estimate</a></li>
+  <li><a href="#name-the-repetition-and-working-model" id="toc-name-the-repetition-and-working-model"><span class="header-section-number">1.3</span> Name the repetition and working model</a></li>
+  <li><a href="#expectation-bias-and-precision" id="toc-expectation-bias-and-precision"><span class="header-section-number">1.4</span> Expectation, bias, and precision</a></li>
   </ul></li>
-  <li><a href="#sec-ch03-se" id="toc-sec-ch03-se">Standard Errors</a>
+  <li><a href="#sec-ch03-se" id="toc-sec-ch03-se"><span class="header-section-number">2</span> Standard Errors</a>
   <ul>
-  <li><a href="#from-the-visible-sampling-pattern-to-the-se-of-a-mean" id="toc-from-the-visible-sampling-pattern-to-the-se-of-a-mean">From the visible sampling pattern to the SE of a mean</a></li>
-  <li><a href="#sec-ch03-pooled" id="toc-sec-ch03-pooled">Uncertainty for a difference in means</a></li>
-  <li><a href="#pairing-clustering-and-sampling-without-replacement" id="toc-pairing-clustering-and-sampling-without-replacement">Pairing, clustering, and sampling without replacement</a></li>
-  <li><a href="#concentration-shape-and-the-conditions-behind-them" id="toc-concentration-shape-and-the-conditions-behind-them">Concentration, shape, and the conditions behind them</a></li>
+  <li><a href="#from-the-visible-sampling-pattern-to-the-se-of-a-mean" id="toc-from-the-visible-sampling-pattern-to-the-se-of-a-mean"><span class="header-section-number">2.1</span> From the visible sampling pattern to the SE of a mean</a></li>
+  <li><a href="#sec-ch03-pooled" id="toc-sec-ch03-pooled"><span class="header-section-number">2.2</span> Uncertainty for a difference in means</a></li>
+  <li><a href="#pairing-clustering-and-sampling-without-replacement" id="toc-pairing-clustering-and-sampling-without-replacement"><span class="header-section-number">2.3</span> Pairing, clustering, and sampling without replacement</a></li>
+  <li><a href="#concentration-shape-and-the-conditions-behind-them" id="toc-concentration-shape-and-the-conditions-behind-them"><span class="header-section-number">2.4</span> Concentration, shape, and the conditions behind them</a></li>
   </ul></li>
-  <li><a href="#sec-ch03-intervals" id="toc-sec-ch03-intervals">Confidence Intervals and Confidence Level</a>
+  <li><a href="#sec-ch03-intervals" id="toc-sec-ch03-intervals"><span class="header-section-number">3</span> Confidence Intervals and Confidence Level</a>
   <ul>
-  <li><a href="#estimate-se-critical-value-and-interval" id="toc-estimate-se-critical-value-and-interval">Estimate, SE, critical value, and interval</a></li>
-  <li><a href="#confidence-level-and-coverage" id="toc-confidence-level-and-coverage">Confidence level and coverage</a></li>
-  <li><a href="#what-a-narrower-interval-can-and-cannot-resolve" id="toc-what-a-narrower-interval-can-and-cannot-resolve">What a narrower interval can and cannot resolve</a></li>
-  <li><a href="#the-special-practice-interval" id="toc-the-special-practice-interval">The Special Practice interval</a></li>
+  <li><a href="#estimate-se-critical-value-and-interval" id="toc-estimate-se-critical-value-and-interval"><span class="header-section-number">3.1</span> Estimate, SE, critical value, and interval</a></li>
+  <li><a href="#confidence-level-and-coverage" id="toc-confidence-level-and-coverage"><span class="header-section-number">3.2</span> Confidence level and coverage</a></li>
+  <li><a href="#what-a-narrower-interval-can-and-cannot-resolve" id="toc-what-a-narrower-interval-can-and-cannot-resolve"><span class="header-section-number">3.3</span> What a narrower interval can and cannot resolve</a></li>
+  <li><a href="#the-special-practice-interval" id="toc-the-special-practice-interval"><span class="header-section-number">3.4</span> The Special Practice interval</a></li>
   </ul></li>
-  <li><a href="#sec-ch03-tests" id="toc-sec-ch03-tests">Hypothesis Tests, p-Values and Significance</a>
+  <li><a href="#sec-ch03-tests" id="toc-sec-ch03-tests"><span class="header-section-number">4</span> Hypothesis Tests, p-Values and Significance</a>
   <ul>
-  <li><a href="#hypotheses-test-statistics-and-reference-distributions" id="toc-hypotheses-test-statistics-and-reference-distributions">Hypotheses, test statistics, and reference distributions</a></li>
-  <li><a href="#tail-areas-p-values-and-statistical-significance" id="toc-tail-areas-p-values-and-statistical-significance">Tail areas, p-values, and statistical significance</a></li>
-  <li><a href="#a-test-and-an-interval-built-from-one-procedure" id="toc-a-test-and-an-interval-built-from-one-procedure">A test and an interval built from one procedure</a></li>
-  <li><a href="#the-special-practice-test" id="toc-the-special-practice-test">The Special Practice test</a></li>
+  <li><a href="#hypotheses-test-statistics-and-reference-distributions" id="toc-hypotheses-test-statistics-and-reference-distributions"><span class="header-section-number">4.1</span> Hypotheses, test statistics, and reference distributions</a></li>
+  <li><a href="#tail-areas-p-values-and-statistical-significance" id="toc-tail-areas-p-values-and-statistical-significance"><span class="header-section-number">4.2</span> Tail areas, p-values, and statistical significance</a></li>
+  <li><a href="#a-test-and-an-interval-built-from-one-procedure" id="toc-a-test-and-an-interval-built-from-one-procedure"><span class="header-section-number">4.3</span> A test and an interval built from one procedure</a></li>
+  <li><a href="#the-special-practice-test" id="toc-the-special-practice-test"><span class="header-section-number">4.4</span> The Special Practice test</a></li>
   </ul></li>
-  <li><a href="#sec-ch03-t-tests" id="toc-sec-ch03-t-tests">t Tests for One, Paired and Two Independent Samples</a>
+  <li><a href="#sec-ch03-t-tests" id="toc-sec-ch03-t-tests"><span class="header-section-number">5</span> t Tests for One, Paired and Two Independent Samples</a>
   <ul>
-  <li><a href="#one-sample-t-test-and-its-z-counterpart" id="toc-one-sample-t-test-and-its-z-counterpart">One-sample t test and its z counterpart</a></li>
-  <li><a href="#sec-ch03-paired" id="toc-sec-ch03-paired">Paired-samples t test</a></li>
-  <li><a href="#sec-ch03-equal-variance" id="toc-sec-ch03-equal-variance">Equal-variance two-sample t test</a></li>
-  <li><a href="#sec-ch03-welch" id="toc-sec-ch03-welch">Welch’s unequal-variance t test</a></li>
+  <li><a href="#one-sample-t-test-and-its-z-counterpart" id="toc-one-sample-t-test-and-its-z-counterpart"><span class="header-section-number">5.1</span> One-sample t test and its z counterpart</a></li>
+  <li><a href="#sec-ch03-paired" id="toc-sec-ch03-paired"><span class="header-section-number">5.2</span> Paired-samples t test</a></li>
+  <li><a href="#sec-ch03-equal-variance" id="toc-sec-ch03-equal-variance"><span class="header-section-number">5.3</span> Equal-variance two-sample t test</a></li>
+  <li><a href="#sec-ch03-welch" id="toc-sec-ch03-welch"><span class="header-section-number">5.4</span> Welch’s unequal-variance t test</a></li>
   </ul></li>
-  <li><a href="#sec-categorical-comparison" id="toc-sec-categorical-comparison">Association Between Categorical Variables: The Chi-Square Test</a>
+  <li><a href="#sec-categorical-comparison" id="toc-sec-categorical-comparison"><span class="header-section-number">6</span> Association Between Categorical Variables: The Chi-Square Test</a>
   <ul>
-  <li><a href="#counts-proportions-and-expected-counts" id="toc-counts-proportions-and-expected-counts">Counts, proportions and expected counts</a></li>
-  <li><a href="#the-chi-square-statistic-and-its-distribution" id="toc-the-chi-square-statistic-and-its-distribution">The chi-square statistic and its distribution</a></li>
-  <li><a href="#reading-the-result-and-its-conditions" id="toc-reading-the-result-and-its-conditions">Reading the result and its conditions</a></li>
-  <li><a href="#sec-ch03-multiway" id="toc-sec-ch03-multiway">Three or more categorical variables</a></li>
+  <li><a href="#counts-proportions-and-expected-counts" id="toc-counts-proportions-and-expected-counts"><span class="header-section-number">6.1</span> Counts, proportions and expected counts</a></li>
+  <li><a href="#the-chi-square-statistic-and-its-distribution" id="toc-the-chi-square-statistic-and-its-distribution"><span class="header-section-number">6.2</span> The chi-square statistic and its distribution</a></li>
+  <li><a href="#reading-the-result-and-its-conditions" id="toc-reading-the-result-and-its-conditions"><span class="header-section-number">6.3</span> Reading the result and its conditions</a></li>
+  <li><a href="#sec-ch03-multiway" id="toc-sec-ch03-multiway"><span class="header-section-number">6.4</span> Three or more categorical variables</a></li>
   </ul></li>
-  <li><a href="#sec-ch03-interpretation" id="toc-sec-ch03-interpretation">Magnitude, Uncertainty, and Several Results</a>
+  <li><a href="#sec-ch03-interpretation" id="toc-sec-ch03-interpretation"><span class="header-section-number">7</span> Magnitude, Uncertainty, and Several Results</a>
   <ul>
-  <li><a href="#magnitude-and-practical-importance" id="toc-magnitude-and-practical-importance">Magnitude and practical importance</a></li>
-  <li><a href="#errors-power-and-precision-planning" id="toc-errors-power-and-precision-planning">Errors, power, and precision planning</a></li>
-  <li><a href="#sec-ch03-selection" id="toc-sec-ch03-selection">Choices made after seeing the results</a></li>
-  <li><a href="#report-the-result-with-its-conditions-and-scope" id="toc-report-the-result-with-its-conditions-and-scope">Report the result with its conditions and scope</a></li>
+  <li><a href="#magnitude-and-practical-importance" id="toc-magnitude-and-practical-importance"><span class="header-section-number">7.1</span> Magnitude and practical importance</a></li>
+  <li><a href="#errors-power-and-precision-planning" id="toc-errors-power-and-precision-planning"><span class="header-section-number">7.2</span> Errors, power, and precision planning</a></li>
+  <li><a href="#sec-ch03-selection" id="toc-sec-ch03-selection"><span class="header-section-number">7.3</span> Choices made after seeing the results</a></li>
+  <li><a href="#report-the-result-with-its-conditions-and-scope" id="toc-report-the-result-with-its-conditions-and-scope"><span class="header-section-number">7.4</span> Report the result with its conditions and scope</a></li>
   </ul></li>
-  <li><a href="#sec-ch03-bridge" id="toc-sec-ch03-bridge">Reading Bridge</a>
+  <li><a href="#sec-ch03-bridge" id="toc-sec-ch03-bridge"><span class="header-section-number">8</span> Reading Bridge</a>
   <ul>
   <li><a href="#key-terms" id="toc-key-terms">Key terms</a></li>
   <li><a href="#further-reading" id="toc-further-reading">Further reading</a></li>
@@ -393,10 +411,10 @@ window.Quarto = {
 <p>A first-year course wanted to know whether a new practice format helps students remember what they have learned. Its instructors recruited 120 consenting students and randomly assigned 60 to Special Practice and 60 to Usual Practice. Both formats covered the same content over four sessions with equal total study time. Two weeks later, all 120 completed the same assessment, scored from 0 to 40. Special Practice averaged 27.1 points and Usual Practice 24.0, a difference of 3.1 points. This study is invented for the chapter.</p>
 <p>Is 3.1 points a difference we should trust, and is it large enough to matter?</p>
 <p>Section 1 names the target and the repetition behind its uncertainty; Sections 2, 3 and 4 then calculate a standard error, build a confidence interval and carry out a hypothesis test, each meeting its idea first with one mean and then with the practice study. Section 5 gathers the t tests into one family, Section 6 carries the same logic to the association between two categorical variables, and Section 7 returns to whether 3.1 points is large enough to matter.</p>
-<section id="sec-ch03-estimation" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch03-estimation">From a Sample to an Estimate</h2>
-<section id="the-study-and-its-estimated-difference" class="level3">
-<h3 class="anchored" data-anchor-id="the-study-and-its-estimated-difference">The study and its estimated difference</h3>
+<section id="sec-ch03-estimation" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="sec-ch03-estimation"><span class="header-section-number">1</span> From a Sample to an Estimate</h2>
+<section id="the-study-and-its-estimated-difference" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="the-study-and-its-estimated-difference"><span class="header-section-number">1.1</span> The study and its estimated difference</h3>
 <p>The study asks about the <strong>mean effect of assignment to Special rather than Usual Practice on the delayed assessment among these 120 participants</strong>. Each part matters. Assignment is the intervention being compared; attending every session would be a different comparison. A mean effect summarizes the participants and allows individual responses to differ. The two-week assessment measures a specified outcome at a specified time. An effect on durable learning or among students elsewhere would require additional information.</p>
 <p>The course team also chose a practical benchmark before seeing the outcomes. It treated two points as the smallest average difference that would change its recommendation: the marking scheme awards two points for one completed application task, and the new format adds little preparation time. The benchmark is course-specific, and Section 7 returns to it after uncertainty has been calculated.</p>
 <div id="tbl-ch03-observed" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[50,25,25]">
@@ -447,7 +465,7 @@ Table&nbsp;1: Observed summaries for the invented special-practice study.
 <p>The standard deviations describe differences among students’ scores within each group. <a href="#fig-ch03-scores" class="quarto-xref">Figure&nbsp;1</a> draws the study’s own 120 records, so that the 3.1-point shift between the means can be set against the variation among students that makes an uncertainty calculation necessary. It shows why the difference needs more than arithmetic. The two groups overlap heavily: 17 of the 60 Usual Practice students scored at or above the Special Practice median of 27, and scores within each group spread over almost 30 points, with SDs of about six. Against that spread the means differ by 3.1 points. A different assignment of the same students would have placed different students in each group and produced a different difference, so the next sections ask how far such differences would vary. The figure also lets us check the records directly: no single score stands far from the rest, and the three scores beyond the whiskers lie within two points of the whisker ends. Measuring that variation begins by naming the target and the rule used to estimate it.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-scores" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two horizontal boxplots with stacked dots on a score axis from 10 to 40, Special Practice above Usual Practice. Special Practice has quartiles 24, 27 and 31, whiskers from 14 to 40 and one low score of 13 beyond them; Usual Practice has quartiles 20, 24 and 27, whiskers from 11 to 37 and scores of 38 and 39 beyond them. A red bracket marks the 3.1-point gap between the group means, small beside the spread of each group's scores." data-fig-pos="!ht">
+<div id="fig-ch03-scores" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Two horizontal boxplots with stacked dots on a score axis from 10 to 40, Special Practice above Usual Practice. Special Practice has quartiles 24, 27 and 31, whiskers from 14 to 40 and one low score of 13 beyond them; Usual Practice has quartiles 20, 24 and 27, whiskers from 11 to 37 and scores of 38 and 39 beyond them. A red bracket marks the 3.1-point gap between the group means, small beside the spread of each group's scores.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-scores-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-scores-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Two horizontal boxplots with stacked dots on a score axis from 10 to 40, Special Practice above Usual Practice. Special Practice has quartiles 24, 27 and 31, whiskers from 14 to 40 and one low score of 13 beyond them; Usual Practice has quartiles 20, 24 and 27, whiskers from 11 to 37 and scores of 38 and 39 beyond them. A red bracket marks the 3.1-point gap between the group means, small beside the spread of each group's scores." width="691">
@@ -460,8 +478,8 @@ Figure&nbsp;1: Delayed scores of the 120 students by assigned format. Each dot i
 </div>
 </div>
 </section>
-<section id="estimand-estimator-estimation-and-estimate" class="level3">
-<h3 class="anchored" data-anchor-id="estimand-estimator-estimation-and-estimate">Estimand, estimator, estimation, and estimate</h3>
+<section id="estimand-estimator-estimation-and-estimate" class="level3" data-number="1.2">
+<h3 data-number="1.2" class="anchored" data-anchor-id="estimand-estimator-estimation-and-estimate"><span class="header-section-number">1.2</span> Estimand, estimator, estimation, and estimate</h3>
 <p>Chapter 2 distinguished the population and sample, introduced parameter and statistic, and explained sampling distributions and standard error. We now use those ideas to distinguish the quantity sought, the estimation rule, and the estimate obtained.</p>
 <p>An <strong>estimand</strong> is the precisely specified quantity the question seeks. For this study, it is the mean assignment effect just described. To make the target explicit, let <span class="math inline">\(Y_{i1}\)</span> be student <span class="math inline">\(i\)</span>’s delayed score if assigned to Special Practice and <span class="math inline">\(Y_{i0}\)</span> the score if assigned to Usual Practice. These are the student’s two <strong>potential outcomes</strong>. Only the one corresponding to the actual assignment is observed; Chapter 1 called the unobserved alternative the counterfactual outcome. The target is</p>
 <p><span class="math display">\[
@@ -545,15 +563,15 @@ Table&nbsp;2: Inferential objects in the special-practice study.
 </div>
 <p>A parameter is fixed within the specified population or process interpretation, but fixed does not mean universal: changing the participant set, outcome, time, or condition comparison may change the estimand and its parameter.</p>
 </section>
-<section id="name-the-repetition-and-working-model" class="level3">
-<h3 class="anchored" data-anchor-id="name-the-repetition-and-working-model">Name the repetition and working model</h3>
+<section id="name-the-repetition-and-working-model" class="level3" data-number="1.3">
+<h3 data-number="1.3" class="anchored" data-anchor-id="name-the-repetition-and-working-model"><span class="header-section-number">1.3</span> Name the repetition and working model</h3>
 <p>Uncertainty needs a description of what could have varied. In a sampling question, different people might have been selected from a population. In the special-practice study, the primary target concerns these same 120 participants. The relevant repetition assigns exactly 60 of them to each format again. Their potential outcomes remain fixed; the assigned groups and observed outcomes can change.</p>
 <p>Random assignment makes the difference of assigned-group means useful for estimating the participant effect. It does not turn these consenting students into a representative sample of all first-year students. Inference about a wider population would need a stated model or sampling justification and an explicit extension of the target.</p>
 <p>The numerical analysis uses a familiar working model: two independent groups whose scores share one population spread. Under that model the two observed variances estimate the same quantity, so Section 2 combines them into one pooled estimate, and the interval and test use a t reference with <span class="math inline">\(60+60-2=118\)</span> degrees of freedom. The observed SDs, 6.0 and 6.4 points, are similar, and the two formats differ only in the practice activity, so a common spread is a reasonable starting assumption. Section 5 shows what changes when the groups’ spreads or sizes differ.</p>
 <p>The model’s formulas come from independent sampling, but complete assignment of 60 of the 120 students does not make the two assigned-group means independent. The model therefore serves as an approximate calibration for this design rather than an exact randomization distribution. Section 2 explains what the familiar formula estimates here, and <a href="#app-ch03-assignment">Appendix A</a> gives the design-based variance identity and the distinction between an average-effect null and a sharp null.</p>
 </section>
-<section id="expectation-bias-and-precision" class="level3">
-<h3 class="anchored" data-anchor-id="expectation-bias-and-precision">Expectation, bias, and precision</h3>
+<section id="expectation-bias-and-precision" class="level3" data-number="1.4">
+<h3 data-number="1.4" class="anchored" data-anchor-id="expectation-bias-and-precision"><span class="header-section-number">1.4</span> Expectation, bias, and precision</h3>
 <p>Imagine applying the estimator over all repetitions allowed by the design or model. Its expectation, in Chapter 2’s sense, is the probability-weighted average of the values it would produce across those repetitions. If an estimator averages 3.4 points when the target is 3.0, its bias is <span class="math inline">\(3.4-3.0=0.4\)</span> points. This describes the rule’s systematic displacement, not the error of one particular result.</p>
 <p>Under complete random assignment and the stated potential-outcome conditions, each assigned-group mean is centered on the corresponding participant mean potential outcome. Their difference is therefore unbiased for the participant mean assignment effect:</p>
 <p><span class="math display">\[
@@ -569,10 +587,10 @@ SE(\bar Y_1-\bar Y_0)=SD(\bar Y_1-\bar Y_0\text{ across possible assignments}).
 <p>Accuracy combines both qualities. The mean squared error, the average squared distance of an estimator from its estimand over the repetitions, adds the variance and the squared bias, <span class="math inline">\(\operatorname{MSE}(\widehat\theta)=\operatorname{Var}(\widehat\theta)+\operatorname{Bias}(\widehat\theta)^2\)</span>. An unbiased estimator with SD 2 has MSE <span class="math inline">\(2^2=4.00\)</span>, while one with SD 1 and bias 1.5 has MSE <span class="math inline">\(1+1.5^2=3.25\)</span>: under this criterion the biased but more precise rule lands closer on average, a verdict that depends on the criterion chosen.</p>
 </section>
 </section>
-<section id="sec-ch03-se" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch03-se">Standard Errors</h2>
-<section id="from-the-visible-sampling-pattern-to-the-se-of-a-mean" class="level3">
-<h3 class="anchored" data-anchor-id="from-the-visible-sampling-pattern-to-the-se-of-a-mean">From the visible sampling pattern to the SE of a mean</h3>
+<section id="sec-ch03-se" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="sec-ch03-se"><span class="header-section-number">2</span> Standard Errors</h2>
+<section id="from-the-visible-sampling-pattern-to-the-se-of-a-mean" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="from-the-visible-sampling-pattern-to-the-se-of-a-mean"><span class="header-section-number">2.1</span> From the visible sampling pattern to the SE of a mean</h3>
 <p>Chapter 2, Sections 4.2–4.4, drew the pattern this section explains. Its waiting-time model had mean and SD both equal to 10 minutes, and its sampling-means figure set the individual waits beside 5,000 sample means at each of three sample sizes, 5, 30 and 100. The individual waits kept their 10-minute spread at every size, while the sample means varied less when each sample contained more observations. Increasing the number of simulated repetitions made their distribution easier to see; increasing the size of each sample changed its spread.</p>
 <p>We can now explain that spread algebraically. Suppose <span class="math inline">\(Y_1,\ldots,Y_n\)</span> are independent observations from the same distribution, with finite variance <span class="math inline">\(\sigma^2\)</span>. The sum has variance <span class="math inline">\(n\sigma^2\)</span>, because independent variances add. The mean divides that sum by <span class="math inline">\(n\)</span>; multiplying a variable by <span class="math inline">\(1/n\)</span> multiplies its variance by <span class="math inline">\(1/n^2\)</span>. Thus</p>
 <p><span class="math display">\[
@@ -584,8 +602,8 @@ SE(\bar Y_1-\bar Y_0)=SD(\bar Y_1-\bar Y_0\text{ across possible assignments}).
 <p>Applied to the waiting-time model, <span class="math inline">\(\sigma/\sqrt n\)</span> gives the model SEs of Chapter 2’s sampling table, which the simulated sample means approximate, and its square root explains why halving an SE takes four times as many independent observations: at <span class="math inline">\(n=120\)</span> the model SE is 0.9129 minutes, half its value at <span class="math inline">\(n=30\)</span>.</p>
 <p>The estimated SE uses the sample SD <span class="math inline">\(s\)</span>, whose squared deviations from the sample mean are divided by <span class="math inline">\(n-1\)</span>. Chapter 2 noted that the sample mean is the value that makes the sum of squared deviations smallest; the deviations from it sum to zero, so once <span class="math inline">\(n-1\)</span> of them are known the last is fixed. <a href="#app-ch03-variance">Appendix A</a> derives both facts and shows why the divisor <span class="math inline">\(n-1\)</span> makes <span class="math inline">\(s^2\)</span> unbiased for <span class="math inline">\(\sigma^2\)</span>.</p>
 </section>
-<section id="sec-ch03-pooled" class="level3">
-<h3 class="anchored" data-anchor-id="sec-ch03-pooled">Uncertainty for a difference in means</h3>
+<section id="sec-ch03-pooled" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="sec-ch03-pooled"><span class="header-section-number">2.2</span> Uncertainty for a difference in means</h3>
 <p>For two independent samples, uncertainty comes from both means. Their variances add when one mean is subtracted from the other:</p>
 <p><span class="math display">\[
 \operatorname{Var}(\bar Y_1-\bar Y_0)
@@ -616,8 +634,8 @@ s_p^2&amp;=\frac{59(6.0^2)+59(6.4^2)}{118}=38.48,
 <p>With 60 students in each group the pooled variance is simply the average of the two variances, in squared points, and the pooled SD lies between the two group SDs. The pooled SE is then algebraically the same as the square root of the two estimated mean variances added, <span class="math inline">\(\sqrt{s_1^2/n_1+s_0^2/n_0}\)</span>, so both routes give 1.1325 points. With unequal group sizes the two forms generally differ, and Section 5.4 returns to that case. Equal group sizes make the two SEs coincide; they do not by themselves establish equal population variances.</p>
 <p>For the fixed 120 participants, the SE describes how the estimate would vary across the possible assignments of 60 students to each format. Re-assigning these records under the null of no effect, as Section 4.4 describes and the R support page runs, gives differences whose spread, 1.1671 points, is close to this 1.1325. The exact assignment variance subtracts a term for the variability of individual effects, which no record reveals, so the familiar estimated variance, and with equal group sizes the pooled squared SE, estimates an upper bound on that variance on average. <a href="#app-ch03-assignment">Appendix A</a> gives the identity <span class="citation" data-cites="bai2024">(<a href="#ref-bai2024" role="doc-biblioref">Bai et al., 2024</a>)</span>. The working t reference also needs adequate information in each group and no dominating observations; random assignment alone does not make it exact.</p>
 </section>
-<section id="pairing-clustering-and-sampling-without-replacement" class="level3">
-<h3 class="anchored" data-anchor-id="pairing-clustering-and-sampling-without-replacement">Pairing, clustering, and sampling without replacement</h3>
+<section id="pairing-clustering-and-sampling-without-replacement" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="pairing-clustering-and-sampling-without-replacement"><span class="header-section-number">2.3</span> Pairing, clustering, and sampling without replacement</h3>
 <p>The independence calculation fails in several common designs, and each failure is a covariance story. For any two quantities with finite variances,</p>
 <p><span class="math display">\[
 \operatorname{Var}(U-V)=\operatorname{Var}(U)+\operatorname{Var}(V)
@@ -647,7 +665,7 @@ SE(\bar Y)=\frac{\sigma}{\sqrt n}\sqrt{\frac{N-n}{N-1}}.
 <p>An invented school-blocked extension of Chapter 1’s feedback study shows pairing and clustering together. Each of twelve participating schools contributed two classes of 20 students, and within every school one class was randomly assigned to explanatory feedback and the other to usual feedback; all 480 students took the same delayed 0–40 assessment. The class is the unit of assignment, and each school supplies one explanatory-minus-usual difference of its two class means. <a href="#fig-ch03-school-pairs" class="quarto-xref">Figure&nbsp;2</a> shows the twelve differences, <span class="math inline">\(-2\)</span>, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 and 7 points, with mean 2.5 and SD 2.3932. Their uncertainty comes from these twelve independent within-school comparisons: <span class="math inline">\(\widehat{SE}(\bar d)=2.3932/\sqrt{12}=0.6908\)</span> points. Dividing the same SD by <span class="math inline">\(\sqrt{480}\)</span>, as if the 480 students rather than the twelve school comparisons were the independent units, would give 0.1092 points, an SE <span class="math inline">\(\sqrt{40}=6.3246\)</span> times too small. That calculation mixes levels: the SD describes class-mean differences, whereas 480 counts students, who were assigned in whole classes. Section 5.2 completes the paired analysis of the twelve differences.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-school-pairs" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A dot plot of twelve differences from minus 2 to 7 points, stacked where values repeat, with a vertical line at 2.5 and a dashed line at zero. Below the dots a blue bar from about 1.8 to 3.2 marks one SE either side of the mean from the twelve school comparisons, and a much shorter red bar from about 2.4 to 2.6 marks the SE that wrongly treating the 480 students as the independent units would give." data-fig-pos="!ht">
+<div id="fig-ch03-school-pairs" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="A dot plot of twelve differences from minus 2 to 7 points, stacked where values repeat, with a vertical line at 2.5 and a dashed line at zero. Below the dots a blue bar from about 1.8 to 3.2 marks one SE either side of the mean from the twelve school comparisons, and a much shorter red bar from about 2.4 to 2.6 marks the SE that wrongly treating the 480 students as the independent units would give.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-school-pairs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-school-pairs-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="A dot plot of twelve differences from minus 2 to 7 points, stacked where values repeat, with a vertical line at 2.5 and a dashed line at zero. Below the dots a blue bar from about 1.8 to 3.2 marks one SE either side of the mean from the twelve school comparisons, and a much shorter red bar from about 2.4 to 2.6 marks the SE that wrongly treating the 480 students as the independent units would give." width="691">
@@ -661,8 +679,8 @@ Figure&nbsp;2: Twelve school differences in class means under within-school assi
 </div>
 <p>This is a <strong>blocked assignment</strong>: each school forms a block, and the two conditions are allocated within every block, so each comparison is made inside a school and school-level variation drops out of it. <strong>Stratified sampling</strong> instead selects units within population strata; it decides who enters a sample, whereas blocking allocates conditions after entry, and grouping records by school does not make either mechanism imply the other.</p>
 </section>
-<section id="concentration-shape-and-the-conditions-behind-them" class="level3">
-<h3 class="anchored" data-anchor-id="concentration-shape-and-the-conditions-behind-them">Concentration, shape, and the conditions behind them</h3>
+<section id="concentration-shape-and-the-conditions-behind-them" class="level3" data-number="2.4">
+<h3 data-number="2.4" class="anchored" data-anchor-id="concentration-shape-and-the-conditions-behind-them"><span class="header-section-number">2.4</span> Concentration, shape, and the conditions behind them</h3>
 <p><span id="app-ch03-limits"></span></p>
 <p>Chapter 2’s sampling-means figure shows two different things happening as the sample size grows. The <strong>law of large numbers</strong> describes concentration: for independent, identically distributed observations with a finite mean, the chance that <span class="math inline">\(\bar Y_n\)</span> lies farther than any fixed distance from <span class="math inline">\(\mu\)</span> shrinks toward zero. The <strong>central limit theorem</strong> describes shape: with finite variance <span class="math inline">\(\sigma^2\)</span>, the standardized mean approaches a standard Normal distribution,</p>
 <p><span class="math display">\[
@@ -672,10 +690,10 @@ Figure&nbsp;2: Twelve school differences in class means under within-school assi
 <p>The individual waiting times in the figure’s first panel stay skewed at every sample size; only the means concentrate and become nearly Normal. Both results concern increasing sample size, not repeatedly simulating the same small sample, and both need conditions: strong dependence, extreme tails, or an observation that dominates the mean can make a Normal approximation poor, and no universal sample-size cutoff settles the issue for every distribution and design. The SE formula answers how wide a sampling distribution is; its approximate shape then helps choose an interval or test.</p>
 </section>
 </section>
-<section id="sec-ch03-intervals" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch03-intervals">Confidence Intervals and Confidence Level</h2>
-<section id="estimate-se-critical-value-and-interval" class="level3">
-<h3 class="anchored" data-anchor-id="estimate-se-critical-value-and-interval">Estimate, SE, critical value, and interval</h3>
+<section id="sec-ch03-intervals" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="sec-ch03-intervals"><span class="header-section-number">3</span> Confidence Intervals and Confidence Level</h2>
+<section id="estimate-se-critical-value-and-interval" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="estimate-se-critical-value-and-interval"><span class="header-section-number">3.1</span> Estimate, SE, critical value, and interval</h3>
 <p>A confidence interval combines an estimate with a multiple of its SE. For the symmetric procedures used here,</p>
 <p><span class="math display">\[
 \text{estimate}\pm\text{critical value}\times\text{standard error}.
@@ -731,7 +749,7 @@ Table&nbsp;3: Reference choice and critical values.
 <p>The t curves in <a href="#fig-ch03-z-t" class="quarto-xref">Figure&nbsp;3</a> spread more probability into their tails than the standard Normal, most visibly with few degrees of freedom, which is why their critical values are larger.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-z-t" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Overlaid standard Normal and t curves with 9 and 99 degrees of freedom. Vertical lines mark minus and plus 2; the t curve with 9 degrees of freedom has the largest probability beyond them." data-fig-pos="!ht">
+<div id="fig-ch03-z-t" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Overlaid standard Normal and t curves with 9 and 99 degrees of freedom. Vertical lines mark minus and plus 2; the t curve with 9 degrees of freedom has the largest probability beyond them.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-z-t-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-z-t-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Overlaid standard Normal and t curves with 9 and 99 degrees of freedom. Vertical lines mark minus and plus 2; the t curve with 9 degrees of freedom has the largest probability beyond them." width="652">
@@ -745,14 +763,14 @@ Figure&nbsp;3: Normal and t references at the same location and scale of the tes
 </div>
 <p>The procedure and its conditions determine the reference. Choosing the smaller critical value merely to narrow an interval would change the procedure without justification.</p>
 </section>
-<section id="confidence-level-and-coverage" class="level3">
-<h3 class="anchored" data-anchor-id="confidence-level-and-coverage">Confidence level and coverage</h3>
+<section id="confidence-level-and-coverage" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="confidence-level-and-coverage"><span class="header-section-number">3.2</span> Confidence level and coverage</h3>
 <p>The <strong>confidence level</strong> names the procedure’s target coverage: a 95% procedure aims to cover the fixed estimand in 95% of its repeated applications under its conditions. The level enters the calculation through the critical value. For the district sample, a 90% interval uses the t quantile that leaves .05 in each tail, 1.711 in a t table, instead of 2.064.</p>
 <p>Predict the change before calculating. The estimate and its SE stay the same and only the multiplier becomes smaller, so the 90% interval must be narrower, as <a href="#tbl-ch03-confidence-levels" class="quarto-xref">Table&nbsp;4</a> in Section 3.4 confirms. The 95% interval contains the published reference value 50, whereas the 90% interval, [50.289, 53.711], excludes it; Section 4.3 uses this pair to connect intervals with tests.</p>
 <p>What does the target coverage describe? <a href="#fig-interval-coverage" class="quarto-xref">Figure&nbsp;4</a> simulates 40 district samples under a stipulated population mean of 52 points and a known SE of 1, and gives each estimate an interval of <span class="math inline">\(\pm1.9600\)</span> SEs at 95% and <span class="math inline">\(\pm1.6449\)</span> SEs at 90%.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-interval-coverage" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two panels of 40 horizontal intervals around a vertical line at 52 points, with the same estimates in both panels. In the 95 percent panel, studies 11 and 22 miss the line and are drawn in red; in the shorter 90 percent intervals, studies 2, 11, 14 and 22 miss." data-fig-pos="!ht">
+<div id="fig-interval-coverage" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Two panels of 40 horizontal intervals around a vertical line at 52 points, with the same estimates in both panels. In the 95 percent panel, studies 11 and 22 miss the line and are drawn in red; in the shorter 90 percent intervals, studies 2, 11, 14 and 22 miss.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-interval-coverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-interval-coverage-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Two panels of 40 horizontal intervals around a vertical line at 52 points, with the same estimates in both panels. In the 95 percent panel, studies 11 and 22 miss the line and are drawn in red; in the shorter 90 percent intervals, studies 2, 11, 14 and 22 miss." width="691">
@@ -767,12 +785,12 @@ Figure&nbsp;4: The same 40 simulated district samples under two confidence level
 <p>Across repetitions the samples, estimates and endpoints vary while the target stays fixed. A miss involves no calculation error: an estimate that happens to fall far from the population mean carries its interval with it, so even a valid 95% procedure misses occasionally. The two panels of <a href="#fig-interval-coverage" class="quarto-xref">Figure&nbsp;4</a> use the same 40 estimates, and only the multiplier changes. Studies 2 and 14, whose estimates fell between 1.6449 and 1.9600 SEs from 52, are covered at 95% but missed at 90%: a lower level buys a narrower interval at the price of more misses. A batch of 40 need not show exactly 38 or 36 successes; the target coverage describes the procedure over many repetitions. Because the display uses a simplified Normal model with known SE, its coverage is a property of the illustration, and fixing the mean at 52 is a display choice rather than a claim about the unknown district mean.</p>
 <p>Once an interval has been calculated, the coverage statement describes the success rate of the <em>interval-producing procedure</em>; it does not assign a 95% probability to the fixed estimand, and it does not say that 95% of the district’s students score between 49.936 and 54.064. Read the endpoints in points as values compatible with the observations under the procedure: the 95% interval allows district means slightly below the reference value 50 as well as means near 54 points, with no natural cliff at its rounded endpoints.</p>
 </section>
-<section id="what-a-narrower-interval-can-and-cannot-resolve" class="level3">
-<h3 class="anchored" data-anchor-id="what-a-narrower-interval-can-and-cannot-resolve">What a narrower interval can and cannot resolve</h3>
+<section id="what-a-narrower-interval-can-and-cannot-resolve" class="level3" data-number="3.3">
+<h3 data-number="3.3" class="anchored" data-anchor-id="what-a-narrower-interval-can-and-cannot-resolve"><span class="header-section-number">3.3</span> What a narrower interval can and cannot resolve</h3>
 <p>Holding the model and data fixed, a higher confidence level needs a wider interval. More outcome variability generally widens it, while more relevant information narrows it, and changes in the design or variance estimator can also change its width. The 90% interval of Section 3.2 is narrower because it asks for less coverage, not because the sample holds more information: changing the level adds no observations and changes neither the estimate nor its SE. An interval also quantifies only the uncertainty its procedure represents. A narrow interval can coexist with systematic selection, poor measurement, unmodeled dependence, unavailable outcomes, or an unsupported generalization. Measuring the wrong outcome very consistently can yield a small SE for the wrong target, and adding many pupils from a few jointly assigned classes does not reproduce the information from the same number of individually assigned pupils. Precision helps only when the procedure remains aligned with the question and design.</p>
 </section>
-<section id="the-special-practice-interval" class="level3">
-<h3 class="anchored" data-anchor-id="the-special-practice-interval">The Special Practice interval</h3>
+<section id="the-special-practice-interval" class="level3" data-number="3.4">
+<h3 data-number="3.4" class="anchored" data-anchor-id="the-special-practice-interval"><span class="header-section-number">3.4</span> The Special Practice interval</h3>
 <p>The same construction applies to the continuing study. Its estimate is 3.1 points, Section 2.2 gave the pooled SE 1.1325 points, and the equal-variance t reference has 118 df, whose 95% critical value is 1.9803. Under the equal-variance working model, whose calibration is approximate for the assignment design (Section 1.3), the interval is</p>
 <p><span class="math display">\[
 (\bar y_1-\bar y_0)\pm t_{.975,\,118}\,\widehat{SE}(\bar y_1-\bar y_0)
@@ -841,10 +859,10 @@ Table&nbsp;4: Changing only the confidence level: the estimate and SE stay fixed
 <p>The district critical values are the supplied t-table values; the Special Practice values are full-precision quantiles of t with 118 df. In both examples the smaller critical value narrows the 90% interval without adding observations or reducing the SE; the narrower interval has a lower coverage target. Both Special Practice intervals lie above zero and span the two-point benchmark: they can support a positive mean assignment effect under the procedure while leaving its practical importance to Section 7.</p>
 </section>
 </section>
-<section id="sec-ch03-tests" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch03-tests">Hypothesis Tests, p-Values and Significance</h2>
-<section id="hypotheses-test-statistics-and-reference-distributions" class="level3">
-<h3 class="anchored" data-anchor-id="hypotheses-test-statistics-and-reference-distributions">Hypotheses, test statistics, and reference distributions</h3>
+<section id="sec-ch03-tests" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="sec-ch03-tests"><span class="header-section-number">4</span> Hypothesis Tests, p-Values and Significance</h2>
+<section id="hypotheses-test-statistics-and-reference-distributions" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="hypotheses-test-statistics-and-reference-distributions"><span class="header-section-number">4.1</span> Hypotheses, test statistics, and reference distributions</h3>
 <p>A statistical hypothesis makes a proposition about a target. Return to the district sample. A natural question asks whether the district’s mean differs from the published reference value. A <strong>null hypothesis</strong> states the reference proposition, <span class="math inline">\(H_0:\mu=50\)</span>; the two-sided <strong>alternative hypothesis</strong> <span class="math inline">\(H_A:\mu\ne50\)</span> allows a difference in either direction. A <strong>test statistic</strong> measures the estimate’s departure from the null value in SE units:</p>
 <p><span class="math display">\[
 t=\frac{\bar x-\mu_0}{s/\sqrt n}=\frac{52-50}{5/\sqrt{25}}=\frac{2}{1}=2,
@@ -859,8 +877,8 @@ t=\frac{\bar x-\mu_0}{s/\sqrt n}=\frac{52-50}{5/\sqrt{25}}=\frac{2}{1}=2,
 \]</span></p>
 <p>The numerator measures departure in outcome units. The denominator expresses how large that departure is relative to the procedure’s uncertainty. The reference distribution then shows which values of the statistic would be common, and which unusual, if the null and the procedure’s conditions held. Equivalently, subtracting 50 from every score creates a centered variable whose null mean is zero; the question stays the same. A <strong>test</strong> is the procedure for assessing the null proposition, while a test result is the numerical output obtained from the data.</p>
 </section>
-<section id="tail-areas-p-values-and-statistical-significance" class="level3">
-<h3 class="anchored" data-anchor-id="tail-areas-p-values-and-statistical-significance">Tail areas, p-values, and statistical significance</h3>
+<section id="tail-areas-p-values-and-statistical-significance" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="tail-areas-p-values-and-statistical-significance"><span class="header-section-number">4.2</span> Tail areas, p-values, and statistical significance</h3>
 <p>The p-value comes from a tail area of the reference distribution: the area beyond the observed statistic, in the direction or directions the alternative names. The district alternative counts departures in both directions, so the two tails beyond <span class="math inline">\(\pm2\)</span> are added:</p>
 <p><span class="math display">\[
 p=P(T_{24}\le-2)+P(T_{24}\ge2)=2P(T_{24}\ge2)=.0569,
@@ -872,8 +890,8 @@ P(T_{24}\ge2)=.0285.
 <p>The label <em>statistically significant</em> records a comparison with the threshold. The p-value calculation starts by assuming the null for its reference; it does not calculate the probability that the null itself is true <span class="citation" data-cites="wasserstein2016">(<a href="#ref-wasserstein2016" role="doc-biblioref">Wasserstein &amp; Lazar, 2016</a>)</span>. Other values, including means near 54, remain compatible with the district data. The size of a difference, its importance, and the probability that a claim is true are different questions.</p>
 <p>The district test is two-sided because either direction counts. A one-sided test needs an alternative whose direction was chosen before the result was inspected. Had the study specified <span class="math inline">\(H_A:\mu&gt;50\)</span> in advance, its p-value would be the single upper tail, .0285. Choosing that tail after seeing a positive estimate, so that .0285 falls below .05, changes the testing procedure and its error calibration. A large departure in the opposite direction does not support a one-sided alternative either.</p>
 </section>
-<section id="a-test-and-an-interval-built-from-one-procedure" class="level3">
-<h3 class="anchored" data-anchor-id="a-test-and-an-interval-built-from-one-procedure">A test and an interval built from one procedure</h3>
+<section id="a-test-and-an-interval-built-from-one-procedure" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="a-test-and-an-interval-built-from-one-procedure"><span class="header-section-number">4.3</span> A test and an interval built from one procedure</h3>
 <p>A two-sided test at level <span class="math inline">\(\alpha\)</span> and a <span class="math inline">\(100(1-\alpha)\%\)</span> interval built from the same procedure agree about any null value. The district sample shows the agreement at two levels. With the null value 50, the statistic is the 2 of Section 4.1. Against the supplied two-sided 95% critical value 2.064 the statistic falls short, and the interval [49.936, 54.064] contains 50: the level-.05 test does not reject. Against the 90% critical value 1.711 the statistic exceeds the cutoff, and the interval [50.289, 53.711] excludes 50: a level-.1 test chosen in advance would reject. In both cases the interval contains exactly the null values the matching two-sided test would not reject.</p>
 <p>Algebra explains the agreement. A null value <span class="math inline">\(\theta_0\)</span> lies outside the interval <span class="math inline">\(\widehat\theta\pm t^*\widehat{SE}\)</span> exactly when its distance from the estimate exceeds the margin, <span class="math inline">\(|\widehat\theta-\theta_0|&gt;
 t^*\widehat{SE}\)</span>. Dividing both sides by the SE gives the test’s comparison of its statistic with the critical value:</p>
@@ -884,8 +902,8 @@ t^*\widehat{SE}\)</span>. Dividing both sides by the SE gives the test’s compa
 \]</span></p>
 <p>The interval is therefore the set of null values the test would not reject. The agreement requires the same estimator, SE, reference distribution, sidedness, and comparison, and two calculations aligned in this way can still share an inadequate model. Nor does the correspondence at each level license choosing the level after seeing where 50 falls: the 90% rejection counts only if that level was chosen before the data were examined.</p>
 </section>
-<section id="the-special-practice-test" class="level3">
-<h3 class="anchored" data-anchor-id="the-special-practice-test">The Special Practice test</h3>
+<section id="the-special-practice-test" class="level3" data-number="4.4">
+<h3 data-number="4.4" class="anchored" data-anchor-id="the-special-practice-test"><span class="header-section-number">4.4</span> The Special Practice test</h3>
 <p>Return to the continuing study. For two populations, the null <span class="math inline">\(H_0:\Delta\mu=0\)</span> concerns <span class="math inline">\(\Delta\mu=\mu_1-\mu_0\)</span>, the difference between their means; the subscripts 1 and 0 identify the two groups, here Special and Usual, in that order, so <span class="math inline">\(\mu_0\)</span> now names a group mean rather than the one-mean null value of Section 4.1. For Special Practice, <span class="math inline">\(\Delta\mu\)</span> remains the fixed participants’ mean assignment effect defined in Section 1.2, and its null preserves that target:</p>
 <p><span class="math display">\[
 H_0:\Delta\mu=0\qquad\text{versus}\qquad H_A:\Delta\mu\ne0.
@@ -899,7 +917,7 @@ p=2P(T_{118}\ge|t_{\mathrm{obs}}|)\approx.0072.
 <p>The estimate is about 2.7372 estimated SEs above zero. Its upper-tail probability is .0036, and the two-sided test adds the equally extreme negative tail, giving .0072. The null and the procedure’s conditions define the reference; the observed statistic selects the tail area. At <span class="math inline">\(\alpha=.05\)</span> the result is statistically significant, and the 95% interval of Section 3.4, [0.8572, 5.3428], excludes zero, as Section 4.3 predicts.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-test-interval" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Three panels. The first shows a bell-shaped t density with 118 degrees of freedom on a test-statistic axis from about minus 5 to 5; dashed grey lines at minus and plus 1.9803, labelled at the top, mark the .05 critical values, the regions beyond them are shaded light red, and red marks labelled minus and plus 2.7372 stand farther out, where the tails are too thin to see. The second enlarges the upper tail from 1.6 to 4.6 on a density axis up to 0.12: the light region beyond the critical value is labelled critical 1.9803, .025 beyond, and the dark red region beyond the observed statistic is labelled observed 2.7372, .0036 beyond. The third shows the estimate 3.1 with a 95 percent interval from 0.8572 to 5.3428 and a 90 percent interval from 1.2224 to 4.9776, beside a dashed line at zero, labelled no difference, and a dotted line at the two-point benchmark; both intervals exclude zero and cross the benchmark." data-fig-pos="!ht">
+<div id="fig-test-interval" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Three panels. The first shows a bell-shaped t density with 118 degrees of freedom on a test-statistic axis from about minus 5 to 5; dashed grey lines at minus and plus 1.9803, labelled at the top, mark the .05 critical values, the regions beyond them are shaded light red, and red marks labelled minus and plus 2.7372 stand farther out, where the tails are too thin to see. The second enlarges the upper tail from 1.6 to 4.6 on a density axis up to 0.12: the light region beyond the critical value is labelled critical 1.9803, .025 beyond, and the dark red region beyond the observed statistic is labelled observed 2.7372, .0036 beyond. The third shows the estimate 3.1 with a 95 percent interval from 0.8572 to 5.3428 and a 90 percent interval from 1.2224 to 4.9776, beside a dashed line at zero, labelled no difference, and a dotted line at the two-point benchmark; both intervals exclude zero and cross the benchmark.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-test-interval-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-test-interval-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Three panels. The first shows a bell-shaped t density with 118 degrees of freedom on a test-statistic axis from about minus 5 to 5; dashed grey lines at minus and plus 1.9803, labelled at the top, mark the .05 critical values, the regions beyond them are shaded light red, and red marks labelled minus and plus 2.7372 stand farther out, where the tails are too thin to see. The second enlarges the upper tail from 1.6 to 4.6 on a density axis up to 0.12: the light region beyond the critical value is labelled critical 1.9803, .025 beyond, and the dark red region beyond the observed statistic is labelled observed 2.7372, .0036 beyond. The third shows the estimate 3.1 with a 95 percent interval from 0.8572 to 5.3428 and a 90 percent interval from 1.2224 to 4.9776, beside a dashed line at zero, labelled no difference, and a dotted line at the two-point benchmark; both intervals exclude zero and cross the benchmark." width="691">
@@ -1037,8 +1055,8 @@ Table&nbsp;6: Six mistranslations of the displayed <span class="math inline">\(p
 </div>
 </section>
 </section>
-<section id="sec-ch03-t-tests" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch03-t-tests">t Tests for One, Paired and Two Independent Samples</h2>
+<section id="sec-ch03-t-tests" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="sec-ch03-t-tests"><span class="header-section-number">5</span> t Tests for One, Paired and Two Independent Samples</h2>
 <p>Sections 3 and 4 used two members of a family of named t tests, one for a single mean and one for the difference between two group means. The members differ in which observations carry the information, how the SE is calculated, and which df the reference uses; their shared name does not make paired and independent data interchangeable. The table lists them in the order this section teaches them.</p>
 <div id="tbl-ch03-t-procedures" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[24,40,36]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1086,8 +1104,8 @@ Table&nbsp;7: Named t tests and the observations that carry information.
 </figure>
 </div>
 <p>Two of these procedures, the one-sample t test (Section 5.1) and the equal-variance two-sample t test (Section 5.3), are followed after their worked result by a box titled <em>Justifying the analysis</em>, and Section 6 gives one to the chi-square test of association. Chapter 1, Section 6.1, used the word <em>justification</em> for the reasons and conditions invoked to support a comparison, analytical move or interpretation, and its Section 3.4 introduced the assumptions such reasons invoke. The box makes that justification concrete for one analysis in four labelled lines. <strong>Target</strong> states what the number estimates, in its units and for which units. <strong>Conditions</strong> sorts what the analysis relies on into three kinds: conditions <em>secured by design</em>, such as random assignment, random sampling, pairing and independent units; <em>model assumptions</em> the procedure adds, such as a common spread or the shape of a sampling distribution; and <em>choices and defaults</em> the analyst sets, such as the sidedness, the confidence level and the variance model. <strong>Check</strong> gives the evidence the data offer about each model assumption and the result that would change the decision, or says plainly that the data cannot check it. <strong>Bound</strong> states what the result supports and what it does not. The paired and Welch t tests are variants of the procedures with boxes, so each states in a sentence or two what changes, and a later use of any procedure refers to its box and adds only what changes. <a href="#app-ch03-procedure-guide">Appendix B</a> collects the five procedures in one table with their conditions and the usual response when a condition fails.</p>
-<section id="one-sample-t-test-and-its-z-counterpart" class="level3">
-<h3 class="anchored" data-anchor-id="one-sample-t-test-and-its-z-counterpart">One-sample t test and its z counterpart</h3>
+<section id="one-sample-t-test-and-its-z-counterpart" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="one-sample-t-test-and-its-z-counterpart"><span class="header-section-number">5.1</span> One-sample t test and its z counterpart</h3>
 <p>The district calculation of Sections 3 and 4 is a <strong>one-sample t test</strong> with its matching interval: SE 1 point, a t reference with 24 df, the statistic 2, the two-sided p-value .0569 and the 95% interval [49.936, 54.064]. A close relative uses a known SD instead of an estimated one.</p>
 <p>Chapter 2 used a <strong>z score</strong>, <span class="math inline">\(z_i=(x_i-\mu)/\sigma\)</span>, to locate one observation in population SD units. Sample standardization, <span class="math inline">\((x_i-\bar x)/s\)</span>, describes an observation relative to its sample. Neither operation makes the original distribution Normal. For a mean, the quantity being standardized is instead its estimator, so the denominator is an SE:</p>
 <p><span class="math display">\[
@@ -1121,8 +1139,8 @@ t=\frac{\bar x-\mu_0}{s/\sqrt n},\qquad df=n-1.
 </div>
 </div>
 </section>
-<section id="sec-ch03-paired" class="level3">
-<h3 class="anchored" data-anchor-id="sec-ch03-paired">Paired-samples t test</h3>
+<section id="sec-ch03-paired" class="level3" data-number="5.2">
+<h3 data-number="5.2" class="anchored" data-anchor-id="sec-ch03-paired"><span class="header-section-number">5.2</span> Paired-samples t test</h3>
 <p>In a paired design each observation in one set is matched with one in the other, most often because the same person is measured twice. The pair, not the single score, is then the unit that carries the information. Eight invented students, separate from the Special Practice records, completed the same assessment before and after a short practice session (<a href="#tbl-ch03-student-pairs" class="quarto-xref">Table&nbsp;8</a>). Define each student’s difference as <span class="math inline">\(d_i=\mathrm{after}_i-\mathrm{before}_i\)</span>, keeping the person and the subtraction direction before any summary is calculated.</p>
 <div id="tbl-ch03-student-pairs" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[25,25,25,25]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1207,7 +1225,7 @@ Table&nbsp;8: Invented paired student scores; these are not Special Practice rec
 -2\operatorname{Cov}(Y_{\mathrm{after}},Y_{\mathrm{before}})\)</span>: when a student’s two scores rise and fall together, the covariance term removes the variation they share.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-paired" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Three panels. In the first, eight before scores from 48 to 62 and eight after scores from 49 to 66 overlap heavily, with means 55 and 57 marked. In the second, lines join each student's two scores and run nearly parallel, most rising slightly. In the third, the eight differences from minus 1 to 5 sit above a short blue interval from 0.3280 to 3.6720 and a long red interval from minus 3.8877 to 7.8877 that crosses zero." data-fig-pos="!ht">
+<div id="fig-ch03-paired" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Three panels. In the first, eight before scores from 48 to 62 and eight after scores from 49 to 66 overlap heavily, with means 55 and 57 marked. In the second, lines join each student's two scores and run nearly parallel, most rising slightly. In the third, the eight differences from minus 1 to 5 sit above a short blue interval from 0.3280 to 3.6720 and a long red interval from minus 3.8877 to 7.8877 that crosses zero.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-paired-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-paired-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Three panels. In the first, eight before scores from 48 to 62 and eight after scores from 49 to 66 overlap heavily, with means 55 and 57 marked. In the second, lines join each student's two scores and run nearly parallel, most rising slightly. In the third, the eight differences from minus 1 to 5 sit above a short blue interval from 0.3280 to 3.6720 and a long red interval from minus 3.8877 to 7.8877 that crosses zero." width="691">
@@ -1222,9 +1240,9 @@ Figure&nbsp;6: The eight invented students’ scores three ways. (a) Before and 
 <p><a href="#fig-ch03-paired" class="quarto-xref">Figure&nbsp;6</a> shows what the covariance term does. Panel (a) is what an analysis of two independent groups sees: two overlapping sets of eight scores whose spread, SDs of about 5 and 6 points, swamps a 2-point shift. Panel (b) restores the pairing: students who scored high before also scored high after, so the lines run nearly parallel and the scores correlate at .9599. The differences in panel (c) keep the change and drop the shared between-student variation. Their interval is short and excludes zero, whereas analysing the same scores as two independent groups gives an SE of 2.7451 rather than 0.7071 and the interval <span class="math inline">\([-3.8877,\ 7.8877]\)</span>, which spans zero. The data did not change; the relevant variation did. Because the pairing comes from how the scores were obtained, only the paired analysis describes their uncertainty. Chapter 4’s term <em>pairwise comparisons</em> refers to several group contrasts, a different use of the word.</p>
 <p>The school-blocked design of <a href="#sec-ch03-school-pairs">Section 2.3</a> is a paired design too: each school supplies one explanatory-minus-usual difference of class means. The paired t procedure, using an approximate working-model calibration for the twelve differences, gives <span class="math inline">\(t(11)=3.6187\)</span>, <span class="math inline">\(p=.004\)</span> and the 95% interval [0.9795, 4.0205] points. Here each pair is a school, and random assignment of the two classes within each school supports a causal reading for these participating schools, which the before-and-after scores could not; the schools were not sampled, so the result does not by itself reach other schools.</p>
 </section>
-<section id="sec-ch03-equal-variance" class="level3">
-<h3 class="anchored" data-anchor-id="sec-ch03-equal-variance">Equal-variance two-sample t test</h3>
-<p>The procedure used for Special Practice throughout Sections 3 and 4 is the <strong>equal-variance two-sample t test</strong>, also called the pooled or Student’s two-sample t test. Its model has two independent groups whose populations share one variance. With Normal populations its t reference is exact; with adequate group sizes and moderate departures from Normality it is a good approximation. Its SE is the pooled SE of Section 2.2, <span class="math inline">\(s_p\sqrt{1/n_1+1/n_0}\)</span>, and its reference has <span class="math inline">\(n_1+n_0-2\)</span> df. For Special Practice, Sections 2.2, 3.4 and 4.4 have already produced the complete result: SE 1.1325 points on 118 df, <span class="math inline">\(t=2.7372\)</span>, <span class="math inline">\(p=.0072\)</span> and the 95% interval [0.8572, 5.3428] points. The new step is to read the procedure’s conditions against the design, which the box below does.</p>
+<section id="sec-ch03-equal-variance" class="level3" data-number="5.3">
+<h3 data-number="5.3" class="anchored" data-anchor-id="sec-ch03-equal-variance"><span class="header-section-number">5.3</span> Equal-variance two-sample t test</h3>
+<p>The procedure used for Special Practice throughout Sections 3 and 4 is the <strong>equal-variance two-sample t test</strong>, also called the pooled or Student’s two-sample t test. Its model has two independent groups whose populations share one variance. With Normal populations its t reference is exact; with adequate group sizes and moderate departures from Normality it is a good approximation. Its SE is the pooled SE of Section 2.2, <span class="math inline">\(s_p\sqrt{1/n_1+1/n_0}\)</span>, and its reference has <span class="math inline">\(n_1+n_0-2\)</span> df. For Special Practice, Sections 2.2, 3.4 and 4.4 have already produced the complete result: SE 1.1325 points on 118 df, <span class="math inline">\(t=2.7372\)</span>, <span class="math inline">\(p=.0072\)</span> and the 95% interval [0.8572, 5.3428] points. The new step is to read the procedure’s conditions against the design, which the box below does. Before reading it, ask what tells you that these are two independent groups. Which part of the study record would settle that question if you received only a file of 120 scores?</p>
 <p><span id="ch03-justify-equal-variance"></span></p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Justifying the analysis">
 <div class="callout-header d-flex align-content-center">
@@ -1254,8 +1272,8 @@ Figure&nbsp;6: The eight invented students’ scores three ways. (a) Before and 
 <p>Under the equal-variance working model, Special Practice scored 3.1 points higher on average, 95% CI [0.8572, 5.3428], <em>t</em>(118) = 2.7372, <em>p</em> = .0072.</p>
 </blockquote>
 </section>
-<section id="sec-ch03-welch" class="level3">
-<h3 class="anchored" data-anchor-id="sec-ch03-welch">Welch’s unequal-variance t test</h3>
+<section id="sec-ch03-welch" class="level3" data-number="5.4">
+<h3 data-number="5.4" class="anchored" data-anchor-id="sec-ch03-welch"><span class="header-section-number">5.4</span> Welch’s unequal-variance t test</h3>
 <p>Pooling assumes that both groups estimate one population variance. <strong>Welch’s unequal-variance t test</strong> drops that assumption and keeps each group’s own variance in the SE <span class="citation" data-cites="welch1947">(<a href="#ref-welch1947" role="doc-biblioref">Welch, 1947</a>)</span>:</p>
 <p><span class="math display">\[
 \widehat{SE}_{\mathrm{Welch}}=\sqrt{\frac{s_1^2}{n_1}+\frac{s_0^2}{n_0}},
@@ -1318,7 +1336,7 @@ Table&nbsp;9: The same summaries under two variance models.
 <p>The equal-variance SE is much smaller than Welch’s because the pooled variance lies near the usual group’s small spread, which supplies 39 of its 48 df, and pooling lends that small spread to the intensive group’s mean. The equal-variance interval therefore excludes zero while Welch’s includes it. Welch’s df, 10.151, lie close to the lower bound of 9 because the intensive group’s mean carries almost all of the uncertainty. Because the staff expected unequal spreads before seeing the scores, Welch’s procedure is the one this design calls for. <a href="#fig-ch03-welch-dots" class="quarto-xref">Figure&nbsp;7</a> draws one invented set of 50 scores with exactly these summaries and shows what pooling does to each group’s mean.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-welch-dots" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two stacked dot plots on an assessment scale from 14 to 42. The ten intensive scores spread from 18 to 40 in two loose clusters, 18 to 24 and 29 to 40; the forty usual scores run from 16 to 33, most between 19 and 30. For the intensive mean of 29 the blue own-SD bar, plus or minus 2.5298, is much wider than the red pooled bar, plus or minus 1.5811; for the usual mean of 24 the blue bar, plus or minus 0.6325, is slightly shorter than the red one, plus or minus 0.7906." data-fig-pos="!ht">
+<div id="fig-ch03-welch-dots" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Two stacked dot plots on an assessment scale from 14 to 42. The ten intensive scores spread from 18 to 40 in two loose clusters, 18 to 24 and 29 to 40; the forty usual scores run from 16 to 33, most between 19 and 30. For the intensive mean of 29 the blue own-SD bar, plus or minus 2.5298, is much wider than the red pooled bar, plus or minus 1.5811; for the usual mean of 24 the blue bar, plus or minus 0.6325, is slightly shorter than the red one, plus or minus 0.7906.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-welch-dots-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-welch-dots-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Two stacked dot plots on an assessment scale from 14 to 42. The ten intensive scores spread from 18 to 40 in two loose clusters, 18 to 24 and 29 to 40; the forty usual scores run from 16 to 33, most between 19 and 30. For the intensive mean of 29 the blue own-SD bar, plus or minus 2.5298, is much wider than the red pooled bar, plus or minus 1.5811; for the usual mean of 24 the blue bar, plus or minus 0.6325, is slightly shorter than the red one, plus or minus 0.7906." width="691">
@@ -1384,11 +1402,11 @@ Table&nbsp;10: Rejection rates of a true zero difference at nominal level .05, f
 <p>Choose between the procedures before the analysis, from the design and subject knowledge: whether a common spread is plausible given how the groups were formed and what the conditions might do to individual responses, and whether the group sizes are equal. A preliminary test of equal variances is not a good basis for the choice: the two-stage procedure alters the error rates it is meant to protect, such tests have least power in the small samples where the choice matters most, and a nonsignificant variance test does not establish equal variances <span class="citation" data-cites="zimmerman2004 delacre2017">(<a href="#ref-delacre2017" role="doc-biblioref">Delacre et al., 2017</a>; <a href="#ref-zimmerman2004" role="doc-biblioref">Zimmerman, 2004</a>)</span>. Choosing whichever procedure excludes zero is selecting an analysis after inspection, a problem Section 7.3 takes up.</p>
 </section>
 </section>
-<section id="sec-categorical-comparison" class="level2">
-<h2 class="anchored" data-anchor-id="sec-categorical-comparison">Association Between Categorical Variables: The Chi-Square Test</h2>
+<section id="sec-categorical-comparison" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="sec-categorical-comparison"><span class="header-section-number">6</span> Association Between Categorical Variables: The Chi-Square Test</h2>
 <p>The test logic of Section 4 is not limited to means. Chapter 2, Section 3.1, described the relationship between two categorical variables with conditional proportions, comparing passing among students with and without a higher-education intention. Such a relationship is an <strong>association</strong> between categorical variables: the distribution of one variable changes across the categories of the other. When the outcome is a category, such as completed or not, each record falls in one cell of a table and the data are counts. This section builds a test of association with the same three parts as the tests of Section 4: a null hypothesis, a statistic that measures departure from it, and a reference distribution for that statistic. Its last subsection reads tables of three or more categorical variables.</p>
-<section id="counts-proportions-and-expected-counts" class="level3">
-<h3 class="anchored" data-anchor-id="counts-proportions-and-expected-counts">Counts, proportions and expected counts</h3>
+<section id="counts-proportions-and-expected-counts" class="level3" data-number="6.1">
+<h3 data-number="6.1" class="anchored" data-anchor-id="counts-proportions-and-expected-counts"><span class="header-section-number">6.1</span> Counts, proportions and expected counts</h3>
 <p>Consider an invented teaching model with 100 independently sampled learners. For each learner the participation format, Online or In person, and whether the learner completed the course were recorded. The format was observed rather than randomly assigned, so the question concerns association: is completion related to format? <a href="#tbl-ch03-two-way" class="quarto-xref">Table&nbsp;11</a> crosses the two variables in a <strong>two-way table</strong>, with one cell for each combination and the totals in the margins. The number of ways counts the variables crossed, not their categories: a table of three formats by completion would still be a two-way table.</p>
 <div id="tbl-ch03-two-way" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,16,20,12,24]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1443,7 +1461,7 @@ Table&nbsp;11: Invented counts of completion by participation format for 100 lea
 <p>Among the 50 Online learners 32 completed, a <strong>conditional proportion</strong> of <span class="math inline">\(32/50=.64\)</span>; among the 50 In-person learners 18 completed, <span class="math inline">\(18/50=.36\)</span>. Each proportion divides by its own format’s total, so the two formats can be compared even when their sizes differ. The Online-minus-In-person difference is .28, or 28 percentage points. <a href="#fig-ch03-completion" class="quarto-xref">Figure&nbsp;8</a> draws the two proportions beside the .5 of all 100 learners.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-completion" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two horizontal bars, Online above In person, each running from 0 to 1. The dark completed part reaches .64 for Online and .36 for In person, with the remainders .36 and .64 in a light shade. A dashed red line at .5 is labelled as the proportion of all 100 learners; the Online bar's completed part extends past it and the In-person bar's stops short of it." data-fig-pos="!ht">
+<div id="fig-ch03-completion" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Two horizontal bars, Online above In person, each running from 0 to 1. The dark completed part reaches .64 for Online and .36 for In person, with the remainders .36 and .64 in a light shade. A dashed red line at .5 is labelled as the proportion of all 100 learners; the Online bar's completed part extends past it and the In-person bar's stops short of it.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-completion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-completion-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Two horizontal bars, Online above In person, each running from 0 to 1. The dark completed part reaches .64 for Online and .36 for In person, with the remainders .36 and .64 in a light shade. A dashed red line at .5 is labelled as the proportion of all 100 learners; the Online bar's completed part extends past it and the In-person bar's stops short of it." width="691">
@@ -1519,8 +1537,8 @@ Table&nbsp;12: Observed counts and the counts expected under independence, with 
 </div>
 <p>Every observed count lies 7 from its expected count: more Online and fewer In-person learners completed than independence predicts.</p>
 </section>
-<section id="the-chi-square-statistic-and-its-distribution" class="level3">
-<h3 class="anchored" data-anchor-id="the-chi-square-statistic-and-its-distribution">The chi-square statistic and its distribution</h3>
+<section id="the-chi-square-statistic-and-its-distribution" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="the-chi-square-statistic-and-its-distribution"><span class="header-section-number">6.2</span> The chi-square statistic and its distribution</h3>
 <p>Pearson’s <strong>chi-square statistic</strong> gathers the departures into one number. Each observed-minus-expected difference is squared, so that departures in either direction count, and divided by its expected count, so that a departure is judged against the size of its cell:</p>
 <p><span class="math display">\[
 X^2=\sum_{\text{cells}}\frac{(O_{rc}-E_{rc})^2}{E_{rc}}.
@@ -1529,7 +1547,7 @@ X^2=\sum_{\text{cells}}\frac{(O_{rc}-E_{rc})^2}{E_{rc}}.
 <p>How large is large? If format and completion are independent, <span class="math inline">\(X^2\)</span> follows approximately a <strong>chi-square distribution</strong>. Panel (a) of <a href="#fig-ch03-chisq" class="quarto-xref">Figure&nbsp;9</a> shows that this is a family of right-skewed distributions on positive values whose shape is set by the degrees of freedom: the mean of each curve equals its df, so the curves move right and spread out as the df grow. For a two-way table with <span class="math inline">\(r\)</span> rows and <span class="math inline">\(c\)</span> columns the df are <span class="math inline">\((r-1)(c-1)\)</span>. In a two-by-two table, once the row and column totals are fixed, the count in one cell determines the other three, so only one cell is free to depart from independence and <span class="math inline">\(df=(2-1)(2-1)=1\)</span>.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-chisq" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two panels. The first shows three density curves on an axis from 0 to 20: with 1 degree of freedom the curve falls steeply from a high value near zero; with 4 it peaks near 2; with 8 it peaks near 6 and spreads further right. The second enlarges the upper tail of the curve with 1 degree of freedom, from 3 to 12 on a density axis up to 0.04: a dashed grey line at 3.8415 is labelled critical 3.8415, .05 beyond, and the region beyond it is shaded light red; a red mark at 7.84 is labelled observed 7.84, p = .0051 beyond, and the smaller region beyond it is dark red." data-fig-pos="!ht">
+<div id="fig-ch03-chisq" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Two panels. The first shows three density curves on an axis from 0 to 20: with 1 degree of freedom the curve falls steeply from a high value near zero; with 4 it peaks near 2; with 8 it peaks near 6 and spreads further right. The second enlarges the upper tail of the curve with 1 degree of freedom, from 3 to 12 on a density axis up to 0.04: a dashed grey line at 3.8415 is labelled critical 3.8415, .05 beyond, and the region beyond it is shaded light red; a red mark at 7.84 is labelled observed 7.84, p = .0051 beyond, and the smaller region beyond it is dark red.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-chisq-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-chisq-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Two panels. The first shows three density curves on an axis from 0 to 20: with 1 degree of freedom the curve falls steeply from a high value near zero; with 4 it peaks near 2; with 8 it peaks near 6 and spreads further right. The second enlarges the upper tail of the curve with 1 degree of freedom, from 3 to 12 on a density axis up to 0.04: a dashed grey line at 3.8415 is labelled critical 3.8415, .05 beyond, and the region beyond it is shaded light red; a red mark at 7.84 is labelled observed 7.84, p = .0051 beyond, and the smaller region beyond it is dark red." width="691">
@@ -1543,8 +1561,8 @@ Figure&nbsp;9: The chi-square reference. (a) Chi-square distributions with 1, 4 
 </div>
 <p>Only the upper tail counts. Because every contribution is squared, departures from independence in either direction make <span class="math inline">\(X^2\)</span> larger, so the p-value is the area beyond the observed statistic in the upper tail. Panel (b) enlarges the upper tail of the chi-square distribution with 1 df: 5% of it lies beyond the critical value 3.8415, and the observed 7.84 lies well beyond that, cutting off the dark upper-tail area <span class="math inline">\(p=.0051\)</span>. If format and completion were independent, a table departing from independence at least this much would arise in about 5 of every 1,000 samples of 100 learners.</p>
 </section>
-<section id="reading-the-result-and-its-conditions" class="level3">
-<h3 class="anchored" data-anchor-id="reading-the-result-and-its-conditions">Reading the result and its conditions</h3>
+<section id="reading-the-result-and-its-conditions" class="level3" data-number="6.3">
+<h3 data-number="6.3" class="anchored" data-anchor-id="reading-the-result-and-its-conditions"><span class="header-section-number">6.3</span> Reading the result and its conditions</h3>
 <p>Under the stipulated model, the table gives evidence against independence. The proportions give the direction and size that the squared statistic discards: completion is 28 percentage points more frequent in the Online group. This observed association does not establish that assigning a format would change completion, because learners chose or were placed in their formats by processes the table does not record.</p>
 <p><span id="ch03-justify-counts"></span></p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Justifying the analysis">
@@ -1572,8 +1590,8 @@ Figure&nbsp;9: The chi-square reference. (a) Chi-square distributions with 1, 4 
 </div>
 <p>Statistical software often applies a continuity correction to a two-by-two table by default, a related but different calculation; Chapter 6 reproduces the uncorrected statistic taught here in R and develops further categorical analyses. Exercise 7 supplies a separate 200-record table for applying the same reasoning.</p>
 </section>
-<section id="sec-ch03-multiway" class="level3">
-<h3 class="anchored" data-anchor-id="sec-ch03-multiway">Three or more categorical variables</h3>
+<section id="sec-ch03-multiway" class="level3" data-number="6.4">
+<h3 data-number="6.4" class="anchored" data-anchor-id="sec-ch03-multiway"><span class="header-section-number">6.4</span> Three or more categorical variables</h3>
 <p>A two-way table holds two categorical variables. Crossing a third gives a <strong>three-way table</strong>, and a fourth a four-way table; any table of three or more is a <strong>multiway table</strong>. Suppose the invented record had also noted whether each learner had studied the subject before, with 25 learners of each format in each prior-study group. <a href="#tbl-ch03-three-way" class="quarto-xref">Table&nbsp;13</a> arranges the same 100 learners by prior study, format and completion. It is read as two-way tables within the <strong>layers</strong> of the third variable: one format-by-completion table for the learners who had studied the subject before, and one for those new to it. Adding the two layers cell by cell returns the two-way table of Section 6.1.</p>
 <div id="tbl-ch03-three-way" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[25,19,15,16,9,16]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1654,16 +1672,16 @@ Table&nbsp;13: Invented counts of completion by participation format within two 
 </div>
 </figure>
 </div>
-<p>Within each layer, Online learners completed more often: .76 against .60 among those who had studied the subject before, a difference of .16, and .52 against .12 among those new to it, a difference of .40. Prior study also goes with completion in both formats. Because each layer holds the same number of learners of each format, the added table’s difference, .28, lies midway between the layer differences. When the layers hold different mixes of the groups compared, the added table can differ from every layer; Chapter 14 reads a real admissions table in which the added comparison points the other way from most of its layers.</p>
-<p>The chi-square test of Sections 6.1–6.3 applies to any one two-way table in the display. Applied to one layer, it asks whether format and completion are associated among that layer’s 50 learners; applied to the added table, it asks the question of Section 6.1, with prior study set aside. No test of one two-way table answers a question about the three variables jointly: whether the format difference is the same in both layers, or whether format and completion are associated once prior study is held fixed, with all 100 learners used at once. Such questions need a method that uses all three variables at once, such as the models for multiway tables that begin with logistic regression in Chapter 11.</p>
+<p>Within each layer, Online learners completed more often: .76 against .60 among those who had studied the subject before, a difference of .16, and .52 against .12 among those new to it, a difference of .40. Prior study also goes with completion in both formats. Because each layer holds the same number of learners of each format, the added table’s difference, .28, lies midway between the layer differences. When the layers hold different mixes of the groups compared, the added table can differ from every layer; Exercise 8 of Chapter 12 reads a real admissions table in which the added comparison points the other way from most of its layers.</p>
+<p>The chi-square test of Sections 6.1–6.3 applies to any one two-way table in the display. Applied to one layer, it asks whether format and completion are associated among that layer’s 50 learners; applied to the added table, it asks the question of Section 6.1, with prior study set aside. No test of one two-way table answers a question about the three variables jointly: whether the format difference is the same in both layers, or whether format and completion are associated once prior study is held fixed, with all 100 learners used at once. Such questions need a method that uses all three variables at once, such as the models for multiway tables that begin with logistic regression in Chapter 10.</p>
 <p>Comparing the two layers’ tests does not settle whether their associations differ. Each layer’s p-value depends on the size of its association and on the number of learners in the layer, so a p-value below .05 in one layer beside one above .05 in the other shows that the evidence differs, not that the associations do <span class="citation" data-cites="gelman2006">(<a href="#ref-gelman2006" role="doc-biblioref">Gelman &amp; Stern, 2006</a>)</span>. The difference between the layer differences, .40 against .16, is a quantity with its own uncertainty, which a joint model estimates.</p>
 <p>A fourth variable, such as the term in which a learner enrolled, adds a second layer variable. The four-way table is read as two-way tables within each combination of the two layer variables, four layers when each has two categories, and every added variable divides the same learners among more layers, leaving fewer records in each.</p>
 </section>
 </section>
-<section id="sec-ch03-interpretation" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch03-interpretation">Magnitude, Uncertainty, and Several Results</h2>
-<section id="magnitude-and-practical-importance" class="level3">
-<h3 class="anchored" data-anchor-id="magnitude-and-practical-importance">Magnitude and practical importance</h3>
+<section id="sec-ch03-interpretation" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="sec-ch03-interpretation"><span class="header-section-number">7</span> Magnitude, Uncertainty, and Several Results</h2>
+<section id="magnitude-and-practical-importance" class="level3" data-number="7.1">
+<h3 data-number="7.1" class="anchored" data-anchor-id="magnitude-and-practical-importance"><span class="header-section-number">7.1</span> Magnitude and practical importance</h3>
 <p>The special-practice estimate, interval, test, and benchmark answer different parts of the substantive question. The raw difference is 3.1 points. Its approximate interval [0.8572, 5.3428] lies above zero and agrees with the two-sided <span class="math inline">\(p=.0072\)</span> result. It also spans the course-specific two-point importance criterion.</p>
 <p>Consequently, a positive mean assignment effect is supported under the procedure, while its practical importance remains unresolved. Effects below the criterion and effects clearly above it are both compatible with the data. The estimate exceeding two points does not settle this issue. Nor would an interval crossing zero automatically mean that all effects of practical interest had been ruled out.</p>
 <p>A <strong>standardized mean difference</strong> expresses a raw difference relative to a named SD. One familiar denominator is the pooled SD of Section 2.2, <span class="math inline">\(s_p=6.2032\)</span> points, which gives</p>
@@ -1676,8 +1694,8 @@ g\approx d\left(1-\frac{3}{4(n_1+n_0)-9}\right)=.4966.
 \]</span></p>
 <p>Changing the denominator changes the comparison’s scale. It does not broaden the participant scope or supply a universal importance threshold. For the current course decision, assessment points and the two-point benchmark remain the most direct terms. Chapter 4 develops effect-size interpretation across group comparisons.</p>
 </section>
-<section id="errors-power-and-precision-planning" class="level3">
-<h3 class="anchored" data-anchor-id="errors-power-and-precision-planning">Errors, power, and precision planning</h3>
+<section id="errors-power-and-precision-planning" class="level3" data-number="7.2">
+<h3 data-number="7.2" class="anchored" data-anchor-id="errors-power-and-precision-planning"><span class="header-section-number">7.2</span> Errors, power, and precision planning</h3>
 <p>A test ends in a decision, to reject the null or not to reject it, and the decision can be wrong in two ways. A <strong>Type I error</strong> rejects a null hypothesis that is true. Its probability is the significance level <span class="math inline">\(\alpha\)</span>, chosen in advance: a level-.05 rule applied when the null and the procedure’s conditions hold rejects in 5% of repetitions. A <strong>Type II error</strong> fails to reject a null that is false. Its probability, <span class="math inline">\(\beta\)</span>, depends on how far the truth lies from the null, so it is defined only under a specified alternative, such as a true difference of three points. The <strong>power</strong> of the test at that alternative is the probability that it rejects there, <span class="math inline">\(1-\beta\)</span>: the chance that the study detects an effect of that size. <a href="#tbl-ch03-errors" class="quarto-xref">Table&nbsp;14</a> sets out the four combinations of decision and truth; it says <em>do not reject</em> because the decision does not reveal that the null is true.</p>
 <div id="tbl-ch03-errors" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,39,39]">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1724,7 +1742,7 @@ n\approx2\left(\frac{z^*\sigma}{h}\right)^2
 <p><strong>Power planning</strong> asks how likely the study is to reject a zero difference when a specified difference is real. At 74 per group the SE of the estimated difference is <span class="math inline">\(6.2\sqrt{2/74}=1.0193\)</span> points. Treating the planning SD as known, so that the Normal reference applies, a two-sided .05 test rejects when the estimate lies beyond <span class="math inline">\(\pm1.9977\)</span> points. Panel (a) of <a href="#fig-ch03-errors-power" class="quarto-xref">Figure&nbsp;10</a> draws two sampling distributions of the estimate on one axis, under the null, centred at zero, and under an alternative with a true difference of 3 points, together with that one rejection rule. The null’s two outer tails hold <span class="math inline">\(\alpha/2=.025\)</span> each: a rejection there is a Type I error. Under the alternative, the hatched area between the boundaries, <span class="math inline">\(\beta=.1627\)</span>, is the probability of a Type II error, and the rest of its curve, .8373, is the power at 3 points. Moving the alternative further from zero, or narrowing both curves with a larger sample, shrinks <span class="math inline">\(\beta\)</span> and raises the power.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-errors-power" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two panels. The first shows two bell-shaped curves of equal height on an estimated-difference axis, a solid null curve centred at 0 and a dashed alternative curve centred at 3, with dashed boundary lines at minus and plus 1.9977 marked on the axis. The null curve's two small outer tails are dark blue; under the alternative curve the region between the boundaries is hatched red and labelled beta = .1627, and the larger region beyond 1.9977 is light blue and labelled power = .8373. The second plots power against true differences from 0 to 5 points for 37, 74 and 148 per group; every curve starts at .05, the 74-per-group curve passes .5009 at 2 and .8373 at 3, and the 148-per-group curve reaches .7925 at 2, just below a dotted line at .8." data-fig-pos="!ht">
+<div id="fig-ch03-errors-power" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Two panels. The first shows two bell-shaped curves of equal height on an estimated-difference axis, a solid null curve centred at 0 and a dashed alternative curve centred at 3, with dashed boundary lines at minus and plus 1.9977 marked on the axis. The null curve's two small outer tails are dark blue; under the alternative curve the region between the boundaries is hatched red and labelled beta = .1627, and the larger region beyond 1.9977 is light blue and labelled power = .8373. The second plots power against true differences from 0 to 5 points for 37, 74 and 148 per group; every curve starts at .05, the 74-per-group curve passes .5009 at 2 and .8373 at 3, and the 148-per-group curve reaches .7925 at 2, just below a dotted line at .8.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-errors-power-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-errors-power-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Two panels. The first shows two bell-shaped curves of equal height on an estimated-difference axis, a solid null curve centred at 0 and a dashed alternative curve centred at 3, with dashed boundary lines at minus and plus 1.9977 marked on the axis. The null curve's two small outer tails are dark blue; under the alternative curve the region between the boundaries is hatched red and labelled beta = .1627, and the larger region beyond 1.9977 is light blue and labelled power = .8373. The second plots power against true differences from 0 to 5 points for 37, 74 and 148 per group; every curve starts at .05, the 74-per-group curve passes .5009 at 2 and .8373 at 3, and the 148-per-group curve reaches .7925 at 2, just below a dotted line at .8." width="691">
@@ -1787,13 +1805,13 @@ Table&nbsp;15: Expected decisions under stipulated prevalence, alpha and power.
 </div>
 <p>The Type I error probability is <span class="math inline">\(45/900=.05\)</span> and the Type II error probability <span class="math inline">\(20/100=.2\)</span>, but among the 125 expected rejections, <span class="math inline">\(45/125=.36\)</span> come from true nulls. This false-positive fraction has a different denominator: it changes with the share of true nulls and with the power, and it is neither an observed p-value nor a probability for one completed study.</p>
 </section>
-<section id="sec-ch03-selection" class="level3">
-<h3 class="anchored" data-anchor-id="sec-ch03-selection">Choices made after seeing the results</h3>
+<section id="sec-ch03-selection" class="level3" data-number="7.3">
+<h3 data-number="7.3" class="anchored" data-anchor-id="sec-ch03-selection"><span class="header-section-number">7.3</span> Choices made after seeing the results</h3>
 <p>One analysis can be part of a larger search. A researcher might inspect several outcomes, subgroups, models, exclusion rules or stopping points, then report the most favorable result. The reported tail area can still be calculated, but a calibration for one advance-specified test does not cover that selection process <span class="citation" data-cites="simmons2011">(<a href="#ref-simmons2011" role="doc-biblioref">Simmons et al., 2011</a>)</span>. A report should therefore say which decisions were made before and which after the relevant results were examined. Choosing in advance makes the intended comparison and the scope for selection visible; a comparison noticed later can still be informative when its exploratory origin is reported with it.</p>
 <p>Selection also changes what the retained estimates look like. Consider a Normal sampling model with true difference 1 point and known SE 2 points. A two-sided .05 test of zero using the critical value 1.96 retains only estimates above 3.92 or below <span class="math inline">\(-3.92\)</span> (<a href="#fig-ch03-selection" class="quarto-xref">Figure&nbsp;11</a>).</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-ch03-selection" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Normal density centered at one, with a gold line at the true difference labelled above the peak and dashed red lines at minus and plus 3.92. The shaded tails beyond them are labelled: selected estimates below minus 3.92 have the wrong sign, and selected estimates above 3.92 substantially exceed the true effect." data-fig-pos="!ht">
+<div id="fig-ch03-selection" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!ht" alt="Normal density centered at one, with a gold line at the true difference labelled above the peak and dashed red lines at minus and plus 3.92. The shaded tails beyond them are labelled: selected estimates below minus 3.92 have the wrong sign, and selected estimates above 3.92 substantially exceed the true effect.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ch03-selection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="chapter_03_files/figure-html/fig-ch03-selection-1.png" class="img-fluid figure-img" data-fig-pos="!ht" alt="Normal density centered at one, with a gold line at the true difference labelled above the peak and dashed red lines at minus and plus 3.92. The shaded tails beyond them are labelled: selected estimates below minus 3.92 have the wrong sign, and selected estimates above 3.92 substantially exceed the true effect." width="652">
@@ -1809,8 +1827,8 @@ Figure&nbsp;11: A significance filter retains both tails of a Normal estimate di
 <p><span id="app-ch03-planning"></span></p>
 <p>Running several tests raises a related problem. Each test at level .05 carries its own 5% chance of a false rejection, so five independent tests of true nulls have probability <span class="math inline">\(1-.95^5=.2262\)</span> of at least one. Chapter 4 develops how a declared family of comparisons controls that chance.</p>
 </section>
-<section id="report-the-result-with-its-conditions-and-scope" class="level3">
-<h3 class="anchored" data-anchor-id="report-the-result-with-its-conditions-and-scope">Report the result with its conditions and scope</h3>
+<section id="report-the-result-with-its-conditions-and-scope" class="level3" data-number="7.4">
+<h3 data-number="7.4" class="anchored" data-anchor-id="report-the-result-with-its-conditions-and-scope"><span class="header-section-number">7.4</span> Report the result with its conditions and scope</h3>
 <div id="tbl-ch03-study-record" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[44,56]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch03-study-record-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1866,8 +1884,8 @@ Table&nbsp;16: The invented special-practice study and its results.
 <p>Suppose the researchers now replace the primary assessment because a different one gives a larger difference. They have changed the outcome and selected it after inspection. The report should identify the original result, the new comparison, the timing and reason for the change, and the analyses considered. The new result can motivate further work; its ordinary p-value cannot be presented as if it arose from the original advance-specified procedure.</p>
 </section>
 </section>
-<section id="sec-ch03-bridge" class="level2">
-<h2 class="anchored" data-anchor-id="sec-ch03-bridge">Reading Bridge</h2>
+<section id="sec-ch03-bridge" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="sec-ch03-bridge"><span class="header-section-number">8</span> Reading Bridge</h2>
 <p>This chapter used a stated repetition to quantify uncertainty about one estimate. We specified the estimand and the estimator, named the repetition behind the uncertainty, and calculated standard errors, pooling two group variances under a common spread. We built confidence intervals, read their confidence level, and carried out tests from the same procedure, first for one mean and then for the practice study. The t tests formed one family, from one sample through paired scores to two independent groups with equal or unequal spreads, and the same test logic carried over to the association between two categorical variables through expected counts and the chi-square distribution, with a three-way table read as two-way tables within layers. Pairing, clustering and the school-blocked design showed that the units which vary independently, not the count of records, carry the uncertainty. We closed by reading magnitude, the errors a decision rule can make and the choices made after seeing results together in one qualified conclusion.</p>
 <p>Chapter 4 compares several groups at once. It extends the pooled variance to several groups as the within-group mean square, splits variation into between-group and within-group parts, forms the F ratio, estimates specific contrasts with a calibration for the family of comparisons, and reads main effects and interaction in a two-factor design. The SE, interval, testing and selection ideas developed here will be used at each step.</p>
 <section id="key-terms" class="level3 unnumbered">
